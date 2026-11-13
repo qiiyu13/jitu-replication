@@ -1,0 +1,38 @@
+{
+ "jev|v1": {
+  "correct": 48,
+  "n": 48,
+  "chose_plain_base": 0,
+  "shortlist_miss": 0
+ },
+ "jev|v2": {
+  "correct": 48,
+  "n": 48,
+  "chose_plain_base": 0,
+  "shortlist_miss": 0
+ },
+ "haiku55|v1": {
+  "correct": 48,
+  "n": 48,
+  "chose_plain_base": 0,
+  "shortlist_miss": 0
+ },
+ "haiku55|v2": {
+  "correct": 48,
+  "n": 48,
+  "chose_plain_base": 0,
+  "shortlist_miss": 0
+ },
+ "msd|v1": {
+  "correct": 48,
+  "n": 48,
+  "chose_plain_base": 0,
+  "shortlist_miss": 0
+ },
+ "msd|v2": {
+  "correct": 48,
+  "n": 48,
+  "chose_plain_base": 0,
+  "shortlist_miss": 0
+ }
+}

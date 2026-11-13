@@ -1,0 +1,6587 @@
+{
+"gold": [
+"calendar_set",
+"email_query",
+"lists_remove",
+"transport_query",
+"alarm_set",
+"recommendation_events"
+],
+"siblings": [
+"calendar_query",
+"email_sendemail",
+"calendar_remove",
+"lists_query",
+"lists_createoradd",
+"transport_ticket",
+"alarm_query",
+"recommendation_locations",
+"email_querycontact",
+"transport_taxi",
+"alarm_remove",
+"recommendation_movies",
+"transport_traffic",
+"email_addcontact"
+],
+"siblings16": [
+"calendar_query",
+"email_sendemail",
+"calendar_remove",
+"lists_query",
+"lists_createoradd",
+"transport_ticket",
+"alarm_query",
+"recommendation_locations",
+"email_querycontact",
+"transport_taxi"
+],
+"oos": [
+"iot_cleaning",
+"iot_hue_lightdim",
+"iot_wemo_off",
+"news_query",
+"takeaway_query"
+],
+"catalogs": {
+"distinct-16": [
+"alarm_set",
+"audio_volume_down",
+"calendar_set",
+"datetime_convert",
+"datetime_query",
+"email_query",
+"iot_hue_lightup",
+"iot_wemo_on",
+"lists_remove",
+"music_dislikeness",
+"music_query",
+"play_radio",
+"qa_currency",
+"recommendation_events",
+"transport_query",
+"weather_query"
+],
+"lookalike-16": [
+"alarm_query",
+"alarm_set",
+"calendar_query",
+"calendar_remove",
+"calendar_set",
+"email_query",
+"email_querycontact",
+"email_sendemail",
+"lists_createoradd",
+"lists_query",
+"lists_remove",
+"recommendation_events",
+"recommendation_locations",
+"transport_query",
+"transport_taxi",
+"transport_ticket"
+],
+"distinct-36": [
+"alarm_set",
+"audio_volume_down",
+"audio_volume_mute",
+"audio_volume_other",
+"audio_volume_up",
+"calendar_set",
+"cooking_query",
+"cooking_recipe",
+"datetime_convert",
+"datetime_query",
+"email_query",
+"iot_coffee",
+"iot_hue_lightchange",
+"iot_hue_lighton",
+"iot_hue_lightup",
+"iot_wemo_on",
+"lists_remove",
+"music_dislikeness",
+"music_likeness",
+"music_query",
+"music_settings",
+"play_audiobook",
+"play_game",
+"play_music",
+"play_podcasts",
+"play_radio",
+"qa_currency",
+"qa_definition",
+"qa_factoid",
+"qa_maths",
+"qa_stock",
+"recommendation_events",
+"social_post",
+"takeaway_order",
+"transport_query",
+"weather_query"
+],
+"lookalike-36": [
+"alarm_query",
+"alarm_remove",
+"alarm_set",
+"audio_volume_down",
+"calendar_query",
+"calendar_remove",
+"calendar_set",
+"datetime_convert",
+"datetime_query",
+"email_addcontact",
+"email_query",
+"email_querycontact",
+"email_sendemail",
+"iot_hue_lightup",
+"iot_wemo_on",
+"lists_createoradd",
+"lists_query",
+"lists_remove",
+"music_dislikeness",
+"music_query",
+"music_settings",
+"play_game",
+"play_radio",
+"qa_currency",
+"qa_maths",
+"qa_stock",
+"recommendation_events",
+"recommendation_locations",
+"recommendation_movies",
+"social_post",
+"takeaway_order",
+"transport_query",
+"transport_taxi",
+"transport_ticket",
+"transport_traffic",
+"weather_query"
+]
+},
+"questions": [
+{
+"qid": "8848-en",
+"pair": "8848",
+"lang": "en",
+"q": "please tell me to take my umbrella because it will be very hot today",
+"intent": "calendar_set",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "8848-id",
+"pair": "8848",
+"lang": "id",
+"q": "beri tahu saya untuk membawa payung karea hari ini akan sangat panas",
+"intent": "calendar_set",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "7769-en",
+"pair": "7769",
+"lang": "en",
+"q": "add my practice at king's park on feb four at two p. m.",
+"intent": "calendar_set",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "7769-id",
+"pair": "7769",
+"lang": "id",
+"q": "tambahkan latihan saya di gelora bung karno pada tanggal empat februari jam dua siang",
+"intent": "calendar_set",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "7852-en",
+"pair": "7852",
+"lang": "en",
+"q": "add event baseball practice five p. m. tonight",
+"intent": "calendar_set",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "7852-id",
+"pair": "7852",
+"lang": "id",
+"q": "tambah acara latihan baseball jam lima sore ini",
+"intent": "calendar_set",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "8270-en",
+"pair": "8270",
+"lang": "en",
+"q": "notification of meeting on wednesday",
+"intent": "calendar_set",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "8270-id",
+"pair": "8270",
+"lang": "id",
+"q": "buat pemberitahuan untuk rapat di hari rabu",
+"intent": "calendar_set",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "9144-en",
+"pair": "9144",
+"lang": "en",
+"q": "remind me that i have an appointment twelve o'clock on saturday",
+"intent": "calendar_set",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "9144-id",
+"pair": "9144",
+"lang": "id",
+"q": "ingatkan saya ada janji jam dua belas hari sabtu",
+"intent": "calendar_set",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "9023-en",
+"pair": "9023",
+"lang": "en",
+"q": "create a reminder for visa application on this thursday",
+"intent": "calendar_set",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "9023-id",
+"pair": "9023",
+"lang": "id",
+"q": "buat pengingat untuk aplikasi visa pada hari kamis ini",
+"intent": "calendar_set",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "7424-en",
+"pair": "7424",
+"lang": "en",
+"q": "attend party before the meeting",
+"intent": "calendar_set",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "7424-id",
+"pair": "7424",
+"lang": "id",
+"q": "hadiri pesta sebelum rapat",
+"intent": "calendar_set",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "7684-en",
+"pair": "7684",
+"lang": "en",
+"q": "note this event to my calendar",
+"intent": "calendar_set",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "7684-id",
+"pair": "7684",
+"lang": "id",
+"q": "catat acara ini di kalender saya",
+"intent": "calendar_set",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "7541-en",
+"pair": "7541",
+"lang": "en",
+"q": "set reminder for tomorrow for this item",
+"intent": "calendar_set",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "7541-id",
+"pair": "7541",
+"lang": "id",
+"q": "pasang pengingat untuk item ini besok",
+"intent": "calendar_set",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "8842-en",
+"pair": "8842",
+"lang": "en",
+"q": "add to calendar may two is mary's birthday repeat every year",
+"intent": "calendar_set",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "8842-id",
+"pair": "8842",
+"lang": "id",
+"q": "tambahkan ke kalender tanggal dua mei adalah hari ulang tahun mary ulangi setiap tahun",
+"intent": "calendar_set",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "8592-en",
+"pair": "8592",
+"lang": "en",
+"q": "remind me tomorrow at two p. m.",
+"intent": "calendar_set",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "8592-id",
+"pair": "8592",
+"lang": "id",
+"q": "ingatkan saya besok pukul dua siang",
+"intent": "calendar_set",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "7653-en",
+"pair": "7653",
+"lang": "en",
+"q": "don't forget to remind me of my brother's birthday on april twenty",
+"intent": "calendar_set",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "7653-id",
+"pair": "7653",
+"lang": "id",
+"q": "jangan lupa untuk mengingatkan saya tentang ulang tahun saudara laki laki saya tanggal dua puluh april",
+"intent": "calendar_set",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "16991-en",
+"pair": "16991",
+"lang": "en",
+"q": "check emails from jane doe",
+"intent": "email_query",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "16991-id",
+"pair": "16991",
+"lang": "id",
+"q": "cek surel dari gina sudrajat",
+"intent": "email_query",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "17009-en",
+"pair": "17009",
+"lang": "en",
+"q": "check by inbox for me",
+"intent": "email_query",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "17009-id",
+"pair": "17009",
+"lang": "id",
+"q": "cek kotak masuk untuk saya",
+"intent": "email_query",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "16303-en",
+"pair": "16303",
+"lang": "en",
+"q": "can you check to see if i have any recent email alerts",
+"intent": "email_query",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "16303-id",
+"pair": "16303",
+"lang": "id",
+"q": "bisa cek apa aku ada pengingat email baru",
+"intent": "email_query",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "16788-en",
+"pair": "16788",
+"lang": "en",
+"q": "who did i email recently",
+"intent": "email_query",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "16788-id",
+"pair": "16788",
+"lang": "id",
+"q": "siapa yang saya kirimi surel baru baru ini",
+"intent": "email_query",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "16487-en",
+"pair": "16487",
+"lang": "en",
+"q": "how many emails today",
+"intent": "email_query",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "16487-id",
+"pair": "16487",
+"lang": "id",
+"q": "ada berapa email hari ini",
+"intent": "email_query",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "15863-en",
+"pair": "15863",
+"lang": "en",
+"q": "check emails for unread emails from mom",
+"intent": "email_query",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "15863-id",
+"pair": "15863",
+"lang": "id",
+"q": "periksa email dari email yang belum dibaca dari mama",
+"intent": "email_query",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "16144-en",
+"pair": "16144",
+"lang": "en",
+"q": "show me new email",
+"intent": "email_query",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "16144-id",
+"pair": "16144",
+"lang": "id",
+"q": "tunjukkan saya surel baru",
+"intent": "email_query",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "16463-en",
+"pair": "16463",
+"lang": "en",
+"q": "open my new emails",
+"intent": "email_query",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "16463-id",
+"pair": "16463",
+"lang": "id",
+"q": "buka email baru saya",
+"intent": "email_query",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "16850-en",
+"pair": "16850",
+"lang": "en",
+"q": "show unread",
+"intent": "email_query",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "16850-id",
+"pair": "16850",
+"lang": "id",
+"q": "tunjukkan yang belum dibaca",
+"intent": "email_query",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "16774-en",
+"pair": "16774",
+"lang": "en",
+"q": "bring up my email",
+"intent": "email_query",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "16774-id",
+"pair": "16774",
+"lang": "id",
+"q": "keluarkan email saya",
+"intent": "email_query",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "16007-en",
+"pair": "16007",
+"lang": "en",
+"q": "let me know when casey emails me",
+"intent": "email_query",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "16007-id",
+"pair": "16007",
+"lang": "id",
+"q": "beri tahu kapan putri mengirim email ke saya",
+"intent": "email_query",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "17153-en",
+"pair": "17153",
+"lang": "en",
+"q": "did bert write me today",
+"intent": "email_query",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "17153-id",
+"pair": "17153",
+"lang": "id",
+"q": "apa beti menulis untuk saya hari ini",
+"intent": "email_query",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "10521-en",
+"pair": "10521",
+"lang": "en",
+"q": "erase my old english songs list",
+"intent": "lists_remove",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "10521-id",
+"pair": "10521",
+"lang": "id",
+"q": "hapus daftar lagu lagu berbahasa inggris lama",
+"intent": "lists_remove",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "10817-en",
+"pair": "10817",
+"lang": "en",
+"q": "open lists remove list",
+"intent": "lists_remove",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "10817-id",
+"pair": "10817",
+"lang": "id",
+"q": "buka daftar hapus daftar",
+"intent": "lists_remove",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "10453-en",
+"pair": "10453",
+"lang": "en",
+"q": "cross out bread from shopping list",
+"intent": "lists_remove",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "10453-id",
+"pair": "10453",
+"lang": "id",
+"q": "coret roti dari daftar belanjaan",
+"intent": "lists_remove",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "10962-en",
+"pair": "10962",
+"lang": "en",
+"q": "i don't want this list any more",
+"intent": "lists_remove",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "10962-id",
+"pair": "10962",
+"lang": "id",
+"q": "saya tidak ingin daftar ini lagi",
+"intent": "lists_remove",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "10952-en",
+"pair": "10952",
+"lang": "en",
+"q": "please delete list titled kickball",
+"intent": "lists_remove",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "10952-id",
+"pair": "10952",
+"lang": "id",
+"q": "tolong hapus daftar yang berjudul sepak bola",
+"intent": "lists_remove",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "10475-en",
+"pair": "10475",
+"lang": "en",
+"q": "it's depend pon the seen",
+"intent": "lists_remove",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "10475-id",
+"pair": "10475",
+"lang": "id",
+"q": "itu tergantung pada apa yang terlihat",
+"intent": "lists_remove",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "10614-en",
+"pair": "10614",
+"lang": "en",
+"q": "the list should not contain all food items with the prefix dry",
+"intent": "lists_remove",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "10614-id",
+"pair": "10614",
+"lang": "id",
+"q": "daftar tidak boleh mengandung jenis makanan dengan imbuhan kering",
+"intent": "lists_remove",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "11020-en",
+"pair": "11020",
+"lang": "en",
+"q": "take grocery buying off of the list",
+"intent": "lists_remove",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "11020-id",
+"pair": "11020",
+"lang": "id",
+"q": "hapus membeli bahan makanan dari daftar",
+"intent": "lists_remove",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "10916-en",
+"pair": "10916",
+"lang": "en",
+"q": "please remove the first list",
+"intent": "lists_remove",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "10916-id",
+"pair": "10916",
+"lang": "id",
+"q": "tolong hapus daftar pertama",
+"intent": "lists_remove",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "11160-en",
+"pair": "11160",
+"lang": "en",
+"q": "i don't want eggs",
+"intent": "lists_remove",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "11160-id",
+"pair": "11160",
+"lang": "id",
+"q": "saya tidak mau telur",
+"intent": "lists_remove",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "11096-en",
+"pair": "11096",
+"lang": "en",
+"q": "remove the santana music list",
+"intent": "lists_remove",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "11096-id",
+"pair": "11096",
+"lang": "id",
+"q": "hapus daftar musik dewa",
+"intent": "lists_remove",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "10860-en",
+"pair": "10860",
+"lang": "en",
+"q": "drop it from list",
+"intent": "lists_remove",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "10860-id",
+"pair": "10860",
+"lang": "id",
+"q": "buang dari daftar",
+"intent": "lists_remove",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "12455-en",
+"pair": "12455",
+"lang": "en",
+"q": "what are the train times on the twenty third to clarksville",
+"intent": "transport_query",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "12455-id",
+"pair": "12455",
+"lang": "id",
+"q": "jam berapa saja kereta pada tanggal dua puluh tiga ke bekasi",
+"intent": "transport_query",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "12840-en",
+"pair": "12840",
+"lang": "en",
+"q": "what is the quickest way to grand central",
+"intent": "transport_query",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "12840-id",
+"pair": "12840",
+"lang": "id",
+"q": "apa jalan tercepat menuju grand indonesia",
+"intent": "transport_query",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "12439-en",
+"pair": "12439",
+"lang": "en",
+"q": "how do i get to poughkeepsie from new york city",
+"intent": "transport_query",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "12439-id",
+"pair": "12439",
+"lang": "id",
+"q": "bagaimana cara saya pergi ke depok dari kota jakarta",
+"intent": "transport_query",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "12768-en",
+"pair": "12768",
+"lang": "en",
+"q": "how much is a train ticket to san fransisco",
+"intent": "transport_query",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "12768-id",
+"pair": "12768",
+"lang": "id",
+"q": "berapa harga sebuah tiket kereta menuju karawang",
+"intent": "transport_query",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "12617-en",
+"pair": "12617",
+"lang": "en",
+"q": "please send me info on how to go about purchasing a train ticket to new york",
+"intent": "transport_query",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "12617-id",
+"pair": "12617",
+"lang": "id",
+"q": "tolong berikan saya info cara untuk membeli tiket kereta ke jakarta",
+"intent": "transport_query",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "12504-en",
+"pair": "12504",
+"lang": "en",
+"q": "what time does the train leave philadelphia",
+"intent": "transport_query",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "12504-id",
+"pair": "12504",
+"lang": "id",
+"q": "jam berapa kereta berangkat dari bandung",
+"intent": "transport_query",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "15015-en",
+"pair": "15015",
+"lang": "en",
+"q": "how far is it from new york to japan",
+"intent": "transport_query",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "15015-id",
+"pair": "15015",
+"lang": "id",
+"q": "seberapa jauh jarak jakarta ke jepang",
+"intent": "transport_query",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "12602-en",
+"pair": "12602",
+"lang": "en",
+"q": "how much for a train ticket",
+"intent": "transport_query",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "12602-id",
+"pair": "12602",
+"lang": "id",
+"q": "berapa harga tiket kereta",
+"intent": "transport_query",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "12740-en",
+"pair": "12740",
+"lang": "en",
+"q": "what is the route to the closest mcdonalds",
+"intent": "transport_query",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "12740-id",
+"pair": "12740",
+"lang": "id",
+"q": "apa rute terdekat ke mcdonalds",
+"intent": "transport_query",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "12368-en",
+"pair": "12368",
+"lang": "en",
+"q": "how do i get to brighton",
+"intent": "transport_query",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "12368-id",
+"pair": "12368",
+"lang": "id",
+"q": "gimana cara ke bogor",
+"intent": "transport_query",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "12892-en",
+"pair": "12892",
+"lang": "en",
+"q": "could you list out the list of trains heading to chester the day after",
+"intent": "transport_query",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "12892-id",
+"pair": "12892",
+"lang": "id",
+"q": "bisa buat daftar kereta ke arah majalengka besok",
+"intent": "transport_query",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "12302-en",
+"pair": "12302",
+"lang": "en",
+"q": "direct me towards nearest railway station",
+"intent": "transport_query",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "12302-id",
+"pair": "12302",
+"lang": "id",
+"q": "arahkan aku ke stasiun kereta terdekat",
+"intent": "transport_query",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "173-en",
+"pair": "173",
+"lang": "en",
+"q": "set alarm tomorrow at six am",
+"intent": "alarm_set",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "173-id",
+"pair": "173",
+"lang": "id",
+"q": "atur alarm besok jam enam pagi",
+"intent": "alarm_set",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "6079-en",
+"pair": "6079",
+"lang": "en",
+"q": "alarm",
+"intent": "alarm_set",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "6079-id",
+"pair": "6079",
+"lang": "id",
+"q": "alarm",
+"intent": "alarm_set",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "6035-en",
+"pair": "6035",
+"lang": "en",
+"q": "open clock",
+"intent": "alarm_set",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "6035-id",
+"pair": "6035",
+"lang": "id",
+"q": "buka jam",
+"intent": "alarm_set",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "885-en",
+"pair": "885",
+"lang": "en",
+"q": "alarm set eight am",
+"intent": "alarm_set",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "885-id",
+"pair": "885",
+"lang": "id",
+"q": "alarm diatur untuk jam delapan pagi",
+"intent": "alarm_set",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "3242-en",
+"pair": "3242",
+"lang": "en",
+"q": "can you set the alarm for one hundred and thirty",
+"intent": "alarm_set",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "3242-id",
+"pair": "3242",
+"lang": "id",
+"q": "bisakah kamu mengatur alarm untuka jam sepuluh tiga puluh",
+"intent": "alarm_set",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "4318-en",
+"pair": "4318",
+"lang": "en",
+"q": "wake me up at ten",
+"intent": "alarm_set",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "4318-id",
+"pair": "4318",
+"lang": "id",
+"q": "bangunkan saya jam sepuluh",
+"intent": "alarm_set",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "4094-en",
+"pair": "4094",
+"lang": "en",
+"q": "please put on an alarm for eight am",
+"intent": "alarm_set",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "4094-id",
+"pair": "4094",
+"lang": "id",
+"q": "tolong atur alarm pukul delapan pagi",
+"intent": "alarm_set",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "1914-en",
+"pair": "1914",
+"lang": "en",
+"q": "alert me at five hours",
+"intent": "alarm_set",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "1914-id",
+"pair": "1914",
+"lang": "id",
+"q": "tolong peringatkan lima jam kemudian",
+"intent": "alarm_set",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "9049-en",
+"pair": "9049",
+"lang": "en",
+"q": "set an alarm for four p. m. tuesday",
+"intent": "alarm_set",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "9049-id",
+"pair": "9049",
+"lang": "id",
+"q": "atur alarm untuk selasa jam empat sore",
+"intent": "alarm_set",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "4853-en",
+"pair": "4853",
+"lang": "en",
+"q": "please set my alarm",
+"intent": "alarm_set",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "4853-id",
+"pair": "4853",
+"lang": "id",
+"q": "tolong atur alarm saya",
+"intent": "alarm_set",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "610-en",
+"pair": "610",
+"lang": "en",
+"q": "i want to wake up at six am tomorrow please",
+"intent": "alarm_set",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "610-id",
+"pair": "610",
+"lang": "id",
+"q": "tolong saya ingin bangun jam enam pagi besok",
+"intent": "alarm_set",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "4693-en",
+"pair": "4693",
+"lang": "en",
+"q": "set an alarm for five am",
+"intent": "alarm_set",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "4693-id",
+"pair": "4693",
+"lang": "id",
+"q": "atur alarm pukul lima pagi",
+"intent": "alarm_set",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "11596-en",
+"pair": "11596",
+"lang": "en",
+"q": "are there dog shows going on near new york city",
+"intent": "recommendation_events",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "11596-id",
+"pair": "11596",
+"lang": "id",
+"q": "apakah ada pameran anjing yang sedang diadakan dekat kota jakarta",
+"intent": "recommendation_events",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "12006-en",
+"pair": "12006",
+"lang": "en",
+"q": "what is going on in la today",
+"intent": "recommendation_events",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "12006-id",
+"pair": "12006",
+"lang": "id",
+"q": "apa yang ada di serpong hari ini",
+"intent": "recommendation_events",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "11730-en",
+"pair": "11730",
+"lang": "en",
+"q": "which things should i do when i visit the yellowstone national park",
+"intent": "recommendation_events",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "11730-id",
+"pair": "11730",
+"lang": "id",
+"q": "apa yang harus saya lakukan ketika mengunjungi taman mini indonesia indah",
+"intent": "recommendation_events",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "12119-en",
+"pair": "12119",
+"lang": "en",
+"q": "please search for events in my location",
+"intent": "recommendation_events",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "12119-id",
+"pair": "12119",
+"lang": "id",
+"q": "tolong cari event di lokasi saya",
+"intent": "recommendation_events",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "11980-en",
+"pair": "11980",
+"lang": "en",
+"q": "show me all the events happening in milan",
+"intent": "recommendation_events",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "11980-id",
+"pair": "11980",
+"lang": "id",
+"q": "tunjukkan semua acara yang diadakan di bandung",
+"intent": "recommendation_events",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "11876-en",
+"pair": "11876",
+"lang": "en",
+"q": "what activities are taking place in my area",
+"intent": "recommendation_events",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "11876-id",
+"pair": "11876",
+"lang": "id",
+"q": "kegiatan apa yang sedang berlangsung di daerah saya",
+"intent": "recommendation_events",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "11906-en",
+"pair": "11906",
+"lang": "en",
+"q": "tell me about activities in my area this weekend",
+"intent": "recommendation_events",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "11906-id",
+"pair": "11906",
+"lang": "id",
+"q": "beri tahu saya kegiatan di area saya akhir pekan ini",
+"intent": "recommendation_events",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "11658-en",
+"pair": "11658",
+"lang": "en",
+"q": "where is the food festival tonight",
+"intent": "recommendation_events",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "11658-id",
+"pair": "11658",
+"lang": "id",
+"q": "di mana festival makanan malam ini",
+"intent": "recommendation_events",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "8786-en",
+"pair": "8786",
+"lang": "en",
+"q": "searching on holidays in my location",
+"intent": "recommendation_events",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "8786-id",
+"pair": "8786",
+"lang": "id",
+"q": "carikan tempat liburan di lokasi saya",
+"intent": "recommendation_events",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "12055-en",
+"pair": "12055",
+"lang": "en",
+"q": "today's local events",
+"intent": "recommendation_events",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "12055-id",
+"pair": "12055",
+"lang": "id",
+"q": "event local hari ini",
+"intent": "recommendation_events",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "11621-en",
+"pair": "11621",
+"lang": "en",
+"q": "what events are happening near me",
+"intent": "recommendation_events",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "11621-id",
+"pair": "11621",
+"lang": "id",
+"q": "acara apa yang sedang berlangsung di dekat saya",
+"intent": "recommendation_events",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "8788-en",
+"pair": "8788",
+"lang": "en",
+"q": "searching for recent happenings on the particular dates",
+"intent": "recommendation_events",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "8788-id",
+"pair": "8788",
+"lang": "id",
+"q": "mencari kejadian terbaru pada tanggal tertentu",
+"intent": "recommendation_events",
+"role": "gold",
+"split": "cal"
+},
+{
+"qid": "8072-en",
+"pair": "8072",
+"lang": "en",
+"q": "do i have a date friday",
+"intent": "calendar_query",
+"role": "sibling",
+"split": "cal"
+},
+{
+"qid": "8072-id",
+"pair": "8072",
+"lang": "id",
+"q": "apakah saya ada kencan hari jumat",
+"intent": "calendar_query",
+"role": "sibling",
+"split": "cal"
+},
+{
+"qid": "7968-en",
+"pair": "7968",
+"lang": "en",
+"q": "what do i need to know about the show",
+"intent": "calendar_query",
+"role": "sibling",
+"split": "cal"
+},
+{
+"qid": "7968-id",
+"pair": "7968",
+"lang": "id",
+"q": "apa yang perlu saya ketahui tentang pertunjukan",
+"intent": "calendar_query",
+"role": "sibling",
+"split": "cal"
+},
+{
+"qid": "6792-en",
+"pair": "6792",
+"lang": "en",
+"q": "tell me about my events",
+"intent": "calendar_query",
+"role": "sibling",
+"split": "cal"
+},
+{
+"qid": "6792-id",
+"pair": "6792",
+"lang": "id",
+"q": "beri tahu saya tentang acara acara",
+"intent": "calendar_query",
+"role": "sibling",
+"split": "cal"
+},
+{
+"qid": "15805-en",
+"pair": "15805",
+"lang": "en",
+"q": "email david about the meeting tomorrow david can we have the meeting in the afternoon",
+"intent": "email_sendemail",
+"role": "sibling",
+"split": "cal"
+},
+{
+"qid": "15805-id",
+"pair": "15805",
+"lang": "id",
+"q": "kirim surat elektronik ke andi tentang pertemuan besok andi bisakah kita mengadakan pertemuan di sore hari",
+"intent": "email_sendemail",
+"role": "sibling",
+"split": "cal"
+},
+{
+"qid": "16512-en",
+"pair": "16512",
+"lang": "en",
+"q": "send email to mom want to go shopping tomorrow",
+"intent": "email_sendemail",
+"role": "sibling",
+"split": "cal"
+},
+{
+"qid": "16512-id",
+"pair": "16512",
+"lang": "id",
+"q": "kirim email ke ibu ingin pergi belanja besok",
+"intent": "email_sendemail",
+"role": "sibling",
+"split": "cal"
+},
+{
+"qid": "15858-en",
+"pair": "15858",
+"lang": "en",
+"q": "send this content via email",
+"intent": "email_sendemail",
+"role": "sibling",
+"split": "cal"
+},
+{
+"qid": "15858-id",
+"pair": "15858",
+"lang": "id",
+"q": "kirim konten ini melalui surel",
+"intent": "email_sendemail",
+"role": "sibling",
+"split": "cal"
+},
+{
+"qid": "7830-en",
+"pair": "7830",
+"lang": "en",
+"q": "clear my schedule",
+"intent": "calendar_remove",
+"role": "sibling",
+"split": "cal"
+},
+{
+"qid": "7830-id",
+"pair": "7830",
+"lang": "id",
+"q": "kosongkan jadwal saya",
+"intent": "calendar_remove",
+"role": "sibling",
+"split": "cal"
+},
+{
+"qid": "8863-en",
+"pair": "8863",
+"lang": "en",
+"q": "please delete all reminder of sunday",
+"intent": "calendar_remove",
+"role": "sibling",
+"split": "cal"
+},
+{
+"qid": "8863-id",
+"pair": "8863",
+"lang": "id",
+"q": "hapus semua pengingat hari minggu",
+"intent": "calendar_remove",
+"role": "sibling",
+"split": "cal"
+},
+{
+"qid": "8528-en",
+"pair": "8528",
+"lang": "en",
+"q": "clear event from calendar and refresh",
+"intent": "calendar_remove",
+"role": "sibling",
+"split": "cal"
+},
+{
+"qid": "8528-id",
+"pair": "8528",
+"lang": "id",
+"q": "bersihkan acara dari kalender dan perbarui",
+"intent": "calendar_remove",
+"role": "sibling",
+"split": "cal"
+},
+{
+"qid": "10450-en",
+"pair": "10450",
+"lang": "en",
+"q": "what is on my shopping list today",
+"intent": "lists_query",
+"role": "sibling",
+"split": "cal"
+},
+{
+"qid": "10450-id",
+"pair": "10450",
+"lang": "id",
+"q": "apa yang ada di daftar belanja saya hari ini",
+"intent": "lists_query",
+"role": "sibling",
+"split": "cal"
+},
+{
+"qid": "10539-en",
+"pair": "10539",
+"lang": "en",
+"q": "send me the last list uploaded",
+"intent": "lists_query",
+"role": "sibling",
+"split": "cal"
+},
+{
+"qid": "10539-id",
+"pair": "10539",
+"lang": "id",
+"q": "kirimkan saya daftar terakhir yang diunggah",
+"intent": "lists_query",
+"role": "sibling",
+"split": "cal"
+},
+{
+"qid": "11076-en",
+"pair": "11076",
+"lang": "en",
+"q": "what is that on the list",
+"intent": "lists_query",
+"role": "sibling",
+"split": "cal"
+},
+{
+"qid": "11076-id",
+"pair": "11076",
+"lang": "id",
+"q": "apa itu yang ada di daftar",
+"intent": "lists_query",
+"role": "sibling",
+"split": "cal"
+},
+{
+"qid": "11178-en",
+"pair": "11178",
+"lang": "en",
+"q": "create a list of monthly groceries to be bought",
+"intent": "lists_createoradd",
+"role": "sibling",
+"split": "cal"
+},
+{
+"qid": "11178-id",
+"pair": "11178",
+"lang": "id",
+"q": "buat daftar bahan makanan bulanan yang harus dibeli",
+"intent": "lists_createoradd",
+"role": "sibling",
+"split": "cal"
+},
+{
+"qid": "10648-en",
+"pair": "10648",
+"lang": "en",
+"q": "add grocery to list",
+"intent": "lists_createoradd",
+"role": "sibling",
+"split": "cal"
+},
+{
+"qid": "10648-id",
+"pair": "10648",
+"lang": "id",
+"q": "tambahkan kebutuhan harian ke dalam daftar",
+"intent": "lists_createoradd",
+"role": "sibling",
+"split": "cal"
+},
+{
+"qid": "10545-en",
+"pair": "10545",
+"lang": "en",
+"q": "make a list of numbers for me",
+"intent": "lists_createoradd",
+"role": "sibling",
+"split": "cal"
+},
+{
+"qid": "10545-id",
+"pair": "10545",
+"lang": "id",
+"q": "buat daftar angka untuk saya",
+"intent": "lists_createoradd",
+"role": "sibling",
+"split": "cal"
+},
+{
+"qid": "12325-en",
+"pair": "12325",
+"lang": "en",
+"q": "coach and fare",
+"intent": "transport_ticket",
+"role": "sibling",
+"split": "cal"
+},
+{
+"qid": "12325-id",
+"pair": "12325",
+"lang": "id",
+"q": "kereta dan kelas ekonomi",
+"intent": "transport_ticket",
+"role": "sibling",
+"split": "cal"
+},
+{
+"qid": "12654-en",
+"pair": "12654",
+"lang": "en",
+"q": "please order one train ticket to los angeles",
+"intent": "transport_ticket",
+"role": "sibling",
+"split": "cal"
+},
+{
+"qid": "12654-id",
+"pair": "12654",
+"lang": "id",
+"q": "tolong pesan satu tiket kereta ke medan",
+"intent": "transport_ticket",
+"role": "sibling",
+"split": "cal"
+},
+{
+"qid": "12706-en",
+"pair": "12706",
+"lang": "en",
+"q": "book train ticket for this time",
+"intent": "transport_ticket",
+"role": "sibling",
+"split": "cal"
+},
+{
+"qid": "12706-id",
+"pair": "12706",
+"lang": "id",
+"q": "pesankan tiket kereta untuk kali ini",
+"intent": "transport_ticket",
+"role": "sibling",
+"split": "cal"
+},
+{
+"qid": "3045-en",
+"pair": "3045",
+"lang": "en",
+"q": "next alarm",
+"intent": "alarm_query",
+"role": "sibling",
+"split": "cal"
+},
+{
+"qid": "3045-id",
+"pair": "3045",
+"lang": "id",
+"q": "alarm selanjutnya",
+"intent": "alarm_query",
+"role": "sibling",
+"split": "cal"
+},
+{
+"qid": "1038-en",
+"pair": "1038",
+"lang": "en",
+"q": "is my school alarm set",
+"intent": "alarm_query",
+"role": "sibling",
+"split": "cal"
+},
+{
+"qid": "1038-id",
+"pair": "1038",
+"lang": "id",
+"q": "apakah alarm sekolah saya sudah disetel",
+"intent": "alarm_query",
+"role": "sibling",
+"split": "cal"
+},
+{
+"qid": "5541-en",
+"pair": "5541",
+"lang": "en",
+"q": "please let me know the morning alarm time for weekdays",
+"intent": "alarm_query",
+"role": "sibling",
+"split": "cal"
+},
+{
+"qid": "5541-id",
+"pair": "5541",
+"lang": "id",
+"q": "tolong beri tahu saya alarm pagi di hari kerja",
+"intent": "alarm_query",
+"role": "sibling",
+"split": "cal"
+},
+{
+"qid": "12044-en",
+"pair": "12044",
+"lang": "en",
+"q": "i'm starving what's good to eat in cincinnati",
+"intent": "recommendation_locations",
+"role": "sibling",
+"split": "cal"
+},
+{
+"qid": "12044-id",
+"pair": "12044",
+"lang": "id",
+"q": "saya lapar apa yang enak dimakan di bandung",
+"intent": "recommendation_locations",
+"role": "sibling",
+"split": "cal"
+},
+{
+"qid": "14421-en",
+"pair": "14421",
+"lang": "en",
+"q": "where is the nearest italian restaurant",
+"intent": "recommendation_locations",
+"role": "sibling",
+"split": "cal"
+},
+{
+"qid": "14421-id",
+"pair": "14421",
+"lang": "id",
+"q": "di mana restoran italia terdekat",
+"intent": "recommendation_locations",
+"role": "sibling",
+"split": "cal"
+},
+{
+"qid": "11675-en",
+"pair": "11675",
+"lang": "en",
+"q": "where is the closest restaurant",
+"intent": "recommendation_locations",
+"role": "sibling",
+"split": "cal"
+},
+{
+"qid": "11675-id",
+"pair": "11675",
+"lang": "id",
+"q": "di mana restoran terdekat",
+"intent": "recommendation_locations",
+"role": "sibling",
+"split": "cal"
+},
+{
+"qid": "16821-en",
+"pair": "16821",
+"lang": "en",
+"q": "open derek's contact information",
+"intent": "email_querycontact",
+"role": "sibling",
+"split": "cal"
+},
+{
+"qid": "16821-id",
+"pair": "16821",
+"lang": "id",
+"q": "buka kontak informasi budi",
+"intent": "email_querycontact",
+"role": "sibling",
+"split": "cal"
+},
+{
+"qid": "16588-en",
+"pair": "16588",
+"lang": "en",
+"q": "please delete the contacts that i haven't spoken to in three of months",
+"intent": "email_querycontact",
+"role": "sibling",
+"split": "cal"
+},
+{
+"qid": "16588-id",
+"pair": "16588",
+"lang": "id",
+"q": "tolong hapus kontak yang belum saya ajak bicara selama tiga bulan",
+"intent": "email_querycontact",
+"role": "sibling",
+"split": "cal"
+},
+{
+"qid": "16818-en",
+"pair": "16818",
+"lang": "en",
+"q": "please open my contact list",
+"intent": "email_querycontact",
+"role": "sibling",
+"split": "cal"
+},
+{
+"qid": "16818-id",
+"pair": "16818",
+"lang": "id",
+"q": "tolong buka daftar kontak saya",
+"intent": "email_querycontact",
+"role": "sibling",
+"split": "cal"
+},
+{
+"qid": "12322-en",
+"pair": "12322",
+"lang": "en",
+"q": "reserve a taxi",
+"intent": "transport_taxi",
+"role": "sibling",
+"split": "cal"
+},
+{
+"qid": "12322-id",
+"pair": "12322",
+"lang": "id",
+"q": "pesankan taksi",
+"intent": "transport_taxi",
+"role": "sibling",
+"split": "cal"
+},
+{
+"qid": "12352-en",
+"pair": "12352",
+"lang": "en",
+"q": "book a taxi to the airport for tomorrow morning",
+"intent": "transport_taxi",
+"role": "sibling",
+"split": "cal"
+},
+{
+"qid": "12352-id",
+"pair": "12352",
+"lang": "id",
+"q": "pesankan taksi ke bandara untuk besok pagi",
+"intent": "transport_taxi",
+"role": "sibling",
+"split": "cal"
+},
+{
+"qid": "12205-en",
+"pair": "12205",
+"lang": "en",
+"q": "could you please have uber be at my house in fifteen minutes",
+"intent": "transport_taxi",
+"role": "sibling",
+"split": "cal"
+},
+{
+"qid": "12205-id",
+"pair": "12205",
+"lang": "id",
+"q": "bisa tolong pesankan gocar sampai di rumah dalam lima belas menit",
+"intent": "transport_taxi",
+"role": "sibling",
+"split": "cal"
+},
+{
+"qid": "3840-en",
+"pair": "3840",
+"lang": "en",
+"q": "turn on the roomba",
+"intent": "iot_cleaning",
+"role": "oos",
+"split": "cal"
+},
+{
+"qid": "3840-id",
+"pair": "3840",
+"lang": "id",
+"q": "nyalakan robot penyedot debu xiaomi",
+"intent": "iot_cleaning",
+"role": "oos",
+"split": "cal"
+},
+{
+"qid": "5696-en",
+"pair": "5696",
+"lang": "en",
+"q": "start house cleaning",
+"intent": "iot_cleaning",
+"role": "oos",
+"split": "cal"
+},
+{
+"qid": "5696-id",
+"pair": "5696",
+"lang": "id",
+"q": "mulai bersihkan rumah",
+"intent": "iot_cleaning",
+"role": "oos",
+"split": "cal"
+},
+{
+"qid": "2834-en",
+"pair": "2834",
+"lang": "en",
+"q": "please have vacuum go for one hour",
+"intent": "iot_cleaning",
+"role": "oos",
+"split": "cal"
+},
+{
+"qid": "2834-id",
+"pair": "2834",
+"lang": "id",
+"q": "tolong vakum selama satu jam",
+"intent": "iot_cleaning",
+"role": "oos",
+"split": "cal"
+},
+{
+"qid": "2313-en",
+"pair": "2313",
+"lang": "en",
+"q": "lights down to seven",
+"intent": "iot_hue_lightdim",
+"role": "oos",
+"split": "cal"
+},
+{
+"qid": "2313-id",
+"pair": "2313",
+"lang": "id",
+"q": "redupkan lampu menjadi tujuh",
+"intent": "iot_hue_lightdim",
+"role": "oos",
+"split": "cal"
+},
+{
+"qid": "2499-en",
+"pair": "2499",
+"lang": "en",
+"q": "lights down",
+"intent": "iot_hue_lightdim",
+"role": "oos",
+"split": "cal"
+},
+{
+"qid": "2499-id",
+"pair": "2499",
+"lang": "id",
+"q": "matikan lampu",
+"intent": "iot_hue_lightdim",
+"role": "oos",
+"split": "cal"
+},
+{
+"qid": "4622-en",
+"pair": "4622",
+"lang": "en",
+"q": "dim the lights to level two",
+"intent": "iot_hue_lightdim",
+"role": "oos",
+"split": "cal"
+},
+{
+"qid": "4622-id",
+"pair": "4622",
+"lang": "id",
+"q": "redupkan lampu ke level dua",
+"intent": "iot_hue_lightdim",
+"role": "oos",
+"split": "cal"
+},
+{
+"qid": "2946-en",
+"pair": "2946",
+"lang": "en",
+"q": "alexa turn off the fan in the master bedroom",
+"intent": "iot_wemo_off",
+"role": "oos",
+"split": "cal"
+},
+{
+"qid": "2946-id",
+"pair": "2946",
+"lang": "id",
+"q": "alexa matikan kipas angin kamar tidur utama",
+"intent": "iot_wemo_off",
+"role": "oos",
+"split": "cal"
+},
+{
+"qid": "756-en",
+"pair": "756",
+"lang": "en",
+"q": "can you turn off wemo plug socket",
+"intent": "iot_wemo_off",
+"role": "oos",
+"split": "cal"
+},
+{
+"qid": "756-id",
+"pair": "756",
+"lang": "id",
+"q": "bisakah kau matikan stopkontak bardi plug",
+"intent": "iot_wemo_off",
+"role": "oos",
+"split": "cal"
+},
+{
+"qid": "3803-en",
+"pair": "3803",
+"lang": "en",
+"q": "please turn off the smart plug socket",
+"intent": "iot_wemo_off",
+"role": "oos",
+"split": "cal"
+},
+{
+"qid": "3803-id",
+"pair": "3803",
+"lang": "id",
+"q": "tolong matikan stopkontak colokan pintar",
+"intent": "iot_wemo_off",
+"role": "oos",
+"split": "cal"
+},
+{
+"qid": "5216-en",
+"pair": "5216",
+"lang": "en",
+"q": "get me the most recent news",
+"intent": "news_query",
+"role": "oos",
+"split": "cal"
+},
+{
+"qid": "5216-id",
+"pair": "5216",
+"lang": "id",
+"q": "berikan saya berita paling baru",
+"intent": "news_query",
+"role": "oos",
+"split": "cal"
+},
+{
+"qid": "5561-en",
+"pair": "5561",
+"lang": "en",
+"q": "read me the news for the day",
+"intent": "news_query",
+"role": "oos",
+"split": "cal"
+},
+{
+"qid": "5561-id",
+"pair": "5561",
+"lang": "id",
+"q": "bacakan saya berita hari ini",
+"intent": "news_query",
+"role": "oos",
+"split": "cal"
+},
+{
+"qid": "2590-en",
+"pair": "2590",
+"lang": "en",
+"q": "what's happening in world news today",
+"intent": "news_query",
+"role": "oos",
+"split": "cal"
+},
+{
+"qid": "2590-id",
+"pair": "2590",
+"lang": "id",
+"q": "apa yang terjadi di berita dunia hari ini",
+"intent": "news_query",
+"role": "oos",
+"split": "cal"
+},
+{
+"qid": "1910-en",
+"pair": "1910",
+"lang": "en",
+"q": "restaurant order status",
+"intent": "takeaway_query",
+"role": "oos",
+"split": "cal"
+},
+{
+"qid": "1910-id",
+"pair": "1910",
+"lang": "id",
+"q": "status pesanan restoran",
+"intent": "takeaway_query",
+"role": "oos",
+"split": "cal"
+},
+{
+"qid": "2741-en",
+"pair": "2741",
+"lang": "en",
+"q": "does my favorite restaurant do delivery",
+"intent": "takeaway_query",
+"role": "oos",
+"split": "cal"
+},
+{
+"qid": "2741-id",
+"pair": "2741",
+"lang": "id",
+"q": "apakah restoran favorit saya ada layanan pengiriman",
+"intent": "takeaway_query",
+"role": "oos",
+"split": "cal"
+},
+{
+"qid": "58-en",
+"pair": "58",
+"lang": "en",
+"q": "find my thai takeaways around grassmarket",
+"intent": "takeaway_query",
+"role": "oos",
+"split": "cal"
+},
+{
+"qid": "58-id",
+"pair": "58",
+"lang": "id",
+"q": "temukan layanan bawa pulang makanan sunda saya dekat simpangan depok",
+"intent": "takeaway_query",
+"role": "oos",
+"split": "cal"
+},
+{
+"qid": "7726-en",
+"pair": "7726",
+"lang": "en",
+"q": "i need to something every monday set a reminder for it",
+"intent": "calendar_set",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "7726-id",
+"pair": "7726",
+"lang": "id",
+"q": "saya perlu melakukan sesuatu setiap senin atur pengingat untuk itu",
+"intent": "calendar_set",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "8290-en",
+"pair": "8290",
+"lang": "en",
+"q": "open a reminder about next weeks managers meeting on tuesday",
+"intent": "calendar_set",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "8290-id",
+"pair": "8290",
+"lang": "id",
+"q": "buat pengingat untuk rapat manajer minggu depan hari selasa",
+"intent": "calendar_set",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "6789-en",
+"pair": "6789",
+"lang": "en",
+"q": "set meeting with joanna on saturday four p. m.",
+"intent": "calendar_set",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "6789-id",
+"pair": "6789",
+"lang": "id",
+"q": "buat pertemuan dengan dinda hari sabtu jam empat sore",
+"intent": "calendar_set",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "7181-en",
+"pair": "7181",
+"lang": "en",
+"q": "wake me at six am thursday so i have time for the meeting",
+"intent": "calendar_set",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "7181-id",
+"pair": "7181",
+"lang": "id",
+"q": "bangunkan saya jam enam pagi hari kamis agar saya punya waktu untuk rapat",
+"intent": "calendar_set",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "9110-en",
+"pair": "9110",
+"lang": "en",
+"q": "exhibition two thousand and seventeen mass on mar twenty five make a note of it on the corresponding date",
+"intent": "calendar_set",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "9110-id",
+"pair": "9110",
+"lang": "id",
+"q": "pameran misa dua ribu tujuh belas pada dua puluh lima maret buatlah catatan pada yang sesuai",
+"intent": "calendar_set",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "7291-en",
+"pair": "7291",
+"lang": "en",
+"q": "block one hour from ten tomorrow morning",
+"intent": "calendar_set",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "7291-id",
+"pair": "7291",
+"lang": "id",
+"q": "atur satu jam sebelum jam sepuluh besok pagi",
+"intent": "calendar_set",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "9112-en",
+"pair": "9112",
+"lang": "en",
+"q": "do add this on my calendar",
+"intent": "calendar_set",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "9112-id",
+"pair": "9112",
+"lang": "id",
+"q": "tambahkan ini ke kalender saya",
+"intent": "calendar_set",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "7863-en",
+"pair": "7863",
+"lang": "en",
+"q": "remind me to start supper this afternoon at five",
+"intent": "calendar_set",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "7863-id",
+"pair": "7863",
+"lang": "id",
+"q": "ingatkan aku mulai makan malam jam lima sore ini",
+"intent": "calendar_set",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "8260-en",
+"pair": "8260",
+"lang": "en",
+"q": "please alert me a day before jeff's birthday",
+"intent": "calendar_set",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "8260-id",
+"pair": "8260",
+"lang": "id",
+"q": "tolong ingatkan saya sehari sebelum ulang tahun joko",
+"intent": "calendar_set",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "8520-en",
+"pair": "8520",
+"lang": "en",
+"q": "add event to calendar app",
+"intent": "calendar_set",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "8520-id",
+"pair": "8520",
+"lang": "id",
+"q": "tambahkan acara ke kalender",
+"intent": "calendar_set",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "9014-en",
+"pair": "9014",
+"lang": "en",
+"q": "please set a notification on twenty third october about meeting with my colleague",
+"intent": "calendar_set",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "9014-id",
+"pair": "9014",
+"lang": "id",
+"q": "nyalakan pemberitahuan pada tanggal dua puluh tiga oktober untuk pertemuan dengan kolega saya",
+"intent": "calendar_set",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "6744-en",
+"pair": "6744",
+"lang": "en",
+"q": "put meeting with pawel for tomorrow ten am",
+"intent": "calendar_set",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "6744-id",
+"pair": "6744",
+"lang": "id",
+"q": "pasang pertemuan dengan parto besok jam sepuluh pagi di kalender",
+"intent": "calendar_set",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "8900-en",
+"pair": "8900",
+"lang": "en",
+"q": "set repeating reminder for every sunday",
+"intent": "calendar_set",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "8900-id",
+"pair": "8900",
+"lang": "id",
+"q": "pasang pengingat berulang untuk setiap hari minggu",
+"intent": "calendar_set",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "7549-en",
+"pair": "7549",
+"lang": "en",
+"q": "i want a meeting till three o'clock",
+"intent": "calendar_set",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "7549-id",
+"pair": "7549",
+"lang": "id",
+"q": "saya ingin rapat hingga jam tiga sore",
+"intent": "calendar_set",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "7140-en",
+"pair": "7140",
+"lang": "en",
+"q": "set a reminder to notify me one hour before lunch meeting",
+"intent": "calendar_set",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "7140-id",
+"pair": "7140",
+"lang": "id",
+"q": "buat pengingat untuk memberitahu saya satu jam sebelum pertemuan makan siang",
+"intent": "calendar_set",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "8387-en",
+"pair": "8387",
+"lang": "en",
+"q": "create reminder for laundry at eight p. m.",
+"intent": "calendar_set",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "8387-id",
+"pair": "8387",
+"lang": "id",
+"q": "buat pengingat untuk cuci baju pukul delapan malam",
+"intent": "calendar_set",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "8585-en",
+"pair": "8585",
+"lang": "en",
+"q": "remind me that i have a birthday party on the thirtieth",
+"intent": "calendar_set",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "8585-id",
+"pair": "8585",
+"lang": "id",
+"q": "ingatkan saya bahwa saya mengadakan pesta ulang tahun pada tanggal tiga puluh",
+"intent": "calendar_set",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "8140-en",
+"pair": "8140",
+"lang": "en",
+"q": "set a reminder for the thirteenth that i have a lunch with dale",
+"intent": "calendar_set",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "8140-id",
+"pair": "8140",
+"lang": "id",
+"q": "tolong atur pengingat untuk tanggal tiga belas karena saya ada makan siang dengan desta",
+"intent": "calendar_set",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "8261-en",
+"pair": "8261",
+"lang": "en",
+"q": "send me an alert and hour before my next appointment",
+"intent": "calendar_set",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "8261-id",
+"pair": "8261",
+"lang": "id",
+"q": "kirimkan saya peringatan satu jam sebelum janji saya berikutnya",
+"intent": "calendar_set",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "6878-en",
+"pair": "6878",
+"lang": "en",
+"q": "schedule a meeting with the accounting department on two thirty p. m. on friday",
+"intent": "calendar_set",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "6878-id",
+"pair": "6878",
+"lang": "id",
+"q": "jadwalkan pertemuan dengan departemen akuntansi jam dua tiga puluh siang di hari jumat",
+"intent": "calendar_set",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "7778-en",
+"pair": "7778",
+"lang": "en",
+"q": "remind me what i am doing on sunday afternoon",
+"intent": "calendar_set",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "7778-id",
+"pair": "7778",
+"lang": "id",
+"q": "ingatkan saya apa yang saya lakukan di hari minggu siang",
+"intent": "calendar_set",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "7567-en",
+"pair": "7567",
+"lang": "en",
+"q": "birthday",
+"intent": "calendar_set",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "7567-id",
+"pair": "7567",
+"lang": "id",
+"q": "ulang tahun",
+"intent": "calendar_set",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "8653-en",
+"pair": "8653",
+"lang": "en",
+"q": "remind me of the event in my calendar",
+"intent": "calendar_set",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "8653-id",
+"pair": "8653",
+"lang": "id",
+"q": "ingatkan saya tentang acara di kalender saya",
+"intent": "calendar_set",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "7463-en",
+"pair": "7463",
+"lang": "en",
+"q": "inform my group that the new meeting date is tomorrow",
+"intent": "calendar_set",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "7463-id",
+"pair": "7463",
+"lang": "id",
+"q": "beri tahu grup saya bahwa tanggal rapat baru adalah besok",
+"intent": "calendar_set",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "7455-en",
+"pair": "7455",
+"lang": "en",
+"q": "remind me about the party tomorrow",
+"intent": "calendar_set",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "7455-id",
+"pair": "7455",
+"lang": "id",
+"q": "ingatkan saya tentang pesta besok",
+"intent": "calendar_set",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "15777-en",
+"pair": "15777",
+"lang": "en",
+"q": "tell me if i have new emails",
+"intent": "email_query",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "15777-id",
+"pair": "15777",
+"lang": "id",
+"q": "beritahu saya kalau ada email baru",
+"intent": "email_query",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "16733-en",
+"pair": "16733",
+"lang": "en",
+"q": "show me the latest emails from amazon",
+"intent": "email_query",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "16733-id",
+"pair": "16733",
+"lang": "id",
+"q": "tunjukkan email terakhir dari amazon",
+"intent": "email_query",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "17069-en",
+"pair": "17069",
+"lang": "en",
+"q": "are there any new emails in outlook",
+"intent": "email_query",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "17069-id",
+"pair": "17069",
+"lang": "id",
+"q": "apa ada email baru di outlook",
+"intent": "email_query",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "16652-en",
+"pair": "16652",
+"lang": "en",
+"q": "did ben's email have an attachment",
+"intent": "email_query",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "16652-id",
+"pair": "16652",
+"lang": "id",
+"q": "apakah surel joko memiliki lampiran",
+"intent": "email_query",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "15785-en",
+"pair": "15785",
+"lang": "en",
+"q": "is there anything new in my mailbox",
+"intent": "email_query",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "15785-id",
+"pair": "15785",
+"lang": "id",
+"q": "apakah ada yang baru di kotak surat saya",
+"intent": "email_query",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "16772-en",
+"pair": "16772",
+"lang": "en",
+"q": "show all emails regarding the breach",
+"intent": "email_query",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "16772-id",
+"pair": "16772",
+"lang": "id",
+"q": "tampilkan semua email tentang pelanggaran",
+"intent": "email_query",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "17052-en",
+"pair": "17052",
+"lang": "en",
+"q": "search nandy",
+"intent": "email_query",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "17052-id",
+"pair": "17052",
+"lang": "id",
+"q": "cari budi",
+"intent": "email_query",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "16100-en",
+"pair": "16100",
+"lang": "en",
+"q": "please check email contain job listing",
+"intent": "email_query",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "16100-id",
+"pair": "16100",
+"lang": "id",
+"q": "tolong periksa surat elektronik yang berisi daftar pekerjaan",
+"intent": "email_query",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "16749-en",
+"pair": "16749",
+"lang": "en",
+"q": "are their any new emails for me today",
+"intent": "email_query",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "16749-id",
+"pair": "16749",
+"lang": "id",
+"q": "apakah ada emails baru untuk saya hari ini",
+"intent": "email_query",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "16098-en",
+"pair": "16098",
+"lang": "en",
+"q": "check unread emails from amy",
+"intent": "email_query",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "16098-id",
+"pair": "16098",
+"lang": "id",
+"q": "cek email yang belum dibaca dari amalia",
+"intent": "email_query",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "15904-en",
+"pair": "15904",
+"lang": "en",
+"q": "check my new emails and tell me what are they about",
+"intent": "email_query",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "15904-id",
+"pair": "15904",
+"lang": "id",
+"q": "cek email baru saya dan beritahu saya apa isinya",
+"intent": "email_query",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "16890-en",
+"pair": "16890",
+"lang": "en",
+"q": "what new email says",
+"intent": "email_query",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "16890-id",
+"pair": "16890",
+"lang": "id",
+"q": "apa yang dikatakan surel baru",
+"intent": "email_query",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "16766-en",
+"pair": "16766",
+"lang": "en",
+"q": "check new email",
+"intent": "email_query",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "16766-id",
+"pair": "16766",
+"lang": "id",
+"q": "periksa surel baru",
+"intent": "email_query",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "16317-en",
+"pair": "16317",
+"lang": "en",
+"q": "did i get new emails from sarah",
+"intent": "email_query",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "16317-id",
+"pair": "16317",
+"lang": "id",
+"q": "apakah saya mendapat surat elektronik baru dari sarah",
+"intent": "email_query",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "16712-en",
+"pair": "16712",
+"lang": "en",
+"q": "do i have any new email",
+"intent": "email_query",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "16712-id",
+"pair": "16712",
+"lang": "id",
+"q": "apa aku ada email baru",
+"intent": "email_query",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "16471-en",
+"pair": "16471",
+"lang": "en",
+"q": "check emails from john",
+"intent": "email_query",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "16471-id",
+"pair": "16471",
+"lang": "id",
+"q": "cek surat elektronik dari jono",
+"intent": "email_query",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "17119-en",
+"pair": "17119",
+"lang": "en",
+"q": "check any mail from amazon",
+"intent": "email_query",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "17119-id",
+"pair": "17119",
+"lang": "id",
+"q": "cek apakah ada email dari amazon",
+"intent": "email_query",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "16730-en",
+"pair": "16730",
+"lang": "en",
+"q": "please check new email from andy",
+"intent": "email_query",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "16730-id",
+"pair": "16730",
+"lang": "id",
+"q": "tolong cek email baru dari andy",
+"intent": "email_query",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "16089-en",
+"pair": "16089",
+"lang": "en",
+"q": "have i received new emails in the last ten minutes",
+"intent": "email_query",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "16089-id",
+"pair": "16089",
+"lang": "id",
+"q": "apakah saya menerima email baru di sepuluh menit terakhir",
+"intent": "email_query",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "17142-en",
+"pair": "17142",
+"lang": "en",
+"q": "what's in my inbox since we last looked",
+"intent": "email_query",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "17142-id",
+"pair": "17142",
+"lang": "id",
+"q": "ada apa aja di kotak masuk aku sejak terakhir kali kita lihat",
+"intent": "email_query",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "16677-en",
+"pair": "16677",
+"lang": "en",
+"q": "do i have any new emails in my inbox today",
+"intent": "email_query",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "16677-id",
+"pair": "16677",
+"lang": "id",
+"q": "apa aku ada email baru di kotak masuk aku hari ini",
+"intent": "email_query",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "16151-en",
+"pair": "16151",
+"lang": "en",
+"q": "check meeting schedule in todays mail",
+"intent": "email_query",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "16151-id",
+"pair": "16151",
+"lang": "id",
+"q": "cek jadwal rapat di surat hari ini",
+"intent": "email_query",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "16271-en",
+"pair": "16271",
+"lang": "en",
+"q": "refresh my inbox and inform me about new emails",
+"intent": "email_query",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "16271-id",
+"pair": "16271",
+"lang": "id",
+"q": "perbarui kotak masuk saya dan beritahukan tentang email baru",
+"intent": "email_query",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "16010-en",
+"pair": "16010",
+"lang": "en",
+"q": "tell me if i have any new messages in my inbox",
+"intent": "email_query",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "16010-id",
+"pair": "16010",
+"lang": "id",
+"q": "beritahu saya kalau saya punya pesan baru di kotak masuk saya",
+"intent": "email_query",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "16627-en",
+"pair": "16627",
+"lang": "en",
+"q": "check most current emails",
+"intent": "email_query",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "16627-id",
+"pair": "16627",
+"lang": "id",
+"q": "periksa email terbaru",
+"intent": "email_query",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "10756-en",
+"pair": "10756",
+"lang": "en",
+"q": "clear out the shopping list",
+"intent": "lists_remove",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "10756-id",
+"pair": "10756",
+"lang": "id",
+"q": "hapus daftar belanja",
+"intent": "lists_remove",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "10828-en",
+"pair": "10828",
+"lang": "en",
+"q": "erase all",
+"intent": "lists_remove",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "10828-id",
+"pair": "10828",
+"lang": "id",
+"q": "hapus semua",
+"intent": "lists_remove",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "11168-en",
+"pair": "11168",
+"lang": "en",
+"q": "trash my list",
+"intent": "lists_remove",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "11168-id",
+"pair": "11168",
+"lang": "id",
+"q": "buang daftar saya",
+"intent": "lists_remove",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "10895-en",
+"pair": "10895",
+"lang": "en",
+"q": "delete item from my list",
+"intent": "lists_remove",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "10895-id",
+"pair": "10895",
+"lang": "id",
+"q": "hapus barang dari daftar saya",
+"intent": "lists_remove",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "10846-en",
+"pair": "10846",
+"lang": "en",
+"q": "i don't have enough money to buy the nintendo switch right now can you please remove it on my amazon wishlist",
+"intent": "lists_remove",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "10846-id",
+"pair": "10846",
+"lang": "id",
+"q": "saya tidak punya cukup uang untuk membeli nintendo switch saat ini bisakah kamu menghapusnya dari daftar keinginan amazon saya",
+"intent": "lists_remove",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "11162-en",
+"pair": "11162",
+"lang": "en",
+"q": "i want to remove apples from list",
+"intent": "lists_remove",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "11162-id",
+"pair": "11162",
+"lang": "id",
+"q": "saya ingin menghapus apel dari daftar",
+"intent": "lists_remove",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "10527-en",
+"pair": "10527",
+"lang": "en",
+"q": "remove the list",
+"intent": "lists_remove",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "10527-id",
+"pair": "10527",
+"lang": "id",
+"q": "hapus daftar",
+"intent": "lists_remove",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "10843-en",
+"pair": "10843",
+"lang": "en",
+"q": "remove milk from my grocery list",
+"intent": "lists_remove",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "10843-id",
+"pair": "10843",
+"lang": "id",
+"q": "hapus susu dari daftar bahan makanan saya",
+"intent": "lists_remove",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "11053-en",
+"pair": "11053",
+"lang": "en",
+"q": "get rid of the list google",
+"intent": "lists_remove",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "11053-id",
+"pair": "11053",
+"lang": "id",
+"q": "google hapus daftar",
+"intent": "lists_remove",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "10824-en",
+"pair": "10824",
+"lang": "en",
+"q": "olly clear the list",
+"intent": "lists_remove",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "10824-id",
+"pair": "10824",
+"lang": "id",
+"q": "olly hapus daftar",
+"intent": "lists_remove",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "10427-en",
+"pair": "10427",
+"lang": "en",
+"q": "please clean my shopping list",
+"intent": "lists_remove",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "10427-id",
+"pair": "10427",
+"lang": "id",
+"q": "tolong bersihkan daftar belanjaan saya",
+"intent": "lists_remove",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "10770-en",
+"pair": "10770",
+"lang": "en",
+"q": "remove cereal from my shopping list",
+"intent": "lists_remove",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "10770-id",
+"pair": "10770",
+"lang": "id",
+"q": "hapus sereal dari daftar belanjaan saya",
+"intent": "lists_remove",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "10687-en",
+"pair": "10687",
+"lang": "en",
+"q": "if there is event of show then remove it",
+"intent": "lists_remove",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "10687-id",
+"pair": "10687",
+"lang": "id",
+"q": "jika ada acara pertunjukan hapus itu",
+"intent": "lists_remove",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "10990-en",
+"pair": "10990",
+"lang": "en",
+"q": "on my to dos remove mop kitchen",
+"intent": "lists_remove",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "10990-id",
+"pair": "10990",
+"lang": "id",
+"q": "di daftar yang harus dilakukan hapus mengepel dapur",
+"intent": "lists_remove",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "10430-en",
+"pair": "10430",
+"lang": "en",
+"q": "delete the first item on the list",
+"intent": "lists_remove",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "10430-id",
+"pair": "10430",
+"lang": "id",
+"q": "haous barang pertama dari daftar",
+"intent": "lists_remove",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "10674-en",
+"pair": "10674",
+"lang": "en",
+"q": "trash the current list",
+"intent": "lists_remove",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "10674-id",
+"pair": "10674",
+"lang": "id",
+"q": "buang daftar terkini",
+"intent": "lists_remove",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "10655-en",
+"pair": "10655",
+"lang": "en",
+"q": "remove the list called party time",
+"intent": "lists_remove",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "10655-id",
+"pair": "10655",
+"lang": "id",
+"q": "hapus daftar berjudul saatnya berpesta",
+"intent": "lists_remove",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "11133-en",
+"pair": "11133",
+"lang": "en",
+"q": "remove the guest list i created last week",
+"intent": "lists_remove",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "11133-id",
+"pair": "11133",
+"lang": "id",
+"q": "hapus daftar tamu yang saya buat minggu lalu",
+"intent": "lists_remove",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "10853-en",
+"pair": "10853",
+"lang": "en",
+"q": "take that off there",
+"intent": "lists_remove",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "10853-id",
+"pair": "10853",
+"lang": "id",
+"q": "lepaskan itu dari sana",
+"intent": "lists_remove",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "11098-en",
+"pair": "11098",
+"lang": "en",
+"q": "get rid of tax list from nineteen ninety",
+"intent": "lists_remove",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "11098-id",
+"pair": "11098",
+"lang": "id",
+"q": "hapus daftar pajak dari sembilan belas sembilan puluh",
+"intent": "lists_remove",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "10887-en",
+"pair": "10887",
+"lang": "en",
+"q": "delete my list",
+"intent": "lists_remove",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "10887-id",
+"pair": "10887",
+"lang": "id",
+"q": "hapus daftar saya",
+"intent": "lists_remove",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "10827-en",
+"pair": "10827",
+"lang": "en",
+"q": "delete list for groceries",
+"intent": "lists_remove",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "10827-id",
+"pair": "10827",
+"lang": "id",
+"q": "hapus daftar dari bahan makanan sehari hari",
+"intent": "lists_remove",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "11164-en",
+"pair": "11164",
+"lang": "en",
+"q": "away off from list",
+"intent": "lists_remove",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "11164-id",
+"pair": "11164",
+"lang": "id",
+"q": "hapus dari daftar",
+"intent": "lists_remove",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "10525-en",
+"pair": "10525",
+"lang": "en",
+"q": "remove my car payment on my calendar",
+"intent": "lists_remove",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "10525-id",
+"pair": "10525",
+"lang": "id",
+"q": "hapus pembayaran mobil saya dari kalender saya",
+"intent": "lists_remove",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "11085-en",
+"pair": "11085",
+"lang": "en",
+"q": "take out the milk from the shopping list",
+"intent": "lists_remove",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "11085-id",
+"pair": "11085",
+"lang": "id",
+"q": "hapus susu dari daftar belanja saya",
+"intent": "lists_remove",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "13215-en",
+"pair": "13215",
+"lang": "en",
+"q": "what is the quickest way to my work downtown without hitting any traffic",
+"intent": "transport_query",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "13215-id",
+"pair": "13215",
+"lang": "id",
+"q": "jalan apa yang tercepat dan tanpa kena macet untuk ke tempat kerja saya di pusat kota",
+"intent": "transport_query",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "12240-en",
+"pair": "12240",
+"lang": "en",
+"q": "what is the traffic like on my commute home at five",
+"intent": "transport_query",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "12240-id",
+"pair": "12240",
+"lang": "id",
+"q": "bagaimana lalu lintas di arah rumah aku di jam lima",
+"intent": "transport_query",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "12436-en",
+"pair": "12436",
+"lang": "en",
+"q": "how long will it take to get to the airport",
+"intent": "transport_query",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "12436-id",
+"pair": "12436",
+"lang": "id",
+"q": "berapa lama waktu perjalanan dari sini ke bandara",
+"intent": "transport_query",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "12707-en",
+"pair": "12707",
+"lang": "en",
+"q": "navigation search",
+"intent": "transport_query",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "12707-id",
+"pair": "12707",
+"lang": "id",
+"q": "cari navigasi",
+"intent": "transport_query",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "12189-en",
+"pair": "12189",
+"lang": "en",
+"q": "how do i get to the train station for a ticket",
+"intent": "transport_query",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "12189-id",
+"pair": "12189",
+"lang": "id",
+"q": "gimana cara ke stasiun kereta buat beli tiket",
+"intent": "transport_query",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "12800-en",
+"pair": "12800",
+"lang": "en",
+"q": "where is the public library",
+"intent": "transport_query",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "12800-id",
+"pair": "12800",
+"lang": "id",
+"q": "di mana perpustakaan umum",
+"intent": "transport_query",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "12473-en",
+"pair": "12473",
+"lang": "en",
+"q": "how do i get home from here",
+"intent": "transport_query",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "12473-id",
+"pair": "12473",
+"lang": "id",
+"q": "bagaimana saya pulang ke rumah dari sini",
+"intent": "transport_query",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "12310-en",
+"pair": "12310",
+"lang": "en",
+"q": "give me the list of available train tickets from edinburgh to leeds",
+"intent": "transport_query",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "12310-id",
+"pair": "12310",
+"lang": "id",
+"q": "beri saya daftar tiket kereta yang tersedia dari cirebon ke bekasi",
+"intent": "transport_query",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "12376-en",
+"pair": "12376",
+"lang": "en",
+"q": "what is the first metro to d. c.",
+"intent": "transport_query",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "12376-id",
+"pair": "12376",
+"lang": "id",
+"q": "jam berapa k. r. l. pertama ke jakarta",
+"intent": "transport_query",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "12797-en",
+"pair": "12797",
+"lang": "en",
+"q": "train times from near me to location",
+"intent": "transport_query",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "12797-id",
+"pair": "12797",
+"lang": "id",
+"q": "jadwal kereta dari sekitarku ke lokasi",
+"intent": "transport_query",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "12532-en",
+"pair": "12532",
+"lang": "en",
+"q": "lead the way to the place",
+"intent": "transport_query",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "12532-id",
+"pair": "12532",
+"lang": "id",
+"q": "tunjukkan cara pergi ke tempat",
+"intent": "transport_query",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "12294-en",
+"pair": "12294",
+"lang": "en",
+"q": "show me the train schedules to the metropolitan opera house",
+"intent": "transport_query",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "12294-id",
+"pair": "12294",
+"lang": "id",
+"q": "tampilkan jadwal kereta ke taman ismail marzuki",
+"intent": "transport_query",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "12343-en",
+"pair": "12343",
+"lang": "en",
+"q": "check time of ten thousand eight hundred and eighty seven train from luni station on tuesday",
+"intent": "transport_query",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "12343-id",
+"pair": "12343",
+"lang": "id",
+"q": "cek waktu kereta ciremai dari stasiun prujakan pada hari selasa",
+"intent": "transport_query",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "12263-en",
+"pair": "12263",
+"lang": "en",
+"q": "california",
+"intent": "transport_query",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "12263-id",
+"pair": "12263",
+"lang": "id",
+"q": "bandung",
+"intent": "transport_query",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "14465-en",
+"pair": "14465",
+"lang": "en",
+"q": "directions to disney land",
+"intent": "transport_query",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "14465-id",
+"pair": "14465",
+"lang": "id",
+"q": "petunjuk jalan ke dufan",
+"intent": "transport_query",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "12629-en",
+"pair": "12629",
+"lang": "en",
+"q": "what time does the first train depart from chicago",
+"intent": "transport_query",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "12629-id",
+"pair": "12629",
+"lang": "id",
+"q": "jam berapa kereta pertama berangkat dari bandung",
+"intent": "transport_query",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "12367-en",
+"pair": "12367",
+"lang": "en",
+"q": "what's the best way to sheffield",
+"intent": "transport_query",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "12367-id",
+"pair": "12367",
+"lang": "id",
+"q": "apa jalan terbaik menuju banten",
+"intent": "transport_query",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "12818-en",
+"pair": "12818",
+"lang": "en",
+"q": "how much is a train ticket to chicago",
+"intent": "transport_query",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "12818-id",
+"pair": "12818",
+"lang": "id",
+"q": "berapa harga tiket kereta ke padang",
+"intent": "transport_query",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "12354-en",
+"pair": "12354",
+"lang": "en",
+"q": "give me the train time",
+"intent": "transport_query",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "12354-id",
+"pair": "12354",
+"lang": "id",
+"q": "beri aku jadwal kereta",
+"intent": "transport_query",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "12604-en",
+"pair": "12604",
+"lang": "en",
+"q": "how do i book a train ticket online",
+"intent": "transport_query",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "12604-id",
+"pair": "12604",
+"lang": "id",
+"q": "bagaimana cara saya memesan tiket kereta secara daring",
+"intent": "transport_query",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "12835-en",
+"pair": "12835",
+"lang": "en",
+"q": "what time does the train to place leave",
+"intent": "transport_query",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "12835-id",
+"pair": "12835",
+"lang": "id",
+"q": "jam berapa kereta ke tempat berangkat",
+"intent": "transport_query",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "12261-en",
+"pair": "12261",
+"lang": "en",
+"q": "tell me my options for a train to los angles next wednesday or thursday",
+"intent": "transport_query",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "12261-id",
+"pair": "12261",
+"lang": "id",
+"q": "kasih tahu pilihan apa aja yang ada buat kereta ke arah bekasi untuk hari rabu atau kamis depan",
+"intent": "transport_query",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "12264-en",
+"pair": "12264",
+"lang": "en",
+"q": "new york",
+"intent": "transport_query",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "12264-id",
+"pair": "12264",
+"lang": "id",
+"q": "jakarta",
+"intent": "transport_query",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "14214-en",
+"pair": "14214",
+"lang": "en",
+"q": "find the ways of travel for the same",
+"intent": "transport_query",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "14214-id",
+"pair": "14214",
+"lang": "id",
+"q": "cari cara perjalanan untuk yang sama",
+"intent": "transport_query",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "12402-en",
+"pair": "12402",
+"lang": "en",
+"q": "when does the next train traveling the city leave here",
+"intent": "transport_query",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "12402-id",
+"pair": "12402",
+"lang": "id",
+"q": "kapan kereta selanjutnya tujuan kota dari sini",
+"intent": "transport_query",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "3694-en",
+"pair": "3694",
+"lang": "en",
+"q": "i need an alarm set for five hundred and thirty am tomorrow",
+"intent": "alarm_set",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "3694-id",
+"pair": "3694",
+"lang": "id",
+"q": "saya perlu alarm untuk jam lima tiga puluh pagi besok",
+"intent": "alarm_set",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "2134-en",
+"pair": "2134",
+"lang": "en",
+"q": "wake me up",
+"intent": "alarm_set",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "2134-id",
+"pair": "2134",
+"lang": "id",
+"q": "bangunkan saya",
+"intent": "alarm_set",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "4654-en",
+"pair": "4654",
+"lang": "en",
+"q": "set an alarm for six thirty am",
+"intent": "alarm_set",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "4654-id",
+"pair": "4654",
+"lang": "id",
+"q": "atur alarm untuk jam enam tiga puluh pagi",
+"intent": "alarm_set",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "533-en",
+"pair": "533",
+"lang": "en",
+"q": "set an alarm for nine am",
+"intent": "alarm_set",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "533-id",
+"pair": "533",
+"lang": "id",
+"q": "atur alarm pukul sembilan pagi",
+"intent": "alarm_set",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "3213-en",
+"pair": "3213",
+"lang": "en",
+"q": "set a new alarm for that time",
+"intent": "alarm_set",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "3213-id",
+"pair": "3213",
+"lang": "id",
+"q": "atur alarm baru untuk waktu itu",
+"intent": "alarm_set",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "612-en",
+"pair": "612",
+"lang": "en",
+"q": "please ring the wake up alarm at eight am next saturday",
+"intent": "alarm_set",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "612-id",
+"pair": "612",
+"lang": "id",
+"q": "tolong bunyikan alarm bangun tidur jam delapan pagi sabtu depan",
+"intent": "alarm_set",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "2334-en",
+"pair": "2334",
+"lang": "en",
+"q": "add an alarm for tomorrow morning at six am",
+"intent": "alarm_set",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "2334-id",
+"pair": "2334",
+"lang": "id",
+"q": "tambahkan alarm besok pagi pukul enam pagi",
+"intent": "alarm_set",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "4601-en",
+"pair": "4601",
+"lang": "en",
+"q": "tell me when it is five p. m.",
+"intent": "alarm_set",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "4601-id",
+"pair": "4601",
+"lang": "id",
+"q": "beri tahu saya kapan pukul lima sore",
+"intent": "alarm_set",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "4319-en",
+"pair": "4319",
+"lang": "en",
+"q": "i need to get up at ten tomorrow",
+"intent": "alarm_set",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "4319-id",
+"pair": "4319",
+"lang": "id",
+"q": "saya perlu bangun jam sepuluh besok",
+"intent": "alarm_set",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "2167-en",
+"pair": "2167",
+"lang": "en",
+"q": "get me up in half an hour",
+"intent": "alarm_set",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "2167-id",
+"pair": "2167",
+"lang": "id",
+"q": "bangunkan saya dalam setengah jam",
+"intent": "alarm_set",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "3986-en",
+"pair": "3986",
+"lang": "en",
+"q": "set an alarm at six am",
+"intent": "alarm_set",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "3986-id",
+"pair": "3986",
+"lang": "id",
+"q": "atur alarm jam enam pagi",
+"intent": "alarm_set",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "8882-en",
+"pair": "8882",
+"lang": "en",
+"q": "make an alarm for the meeting with bob at seven today",
+"intent": "alarm_set",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "8882-id",
+"pair": "8882",
+"lang": "id",
+"q": "buat alarm untuk rapat dengan budi pukul tujuh hari ini",
+"intent": "alarm_set",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "5365-en",
+"pair": "5365",
+"lang": "en",
+"q": "set alarm six am",
+"intent": "alarm_set",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "5365-id",
+"pair": "5365",
+"lang": "id",
+"q": "atur alarm pukul enam pagi",
+"intent": "alarm_set",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "8741-en",
+"pair": "8741",
+"lang": "en",
+"q": "set an alert for two p. m.",
+"intent": "alarm_set",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "8741-id",
+"pair": "8741",
+"lang": "id",
+"q": "atur pengingat untuk jam dua siang",
+"intent": "alarm_set",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "5043-en",
+"pair": "5043",
+"lang": "en",
+"q": "set my alarm for twelve p. m.",
+"intent": "alarm_set",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "5043-id",
+"pair": "5043",
+"lang": "id",
+"q": "atur alarm saya untuk jam dua belas siang",
+"intent": "alarm_set",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "174-en",
+"pair": "174",
+"lang": "en",
+"q": "set wake up thursday seven am",
+"intent": "alarm_set",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "174-id",
+"pair": "174",
+"lang": "id",
+"q": "atur bangun kamis jam tujuh pagi",
+"intent": "alarm_set",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "5475-en",
+"pair": "5475",
+"lang": "en",
+"q": "i need you to get me up at six am",
+"intent": "alarm_set",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "5475-id",
+"pair": "5475",
+"lang": "id",
+"q": "bangunkan saya jam enam pagi",
+"intent": "alarm_set",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "4081-en",
+"pair": "4081",
+"lang": "en",
+"q": "i want to set an alarm when i'm driving home tomorrow to remember to stop at the store and get food",
+"intent": "alarm_set",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "4081-id",
+"pair": "4081",
+"lang": "id",
+"q": "saya ingin mengatur alarm saat saya di jalan pulang besok untuk mampir di toko dan cari makanan",
+"intent": "alarm_set",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "2564-en",
+"pair": "2564",
+"lang": "en",
+"q": "please set the alarm for next friday at six thirty am",
+"intent": "alarm_set",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "2564-id",
+"pair": "2564",
+"lang": "id",
+"q": "tolong atur alarm untuk jumat depan pukul enam tiga puluh pagi",
+"intent": "alarm_set",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "4930-en",
+"pair": "4930",
+"lang": "en",
+"q": "turn on an alarm for three thirty p. m. today",
+"intent": "alarm_set",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "4930-id",
+"pair": "4930",
+"lang": "id",
+"q": "nyalakan alarm untuk pukul tiga tiga puluh sore hari ini",
+"intent": "alarm_set",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "1913-en",
+"pair": "1913",
+"lang": "en",
+"q": "wake me up at five am",
+"intent": "alarm_set",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "1913-id",
+"pair": "1913",
+"lang": "id",
+"q": "bangunkan saya jam lima pagi",
+"intent": "alarm_set",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "8867-en",
+"pair": "8867",
+"lang": "en",
+"q": "olly set alarm for reminder",
+"intent": "alarm_set",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "8867-id",
+"pair": "8867",
+"lang": "id",
+"q": "olly atur alarm untuk pengingat",
+"intent": "alarm_set",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "3398-en",
+"pair": "3398",
+"lang": "en",
+"q": "please set my alarm for five p. m.",
+"intent": "alarm_set",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "3398-id",
+"pair": "3398",
+"lang": "id",
+"q": "atur alarm saya pukul lima sore",
+"intent": "alarm_set",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "4848-en",
+"pair": "4848",
+"lang": "en",
+"q": "wake me up in thirty minutes",
+"intent": "alarm_set",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "4848-id",
+"pair": "4848",
+"lang": "id",
+"q": "bangunkan saya dalam tiga puluh menit",
+"intent": "alarm_set",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "8731-en",
+"pair": "8731",
+"lang": "en",
+"q": "set a repeating reminder alarm for the facebook event i have to attend on seventh april",
+"intent": "alarm_set",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "8731-id",
+"pair": "8731",
+"lang": "id",
+"q": "atur alarm pengingat berulang untuk acara facebook yang harus saya hadiri tanggal tujuh april",
+"intent": "alarm_set",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "11999-en",
+"pair": "11999",
+"lang": "en",
+"q": "tell me all events for today in my city",
+"intent": "recommendation_events",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "11999-id",
+"pair": "11999",
+"lang": "id",
+"q": "beritau saya semua acara hari ini di kota saya",
+"intent": "recommendation_events",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "11782-en",
+"pair": "11782",
+"lang": "en",
+"q": "are there any special events near me this weekend",
+"intent": "recommendation_events",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "11782-id",
+"pair": "11782",
+"lang": "id",
+"q": "apakah ada acara spesial di sekitar saya di akhir pekan ini",
+"intent": "recommendation_events",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "11644-en",
+"pair": "11644",
+"lang": "en",
+"q": "show me events in sacramento",
+"intent": "recommendation_events",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "11644-id",
+"pair": "11644",
+"lang": "id",
+"q": "perlihatkan acara acara di depok",
+"intent": "recommendation_events",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "11582-en",
+"pair": "11582",
+"lang": "en",
+"q": "is there anything happening on jazz scene around edinburgh",
+"intent": "recommendation_events",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "11582-id",
+"pair": "11582",
+"lang": "id",
+"q": "apakah ada suatu event di dunia jazz di sekitar jakarta",
+"intent": "recommendation_events",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "11905-en",
+"pair": "11905",
+"lang": "en",
+"q": "olly tell me about activities in my area this weekend",
+"intent": "recommendation_events",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "11905-id",
+"pair": "11905",
+"lang": "id",
+"q": "olly beri tahu saya aktivitas di area saya akhir pekan ini",
+"intent": "recommendation_events",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "12098-en",
+"pair": "12098",
+"lang": "en",
+"q": "show me nearby musical events",
+"intent": "recommendation_events",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "12098-id",
+"pair": "12098",
+"lang": "id",
+"q": "tunjukkan event musikal terdekat",
+"intent": "recommendation_events",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "11643-en",
+"pair": "11643",
+"lang": "en",
+"q": "what events are happening soon",
+"intent": "recommendation_events",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "11643-id",
+"pair": "11643",
+"lang": "id",
+"q": "acara apa saja yang akan digelar dalam waktu dekat",
+"intent": "recommendation_events",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "11685-en",
+"pair": "11685",
+"lang": "en",
+"q": "i would be happy if you update me the events going on our area",
+"intent": "recommendation_events",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "11685-id",
+"pair": "11685",
+"lang": "id",
+"q": "saya akan senang bisa anda memberikan update tentang event yang diadakan di area kita",
+"intent": "recommendation_events",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "11616-en",
+"pair": "11616",
+"lang": "en",
+"q": "are there any events going on downtown tonight",
+"intent": "recommendation_events",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "11616-id",
+"pair": "11616",
+"lang": "id",
+"q": "apakah ada acara yang diadakan di pusat kota malam ini",
+"intent": "recommendation_events",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "12008-en",
+"pair": "12008",
+"lang": "en",
+"q": "are there any fun events in la today",
+"intent": "recommendation_events",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "12008-id",
+"pair": "12008",
+"lang": "id",
+"q": "apa ada acara yang menyenangkan hari ini di depok",
+"intent": "recommendation_events",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "11681-en",
+"pair": "11681",
+"lang": "en",
+"q": "please show me marathon nearby me",
+"intent": "recommendation_events",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "11681-id",
+"pair": "11681",
+"lang": "id",
+"q": "tolong tampilkan maraton dekat saya",
+"intent": "recommendation_events",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "12073-en",
+"pair": "12073",
+"lang": "en",
+"q": "refer local current events",
+"intent": "recommendation_events",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "12073-id",
+"pair": "12073",
+"lang": "id",
+"q": "beritahukan event lokal saat ini",
+"intent": "recommendation_events",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "12070-en",
+"pair": "12070",
+"lang": "en",
+"q": "when does panama city mall open",
+"intent": "recommendation_events",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "12070-id",
+"pair": "12070",
+"lang": "id",
+"q": "kapan lippo mall puri buka",
+"intent": "recommendation_events",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "12054-en",
+"pair": "12054",
+"lang": "en",
+"q": "what's happening around town",
+"intent": "recommendation_events",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "12054-id",
+"pair": "12054",
+"lang": "id",
+"q": "apa yang terjadi di sekitar kota",
+"intent": "recommendation_events",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "11844-en",
+"pair": "11844",
+"lang": "en",
+"q": "anything interesting going on in the bay area",
+"intent": "recommendation_events",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "11844-id",
+"pair": "11844",
+"lang": "id",
+"q": "apa ada suatu acara menarik di ancol",
+"intent": "recommendation_events",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "11650-en",
+"pair": "11650",
+"lang": "en",
+"q": "both young drivers and provisional drivers crash more often than other drivers because they have not yet had the wide range of experiences they need to drive safely by themselves research has shown that driving experience is a major factor in reducing road crashes and that the safest time for young drivers is when they are driving under supervision while learning",
+"intent": "recommendation_events",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "11650-id",
+"pair": "11650",
+"lang": "id",
+"q": "kedua pengemudi muda dan pengemudi sementara lebih sering mengalami kecelakaan daripada pengemudi lain karena mereka belum memiliki berbagai pengalaman yang mereka butuhkan untuk mengemudi dengan aman berdasarkan penelitian mereka menunjukkan bahwa pengalaman berkendara merupakan faktor utama dalam mengurangi kecelakaan di jalan raya dan waktu teraman bagi pengemudi muda adalah saat mereka mengemudi di bawah pengawasan sambil belajar",
+"intent": "recommendation_events",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "11610-en",
+"pair": "11610",
+"lang": "en",
+"q": "give me the list of circus shows going on in the city right now",
+"intent": "recommendation_events",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "11610-id",
+"pair": "11610",
+"lang": "id",
+"q": "berikan saya daftar pertunjukan pertunjukan sirkus yang ada di kota saat ini",
+"intent": "recommendation_events",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "11798-en",
+"pair": "11798",
+"lang": "en",
+"q": "what's the next event at the library",
+"intent": "recommendation_events",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "11798-id",
+"pair": "11798",
+"lang": "id",
+"q": "apa acara selanjutnya di perpustakaan",
+"intent": "recommendation_events",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "11845-en",
+"pair": "11845",
+"lang": "en",
+"q": "olly hit me up with some exciting events in the bay area",
+"intent": "recommendation_events",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "11845-id",
+"pair": "11845",
+"lang": "id",
+"q": "olly beritahu saya acara yang sangat menarik di area pantai indah kapuk",
+"intent": "recommendation_events",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "11600-en",
+"pair": "11600",
+"lang": "en",
+"q": "what movie can i watch tonight on the theater here in boston",
+"intent": "recommendation_events",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "11600-id",
+"pair": "11600",
+"lang": "id",
+"q": "film apa yang bisa saya tonton malam ini di bioskop di jakarta",
+"intent": "recommendation_events",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "11767-en",
+"pair": "11767",
+"lang": "en",
+"q": "olly what events are happening in pondichery this weekend",
+"intent": "recommendation_events",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "11767-id",
+"pair": "11767",
+"lang": "id",
+"q": "olly event apa yang sedang diadakan di bogor akhir pekan ini",
+"intent": "recommendation_events",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "11598-en",
+"pair": "11598",
+"lang": "en",
+"q": "please let me know the dog shows events going on in my home town",
+"intent": "recommendation_events",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "11598-id",
+"pair": "11598",
+"lang": "id",
+"q": "beri tahu saya acara kontes pertunjukan anjing yang berlangsung di kota asal saya",
+"intent": "recommendation_events",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "11705-en",
+"pair": "11705",
+"lang": "en",
+"q": "show me painting exhibition in bay area",
+"intent": "recommendation_events",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "11705-id",
+"pair": "11705",
+"lang": "id",
+"q": "tunjukkan pameran lukisan di teluk ambon",
+"intent": "recommendation_events",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "11969-en",
+"pair": "11969",
+"lang": "en",
+"q": "is there anything special going on nearby",
+"intent": "recommendation_events",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "11969-id",
+"pair": "11969",
+"lang": "id",
+"q": "apakah ada sesuatu yang khusus terjadi di sekitar",
+"intent": "recommendation_events",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "11770-en",
+"pair": "11770",
+"lang": "en",
+"q": "any events this weekend in pondichery",
+"intent": "recommendation_events",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "11770-id",
+"pair": "11770",
+"lang": "id",
+"q": "acara apa saja saat akhir pekan di bandung",
+"intent": "recommendation_events",
+"role": "gold",
+"split": "test"
+},
+{
+"qid": "8904-en",
+"pair": "8904",
+"lang": "en",
+"q": "information of recent events",
+"intent": "calendar_query",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "8904-id",
+"pair": "8904",
+"lang": "id",
+"q": "informasi tentang peristiwa baru-baru ini",
+"intent": "calendar_query",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "8681-en",
+"pair": "8681",
+"lang": "en",
+"q": "is it any ones birthday",
+"intent": "calendar_query",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "8681-id",
+"pair": "8681",
+"lang": "id",
+"q": "apakah ada hari ulang tahun seseorang",
+"intent": "calendar_query",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "8674-en",
+"pair": "8674",
+"lang": "en",
+"q": "where is my meeting at nine am",
+"intent": "calendar_query",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "8674-id",
+"pair": "8674",
+"lang": "id",
+"q": "dimana rapat saya jam sembilan pagi",
+"intent": "calendar_query",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "7316-en",
+"pair": "7316",
+"lang": "en",
+"q": "do i have any appointments",
+"intent": "calendar_query",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "7316-id",
+"pair": "7316",
+"lang": "id",
+"q": "apakah saya punya suatu janji",
+"intent": "calendar_query",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "7539-en",
+"pair": "7539",
+"lang": "en",
+"q": "do i have anything going on",
+"intent": "calendar_query",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "7539-id",
+"pair": "7539",
+"lang": "id",
+"q": "apakah saya memiliki sesuatu yang terjadi",
+"intent": "calendar_query",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "7502-en",
+"pair": "7502",
+"lang": "en",
+"q": "what is on the agenda for the four p. m. meeting with joe",
+"intent": "calendar_query",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "7502-id",
+"pair": "7502",
+"lang": "id",
+"q": "apa yang ada di agenda untuk rapat jam empat sore dengan joe",
+"intent": "calendar_query",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "16947-en",
+"pair": "16947",
+"lang": "en",
+"q": "reply email",
+"intent": "email_sendemail",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "16947-id",
+"pair": "16947",
+"lang": "id",
+"q": "balas email",
+"intent": "email_sendemail",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "16729-en",
+"pair": "16729",
+"lang": "en",
+"q": "respond to my email from bob letting them know i'll see them tomorrow",
+"intent": "email_sendemail",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "16729-id",
+"pair": "16729",
+"lang": "id",
+"q": "balas email saya dari bob beritahukan kalau saya akan bertemu mereka besok",
+"intent": "email_sendemail",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "16872-en",
+"pair": "16872",
+"lang": "en",
+"q": "find naty from my contacts and send her an email",
+"intent": "email_sendemail",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "16872-id",
+"pair": "16872",
+"lang": "id",
+"q": "cari kiki di daftar kontak saya dan kirimkan dia surel",
+"intent": "email_sendemail",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "15857-en",
+"pair": "15857",
+"lang": "en",
+"q": "please send to new email address listed",
+"intent": "email_sendemail",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "15857-id",
+"pair": "15857",
+"lang": "id",
+"q": "tolong kirim ke alamat email baru yang tertera",
+"intent": "email_sendemail",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "16591-en",
+"pair": "16591",
+"lang": "en",
+"q": "i just got an email from bill i need to answer it right now",
+"intent": "email_sendemail",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "16591-id",
+"pair": "16591",
+"lang": "id",
+"q": "aku baru aja dapat email dari bill aku harus balas sekarang juga",
+"intent": "email_sendemail",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "17151-en",
+"pair": "17151",
+"lang": "en",
+"q": "my friend john has sent me a invitation card to his newly bought home say thanks to him in his mail id",
+"intent": "email_sendemail",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "17151-id",
+"pair": "17151",
+"lang": "id",
+"q": "teman saya joko telah mengirim kan saya kartu undangan untuk pembelian rumah baru ucapkan terimakasih kepadanya di id emailnya",
+"intent": "email_sendemail",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "6997-en",
+"pair": "6997",
+"lang": "en",
+"q": "remove succeeding event",
+"intent": "calendar_remove",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "6997-id",
+"pair": "6997",
+"lang": "id",
+"q": "hapus semua acara yang sudah berhasil",
+"intent": "calendar_remove",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "7878-en",
+"pair": "7878",
+"lang": "en",
+"q": "erase my calendar",
+"intent": "calendar_remove",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "7878-id",
+"pair": "7878",
+"lang": "id",
+"q": "hapus kalender saya",
+"intent": "calendar_remove",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "7609-en",
+"pair": "7609",
+"lang": "en",
+"q": "remove meeting reminder for tuesday",
+"intent": "calendar_remove",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "7609-id",
+"pair": "7609",
+"lang": "id",
+"q": "hapus pengingat rapat untuk selasa",
+"intent": "calendar_remove",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "9088-en",
+"pair": "9088",
+"lang": "en",
+"q": "wipe everything on my calendar",
+"intent": "calendar_remove",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "9088-id",
+"pair": "9088",
+"lang": "id",
+"q": "hapus semuanya dari kalender saya",
+"intent": "calendar_remove",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "8276-en",
+"pair": "8276",
+"lang": "en",
+"q": "remove my next scheduled appointment please",
+"intent": "calendar_remove",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "8276-id",
+"pair": "8276",
+"lang": "id",
+"q": "hapus janji saya berikutnya yang sudah dijadwalkan",
+"intent": "calendar_remove",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "7912-en",
+"pair": "7912",
+"lang": "en",
+"q": "alexa remove dinner with mike from my calendar",
+"intent": "calendar_remove",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "7912-id",
+"pair": "7912",
+"lang": "id",
+"q": "alexa hapus makan malam dengan dodi dari kalender saya",
+"intent": "calendar_remove",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "10999-en",
+"pair": "10999",
+"lang": "en",
+"q": "say the list",
+"intent": "lists_query",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "10999-id",
+"pair": "10999",
+"lang": "id",
+"q": "berikan daftar",
+"intent": "lists_query",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "10931-en",
+"pair": "10931",
+"lang": "en",
+"q": "what is on my playlist",
+"intent": "lists_query",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "10931-id",
+"pair": "10931",
+"lang": "id",
+"q": "apa yang ada di daftar putar saya",
+"intent": "lists_query",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "10804-en",
+"pair": "10804",
+"lang": "en",
+"q": "read my grocery list",
+"intent": "lists_query",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "10804-id",
+"pair": "10804",
+"lang": "id",
+"q": "bacakan daftar belanja saya",
+"intent": "lists_query",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "10868-en",
+"pair": "10868",
+"lang": "en",
+"q": "olly anything else left on the list",
+"intent": "lists_query",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "10868-id",
+"pair": "10868",
+"lang": "id",
+"q": "olly adakah hal lain yang tertinggal di daftar",
+"intent": "lists_query",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "11166-en",
+"pair": "11166",
+"lang": "en",
+"q": "open google keep",
+"intent": "lists_query",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "11166-id",
+"pair": "11166",
+"lang": "id",
+"q": "buka google keep",
+"intent": "lists_query",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "11107-en",
+"pair": "11107",
+"lang": "en",
+"q": "what are my current list",
+"intent": "lists_query",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "11107-id",
+"pair": "11107",
+"lang": "id",
+"q": "apa daftar saya saat ini",
+"intent": "lists_query",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "10563-en",
+"pair": "10563",
+"lang": "en",
+"q": "can you create a list for me",
+"intent": "lists_createoradd",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "10563-id",
+"pair": "10563",
+"lang": "id",
+"q": "dapatkan kamu membuat daftar untuk saya",
+"intent": "lists_createoradd",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "10678-en",
+"pair": "10678",
+"lang": "en",
+"q": "add spent five dollars in my expenses list",
+"intent": "lists_createoradd",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "10678-id",
+"pair": "10678",
+"lang": "id",
+"q": "tambahkan menghabiskan tujuh puluh ribu rupiah ke daftar pengeluaran",
+"intent": "lists_createoradd",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "10812-en",
+"pair": "10812",
+"lang": "en",
+"q": "add bananas to my shopping list",
+"intent": "lists_createoradd",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "10812-id",
+"pair": "10812",
+"lang": "id",
+"q": "tambahkan pisang ke daftar belanja saya",
+"intent": "lists_createoradd",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "10816-en",
+"pair": "10816",
+"lang": "en",
+"q": "create a playlist",
+"intent": "lists_createoradd",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "10816-id",
+"pair": "10816",
+"lang": "id",
+"q": "buat daftar putar",
+"intent": "lists_createoradd",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "10898-en",
+"pair": "10898",
+"lang": "en",
+"q": "please add list of things to buy for party",
+"intent": "lists_createoradd",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "10898-id",
+"pair": "10898",
+"lang": "id",
+"q": "tolong tambahkan daftar barang yang harus dibeli untuk pesta",
+"intent": "lists_createoradd",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "10940-en",
+"pair": "10940",
+"lang": "en",
+"q": "make a new shopping list",
+"intent": "lists_createoradd",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "10940-id",
+"pair": "10940",
+"lang": "id",
+"q": "buat daftar belanja baru",
+"intent": "lists_createoradd",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "12606-en",
+"pair": "12606",
+"lang": "en",
+"q": "i need to get a ticket via train to orlando from hwood",
+"intent": "transport_ticket",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "12606-id",
+"pair": "12606",
+"lang": "id",
+"q": "saya butuh tiket kereta tujuan malang dari cirebon",
+"intent": "transport_ticket",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "12724-en",
+"pair": "12724",
+"lang": "en",
+"q": "find me a train ticket to boston",
+"intent": "transport_ticket",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "12724-id",
+"pair": "12724",
+"lang": "id",
+"q": "carikan saya tiket kereta ke medan",
+"intent": "transport_ticket",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "12291-en",
+"pair": "12291",
+"lang": "en",
+"q": "ticket for bombay",
+"intent": "transport_ticket",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "12291-id",
+"pair": "12291",
+"lang": "id",
+"q": "tiket ke jakarta",
+"intent": "transport_ticket",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "12873-en",
+"pair": "12873",
+"lang": "en",
+"q": "train ticket",
+"intent": "transport_ticket",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "12873-id",
+"pair": "12873",
+"lang": "id",
+"q": "tiket kereta",
+"intent": "transport_ticket",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "12607-en",
+"pair": "12607",
+"lang": "en",
+"q": "i need to get a ticket via train to orlando from hwood",
+"intent": "transport_ticket",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "12607-id",
+"pair": "12607",
+"lang": "id",
+"q": "aku harus beli tiket kereta ke bekasi dari jakarta barat",
+"intent": "transport_ticket",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "12127-en",
+"pair": "12127",
+"lang": "en",
+"q": "i need to go to dundee at five am on sunday by train",
+"intent": "transport_ticket",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "12127-id",
+"pair": "12127",
+"lang": "id",
+"q": "aku harus naik kereta ke semarang di hari minggu jam lima pagi",
+"intent": "transport_ticket",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "4851-en",
+"pair": "4851",
+"lang": "en",
+"q": "is my alarm set",
+"intent": "alarm_query",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "4851-id",
+"pair": "4851",
+"lang": "id",
+"q": "apakah alarm saya sudah diatur",
+"intent": "alarm_query",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "4121-en",
+"pair": "4121",
+"lang": "en",
+"q": "what time have you set the alarm",
+"intent": "alarm_query",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "4121-id",
+"pair": "4121",
+"lang": "id",
+"q": "pukul berapa kamu mengatur alarm",
+"intent": "alarm_query",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "3870-en",
+"pair": "3870",
+"lang": "en",
+"q": "what is the wake up time for my alarm i have set for the flight this weekend",
+"intent": "alarm_query",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "3870-id",
+"pair": "3870",
+"lang": "id",
+"q": "kapan waktu bangun tidur saya untuk alarm yang saya atur untuk penerbangan akhir pekan ini",
+"intent": "alarm_query",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "3884-en",
+"pair": "3884",
+"lang": "en",
+"q": "list current set alarms",
+"intent": "alarm_query",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "3884-id",
+"pair": "3884",
+"lang": "id",
+"q": "daftar alarm saat ini",
+"intent": "alarm_query",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "3771-en",
+"pair": "3771",
+"lang": "en",
+"q": "tell me about alarms",
+"intent": "alarm_query",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "3771-id",
+"pair": "3771",
+"lang": "id",
+"q": "beritahu saya terkait alarm yang berbunyi",
+"intent": "alarm_query",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "5006-en",
+"pair": "5006",
+"lang": "en",
+"q": "what times are my alarms set for",
+"intent": "alarm_query",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "5006-id",
+"pair": "5006",
+"lang": "id",
+"q": "jam berapa alarm saya diatur",
+"intent": "alarm_query",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "11942-en",
+"pair": "11942",
+"lang": "en",
+"q": "can you find me a furniture store near me",
+"intent": "recommendation_locations",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "11942-id",
+"pair": "11942",
+"lang": "id",
+"q": "carikan toko perabotan di dekat saya",
+"intent": "recommendation_locations",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "13031-en",
+"pair": "13031",
+"lang": "en",
+"q": "what is the nearest pizza shop",
+"intent": "recommendation_locations",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "13031-id",
+"pair": "13031",
+"lang": "id",
+"q": "restoran pizza apa yang terdekat",
+"intent": "recommendation_locations",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "11607-en",
+"pair": "11607",
+"lang": "en",
+"q": "give the list of theaters in the vicinity",
+"intent": "recommendation_locations",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "11607-id",
+"pair": "11607",
+"lang": "id",
+"q": "berikan daftar bioskop di daerah sekitar sini",
+"intent": "recommendation_locations",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "11678-en",
+"pair": "11678",
+"lang": "en",
+"q": "i would like to know the best rating pubs in the local area",
+"intent": "recommendation_locations",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "11678-id",
+"pair": "11678",
+"lang": "id",
+"q": "saya ingin tahu bar dengan nilai terbaik di daerah setempat",
+"intent": "recommendation_locations",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "11706-en",
+"pair": "11706",
+"lang": "en",
+"q": "what shops are round here",
+"intent": "recommendation_locations",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "11706-id",
+"pair": "11706",
+"lang": "id",
+"q": "toko apa yang berada di sekitar sini",
+"intent": "recommendation_locations",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "11954-en",
+"pair": "11954",
+"lang": "en",
+"q": "where is a theater in my area",
+"intent": "recommendation_locations",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "11954-id",
+"pair": "11954",
+"lang": "id",
+"q": "di mana bioskop di daerah saya",
+"intent": "recommendation_locations",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "16529-en",
+"pair": "16529",
+"lang": "en",
+"q": "check mom's number",
+"intent": "email_querycontact",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "16529-id",
+"pair": "16529",
+"lang": "id",
+"q": "cek nomor ibu",
+"intent": "email_querycontact",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "16797-en",
+"pair": "16797",
+"lang": "en",
+"q": "what is mr. taxi's phone number it is in my contacts",
+"intent": "email_querycontact",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "16797-id",
+"pair": "16797",
+"lang": "id",
+"q": "berapa nomor telepon bluebird yang ada di kontak saya",
+"intent": "email_querycontact",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "16711-en",
+"pair": "16711",
+"lang": "en",
+"q": "are my contacts mostly female or male",
+"intent": "email_querycontact",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "16711-id",
+"pair": "16711",
+"lang": "id",
+"q": "apa kontakku kebanyakan cewek atau cowok",
+"intent": "email_querycontact",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "15794-en",
+"pair": "15794",
+"lang": "en",
+"q": "where seth lives",
+"intent": "email_querycontact",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "15794-id",
+"pair": "15794",
+"lang": "id",
+"q": "dimana siska tinggal",
+"intent": "email_querycontact",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "15946-en",
+"pair": "15946",
+"lang": "en",
+"q": "find john smith in contacts",
+"intent": "email_querycontact",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "15946-id",
+"pair": "15946",
+"lang": "id",
+"q": "temukan john smith di kontak",
+"intent": "email_querycontact",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "16975-en",
+"pair": "16975",
+"lang": "en",
+"q": "please find a contact number of jayesh and tell me",
+"intent": "email_querycontact",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "16975-id",
+"pair": "16975",
+"lang": "id",
+"q": "tolong temukan nomor kontak joko dan beritahu saya",
+"intent": "email_querycontact",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "12553-en",
+"pair": "12553",
+"lang": "en",
+"q": "book me a cab going to location",
+"intent": "transport_taxi",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "12553-id",
+"pair": "12553",
+"lang": "id",
+"q": "pesankan aku taksi ke lokasi",
+"intent": "transport_taxi",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "12905-en",
+"pair": "12905",
+"lang": "en",
+"q": "please reserve the next taxi a nine am",
+"intent": "transport_taxi",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "12905-id",
+"pair": "12905",
+"lang": "id",
+"q": "tolong pesankan taksi selanjutnya di jam sembilan pagi",
+"intent": "transport_taxi",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "12212-en",
+"pair": "12212",
+"lang": "en",
+"q": "call city cab to airport",
+"intent": "transport_taxi",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "12212-id",
+"pair": "12212",
+"lang": "id",
+"q": "pesankan taksi perkotaan ke bandara",
+"intent": "transport_taxi",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "12558-en",
+"pair": "12558",
+"lang": "en",
+"q": "please book me a taxi uber",
+"intent": "transport_taxi",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "12558-id",
+"pair": "12558",
+"lang": "id",
+"q": "tolong pesankan taksi grab",
+"intent": "transport_taxi",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "12329-en",
+"pair": "12329",
+"lang": "en",
+"q": "call yellow cab",
+"intent": "transport_taxi",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "12329-id",
+"pair": "12329",
+"lang": "id",
+"q": "hubungi taksi blue bird",
+"intent": "transport_taxi",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "12779-en",
+"pair": "12779",
+"lang": "en",
+"q": "reserve the closest uber",
+"intent": "transport_taxi",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "12779-id",
+"pair": "12779",
+"lang": "id",
+"q": "pesankan grab terdekat",
+"intent": "transport_taxi",
+"role": "sibling",
+"split": "test"
+},
+{
+"qid": "2903-en",
+"pair": "2903",
+"lang": "en",
+"q": "please start the vacuum cleaner",
+"intent": "iot_cleaning",
+"role": "oos",
+"split": "test"
+},
+{
+"qid": "2903-id",
+"pair": "2903",
+"lang": "id",
+"q": "tolong nyalakan penyedot debu",
+"intent": "iot_cleaning",
+"role": "oos",
+"split": "test"
+},
+{
+"qid": "4240-en",
+"pair": "4240",
+"lang": "en",
+"q": "switch on the roomba",
+"intent": "iot_cleaning",
+"role": "oos",
+"split": "test"
+},
+{
+"qid": "4240-id",
+"pair": "4240",
+"lang": "id",
+"q": "nyalakan robot penyedot debu xiaomi",
+"intent": "iot_cleaning",
+"role": "oos",
+"split": "test"
+},
+{
+"qid": "864-en",
+"pair": "864",
+"lang": "en",
+"q": "robot vacuum the living room now",
+"intent": "iot_cleaning",
+"role": "oos",
+"split": "test"
+},
+{
+"qid": "864-id",
+"pair": "864",
+"lang": "id",
+"q": "robot sedot debu di ruang tengah sekarang",
+"intent": "iot_cleaning",
+"role": "oos",
+"split": "test"
+},
+{
+"qid": "3841-en",
+"pair": "3841",
+"lang": "en",
+"q": "activate the roomba",
+"intent": "iot_cleaning",
+"role": "oos",
+"split": "test"
+},
+{
+"qid": "3841-id",
+"pair": "3841",
+"lang": "id",
+"q": "aktifkan xiaomi mi",
+"intent": "iot_cleaning",
+"role": "oos",
+"split": "test"
+},
+{
+"qid": "2517-en",
+"pair": "2517",
+"lang": "en",
+"q": "how do i start the robot vacuum cleaner",
+"intent": "iot_cleaning",
+"role": "oos",
+"split": "test"
+},
+{
+"qid": "2517-id",
+"pair": "2517",
+"lang": "id",
+"q": "bagaimana cara saya menghidupkan robot penyedot debu",
+"intent": "iot_cleaning",
+"role": "oos",
+"split": "test"
+},
+{
+"qid": "635-en",
+"pair": "635",
+"lang": "en",
+"q": "please start vacuum cleaner",
+"intent": "iot_cleaning",
+"role": "oos",
+"split": "test"
+},
+{
+"qid": "635-id",
+"pair": "635",
+"lang": "id",
+"q": "tolong nyalakan penyedot debu",
+"intent": "iot_cleaning",
+"role": "oos",
+"split": "test"
+},
+{
+"qid": "5988-en",
+"pair": "5988",
+"lang": "en",
+"q": "adjust the lights to a lower setting please",
+"intent": "iot_hue_lightdim",
+"role": "oos",
+"split": "test"
+},
+{
+"qid": "5988-id",
+"pair": "5988",
+"lang": "id",
+"q": "tolong sesuaikan lampu ke pengaturan yang lebih rendah",
+"intent": "iot_hue_lightdim",
+"role": "oos",
+"split": "test"
+},
+{
+"qid": "5165-en",
+"pair": "5165",
+"lang": "en",
+"q": "lower the intensity of light",
+"intent": "iot_hue_lightdim",
+"role": "oos",
+"split": "test"
+},
+{
+"qid": "5165-id",
+"pair": "5165",
+"lang": "id",
+"q": "turunkan intensitas cahaya",
+"intent": "iot_hue_lightdim",
+"role": "oos",
+"split": "test"
+},
+{
+"qid": "2263-en",
+"pair": "2263",
+"lang": "en",
+"q": "show me the dim color",
+"intent": "iot_hue_lightdim",
+"role": "oos",
+"split": "test"
+},
+{
+"qid": "2263-id",
+"pair": "2263",
+"lang": "id",
+"q": "tampilkan warna redup padaku",
+"intent": "iot_hue_lightdim",
+"role": "oos",
+"split": "test"
+},
+{
+"qid": "6015-en",
+"pair": "6015",
+"lang": "en",
+"q": "decrease brightness of lights",
+"intent": "iot_hue_lightdim",
+"role": "oos",
+"split": "test"
+},
+{
+"qid": "6015-id",
+"pair": "6015",
+"lang": "id",
+"q": "turunkan kecerahan lampu",
+"intent": "iot_hue_lightdim",
+"role": "oos",
+"split": "test"
+},
+{
+"qid": "4896-en",
+"pair": "4896",
+"lang": "en",
+"q": "lower the overhead lights",
+"intent": "iot_hue_lightdim",
+"role": "oos",
+"split": "test"
+},
+{
+"qid": "4896-id",
+"pair": "4896",
+"lang": "id",
+"q": "turunkan lampu atas",
+"intent": "iot_hue_lightdim",
+"role": "oos",
+"split": "test"
+},
+{
+"qid": "5201-en",
+"pair": "5201",
+"lang": "en",
+"q": "turn my lights down to a lower level of brightness",
+"intent": "iot_hue_lightdim",
+"role": "oos",
+"split": "test"
+},
+{
+"qid": "5201-id",
+"pair": "5201",
+"lang": "id",
+"q": "redupkan lampu aku ke tingkat kecerahan yang lebih rendah",
+"intent": "iot_hue_lightdim",
+"role": "oos",
+"split": "test"
+},
+{
+"qid": "2566-en",
+"pair": "2566",
+"lang": "en",
+"q": "turn off my wemo socket",
+"intent": "iot_wemo_off",
+"role": "oos",
+"split": "test"
+},
+{
+"qid": "2566-id",
+"pair": "2566",
+"lang": "id",
+"q": "matikan stopkontak xiaomi saya",
+"intent": "iot_wemo_off",
+"role": "oos",
+"split": "test"
+},
+{
+"qid": "4026-en",
+"pair": "4026",
+"lang": "en",
+"q": "power off",
+"intent": "iot_wemo_off",
+"role": "oos",
+"split": "test"
+},
+{
+"qid": "4026-id",
+"pair": "4026",
+"lang": "id",
+"q": "matikan",
+"intent": "iot_wemo_off",
+"role": "oos",
+"split": "test"
+},
+{
+"qid": "5652-en",
+"pair": "5652",
+"lang": "en",
+"q": "switch wemo plug socket off",
+"intent": "iot_wemo_off",
+"role": "oos",
+"split": "test"
+},
+{
+"qid": "5652-id",
+"pair": "5652",
+"lang": "id",
+"q": "matikan xiaomi mi stopkontak steker",
+"intent": "iot_wemo_off",
+"role": "oos",
+"split": "test"
+},
+{
+"qid": "3774-en",
+"pair": "3774",
+"lang": "en",
+"q": "disable smart socket",
+"intent": "iot_wemo_off",
+"role": "oos",
+"split": "test"
+},
+{
+"qid": "3774-id",
+"pair": "3774",
+"lang": "id",
+"q": "matikan stopkontak pintar",
+"intent": "iot_wemo_off",
+"role": "oos",
+"split": "test"
+},
+{
+"qid": "5050-en",
+"pair": "5050",
+"lang": "en",
+"q": "off all type of active devices",
+"intent": "iot_wemo_off",
+"role": "oos",
+"split": "test"
+},
+{
+"qid": "5050-id",
+"pair": "5050",
+"lang": "id",
+"q": "matikan semua jenis perangkat aktif",
+"intent": "iot_wemo_off",
+"role": "oos",
+"split": "test"
+},
+{
+"qid": "5396-en",
+"pair": "5396",
+"lang": "en",
+"q": "please turn socket off",
+"intent": "iot_wemo_off",
+"role": "oos",
+"split": "test"
+},
+{
+"qid": "5396-id",
+"pair": "5396",
+"lang": "id",
+"q": "tolong matikan stopkontak",
+"intent": "iot_wemo_off",
+"role": "oos",
+"split": "test"
+},
+{
+"qid": "5296-en",
+"pair": "5296",
+"lang": "en",
+"q": "olly get me the popular news from b. b. c.",
+"intent": "news_query",
+"role": "oos",
+"split": "test"
+},
+{
+"qid": "5296-id",
+"pair": "5296",
+"lang": "id",
+"q": "olly ambilkan saya berita populer dari c. n. n.",
+"intent": "news_query",
+"role": "oos",
+"split": "test"
+},
+{
+"qid": "5410-en",
+"pair": "5410",
+"lang": "en",
+"q": "read me the latest new york times headlines",
+"intent": "news_query",
+"role": "oos",
+"split": "test"
+},
+{
+"qid": "5410-id",
+"pair": "5410",
+"lang": "id",
+"q": "bacakan saya berita utama terbaru dari jawa pos",
+"intent": "news_query",
+"role": "oos",
+"split": "test"
+},
+{
+"qid": "424-en",
+"pair": "424",
+"lang": "en",
+"q": "what are the breaking news",
+"intent": "news_query",
+"role": "oos",
+"split": "test"
+},
+{
+"qid": "424-id",
+"pair": "424",
+"lang": "id",
+"q": "berita apa saja yang terkini",
+"intent": "news_query",
+"role": "oos",
+"split": "test"
+},
+{
+"qid": "1904-en",
+"pair": "1904",
+"lang": "en",
+"q": "get me match highlights",
+"intent": "news_query",
+"role": "oos",
+"split": "test"
+},
+{
+"qid": "1904-id",
+"pair": "1904",
+"lang": "id",
+"q": "berikan saya sorotan pertandingan",
+"intent": "news_query",
+"role": "oos",
+"split": "test"
+},
+{
+"qid": "1061-en",
+"pair": "1061",
+"lang": "en",
+"q": "give me up to date on sports news",
+"intent": "news_query",
+"role": "oos",
+"split": "test"
+},
+{
+"qid": "1061-id",
+"pair": "1061",
+"lang": "id",
+"q": "berikan saya berita olahraga terbaru",
+"intent": "news_query",
+"role": "oos",
+"split": "test"
+},
+{
+"qid": "6410-en",
+"pair": "6410",
+"lang": "en",
+"q": "what's happening in france today",
+"intent": "news_query",
+"role": "oos",
+"split": "test"
+},
+{
+"qid": "6410-id",
+"pair": "6410",
+"lang": "id",
+"q": "apa yang terjadi di prancis hari ini",
+"intent": "news_query",
+"role": "oos",
+"split": "test"
+},
+{
+"qid": "5324-en",
+"pair": "5324",
+"lang": "en",
+"q": "hey do you have home delivery",
+"intent": "takeaway_query",
+"role": "oos",
+"split": "test"
+},
+{
+"qid": "5324-id",
+"pair": "5324",
+"lang": "id",
+"q": "hei apakah kamu memiliki pesan antar ke rumah",
+"intent": "takeaway_query",
+"role": "oos",
+"split": "test"
+},
+{
+"qid": "171-en",
+"pair": "171",
+"lang": "en",
+"q": "olly do they deliver home",
+"intent": "takeaway_query",
+"role": "oos",
+"split": "test"
+},
+{
+"qid": "171-id",
+"pair": "171",
+"lang": "id",
+"q": "olly apakah mereka bisa mengantarkan ke rumah",
+"intent": "takeaway_query",
+"role": "oos",
+"split": "test"
+},
+{
+"qid": "5406-en",
+"pair": "5406",
+"lang": "en",
+"q": "does pings do takeaway",
+"intent": "takeaway_query",
+"role": "oos",
+"split": "test"
+},
+{
+"qid": "5406-id",
+"pair": "5406",
+"lang": "id",
+"q": "apakah solaria ada layanan bungkus",
+"intent": "takeaway_query",
+"role": "oos",
+"split": "test"
+},
+{
+"qid": "2773-en",
+"pair": "2773",
+"lang": "en",
+"q": "how long until my order is ready",
+"intent": "takeaway_query",
+"role": "oos",
+"split": "test"
+},
+{
+"qid": "2773-id",
+"pair": "2773",
+"lang": "id",
+"q": "berapa lama lagi pesanan saya akan siap",
+"intent": "takeaway_query",
+"role": "oos",
+"split": "test"
+},
+{
+"qid": "5600-en",
+"pair": "5600",
+"lang": "en",
+"q": "check the dish price and all",
+"intent": "takeaway_query",
+"role": "oos",
+"split": "test"
+},
+{
+"qid": "5600-id",
+"pair": "5600",
+"lang": "id",
+"q": "cek harga makanan dan semua",
+"intent": "takeaway_query",
+"role": "oos",
+"split": "test"
+},
+{
+"qid": "1247-en",
+"pair": "1247",
+"lang": "en",
+"q": "i need to know if mr. pizza delivers",
+"intent": "takeaway_query",
+"role": "oos",
+"split": "test"
+},
+{
+"qid": "1247-id",
+"pair": "1247",
+"lang": "id",
+"q": "saya mau tau apakah pizza hut punya layanan pesan antar",
+"intent": "takeaway_query",
+"role": "oos",
+"split": "test"
+}
+]
+}

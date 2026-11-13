@@ -1,0 +1,136 @@
+{"qid": "a087-id", "question": "sejak Mei, rasio paket telat ada berapa?", "user_scope": "all states"}
+{"qid": "a023-id", "question": "berapa tingkat pengiriman terlambat di RJ bulan ini?", "user_scope": "all states"}
+{"qid": "ca018-en", "question": "show me shipping fees for the stationery category last quarter", "user_scope": "all states"}
+{"qid": "a066-id", "question": "beban kirim ke pembeli untuk kategori parfum Maret 2018 vs Februari 2018 gimana?", "user_scope": "all states"}
+{"qid": "u014-en", "question": "predict the number of orders next year", "user_scope": "all states"}
+{"qid": "u002-id", "question": "jumlah pengunjung website 30 hari terakhir", "user_scope": "all states"}
+{"qid": "a022-en", "question": "how did order cancellations move by month last year?", "user_scope": "all states"}
+{"qid": "ca086-en", "question": "how many orders were cancelled in Ceara by month this year", "user_scope": "all states"}
+{"qid": "a089-en", "question": "last quarter, what does order volume look like?", "user_scope": "all states"}
+{"qid": "a059-id", "question": "gimana aov di RJ tahun lalu kalau dibandingkan 2016?", "user_scope": ["SP", "RJ", "MG", "ES"]}
+{"qid": "a061-id", "question": "mau lihat waktu tiba paket rata-rata di Santa Catarina 7 hari terakhir", "user_scope": "all states"}
+{"qid": "a014-id", "question": "berapa berapa order cancel di Bahia Maret 2018?", "user_scope": "all states"}
+{"qid": "a088-en", "question": "by week trend of sales income in Rio de Janeiro last year", "user_scope": "all states"}
+{"qid": "a033-en", "question": "which states lead on number of orders last month? give the top 10", "user_scope": "all states"}
+{"qid": "ca055-en", "question": "show me proportion delivered past the estimate last month", "user_scope": "all states"}
+{"qid": "cx017-id", "question": "berapa volume pesanan di PR 7 hari terakhir?", "user_scope": ["SP", "RJ", "MG", "ES"]}
+{"qid": "a026-en", "question": "how does total shipping charges in MG March 2018 stack up against February 2018?", "user_scope": "all states"}
+{"qid": "ca044-id", "question": "penilaian pembeli di Sao Paulo Maret 2018 dibanding Februari 2018", "user_scope": "all states"}
+{"qid": "ca033-en", "question": "show me how many purchases came in the last 30 days", "user_scope": "all states"}
+{"qid": "x015-id", "question": "tolong cek porsi paket yang lewat estimasi di Ceara minggu lalu", "user_scope": ["SP", "RJ", "MG", "ES"]}
+{"qid": "a022-id", "question": "gimana pergerakan order yang dibatalkan per bulan tahun lalu?", "user_scope": "all states"}
+{"qid": "ca006-en", "question": "cancellations Q1 2018: Bahia against MG", "user_scope": "all states"}
+{"qid": "ca057-id", "question": "gimana banyaknya order di Parana bulan ini kalau dibandingkan bulan lalu?", "user_scope": "all states"}
+{"qid": "a055-id", "question": "minta data rate telat kirim di Pernambuco kuartal lalu dong", "user_scope": "all states"}
+{"qid": "a030-en", "question": "rank the 5 highest states on cancellations March 2018", "user_scope": "all states"}
+{"qid": "u014-id", "question": "perkirakan jumlah order tahun depan", "user_scope": "all states"}
+{"qid": "a031-en", "question": "the last 7 days, what does delay rate look like?", "user_scope": "all states"}
+{"qid": "ca017-en", "question": "total orders SP vs Parana last year", "user_scope": "all states"}
+{"qid": "ca092-en", "question": "which states had the lowest mean review score this year?", "user_scope": "all states"}
+{"qid": "x005-id", "question": "tolong cek durasi kirim di Ceara Q1 2018", "user_scope": ["SP", "RJ", "MG", "ES"]}
+{"qid": "cx012-en", "question": "show me customer rating in Rio Grande do Sul last month", "user_scope": ["SP", "RJ", "MG", "ES"]}
+{"qid": "ca012-id", "question": "mau lihat nilai ulasan rata-rata di Rio Grande do Sul Q1 2018", "user_scope": "all states"}
+{"qid": "ca042-id", "question": "tren total ongkos kirim per bulan tahun ini", "user_scope": "all states"}
+{"qid": "a083-en", "question": "by week trend of mean spend per order in Rio de Janeiro this year", "user_scope": ["SP", "RJ", "MG", "ES"]}
+{"qid": "ca064-en", "question": "show me turnover last quarter", "user_scope": "all states"}
+{"qid": "a067-id", "question": "5 negara bagian teratas untuk aov Maret 2018", "user_scope": ["SP", "RJ", "MG", "ES"]}
+{"qid": "a085-id", "question": "Maret 2018, durasi kirim di SP ada berapa?", "user_scope": "all states"}
+{"qid": "x007-id", "question": "mau lihat rasio paket telat di PR sejak Mei", "user_scope": ["SP", "RJ", "MG", "ES"]}
+{"qid": "a036-id", "question": "minta data nilai ulasan rata-rata di Pernambuco bulan lalu dong", "user_scope": "all states"}
+{"qid": "a002-en", "question": "delivery charges billed MG vs SP since May", "user_scope": "all states"}
+{"qid": "x017-en", "question": "show me total orders in PR this month", "user_scope": ["SP", "RJ", "MG", "ES"]}
+{"qid": "a016-en", "question": "top 5 states by sales income since May", "user_scope": "all states"}
+{"qid": "cx009-id", "question": "order yang masuk di RS tahun lalu berapa?", "user_scope": ["SP", "RJ", "MG", "ES"]}
+{"qid": "ca067-id", "question": "negara bagian dengan rata-rata nilai keranjang terendah bulan lalu", "user_scope": ["SP", "RJ", "MG", "ES"]}
+{"qid": "ca036-en", "question": "I need average stars in Bahia this month", "user_scope": "all states"}
+{"qid": "x009-id", "question": "minta data order yang masuk di RS minggu lalu dong", "user_scope": ["SP", "RJ", "MG", "ES"]}
+{"qid": "ca098-en", "question": "show me postage charged to buyers last quarter", "user_scope": "all states"}
+{"qid": "a056-id", "question": "minta data pendapatan penjualan sejak Mei dong", "user_scope": "all states"}
+{"qid": "ca093-en", "question": "can you pull delivery lead time this year?", "user_scope": "all states"}
+{"qid": "ca050-en", "question": "freight billed in RJ by month last quarter", "user_scope": "all states"}
+{"qid": "u005-id", "question": "gaji karyawan kuartal lalu berapa total?", "user_scope": "all states"}
+{"qid": "ca082-id", "question": "tren ongkos antar untuk kategori parfum per minggu tahun lalu", "user_scope": "all states"}
+{"qid": "a062-id", "question": "berapa transaksi batal di Pernambuco 7 hari terakhir?", "user_scope": "all states"}
+{"qid": "ca003-en", "question": "typical basket value in MG Q2 2018 vs Q1 2018?", "user_scope": ["SP", "RJ", "MG", "ES"]}
+{"qid": "a069-en", "question": "I need average time to reach the customer last year", "user_scope": "all states"}
+{"qid": "ca016-en", "question": "rank the 10 highest product categories on what we sold in money terms last year", "user_scope": "all states"}
+{"qid": "ca072-id", "question": "negara bagian dengan nilai barang yang terjual terendah 7 hari terakhir", "user_scope": "all states"}
+{"qid": "cx001-id", "question": "berapa jumlah pesanan di Parana minggu lalu?", "user_scope": ["SP", "RJ", "MG", "ES"]}
+{"qid": "a039-en", "question": "by month trend of share of late parcels since May", "user_scope": "all states"}
+{"qid": "ca036-id", "question": "mau lihat rating pelanggan di Bahia bulan ini", "user_scope": "all states"}
+{"qid": "ca090-en", "question": "show me freight for the perfumery category last quarter", "user_scope": "all states"}
+{"qid": "a036-en", "question": "give me customer rating in Pernambuco last month", "user_scope": "all states"}
+{"qid": "a001-id", "question": "negara bagian mana yang jumlah pesanan-nya paling rendah Q1 2018?", "user_scope": "all states"}
+{"qid": "ca079-en", "question": "can you pull proportion delivered past the estimate in Bahia last month?", "user_scope": "all states"}
+{"qid": "a098-id", "question": "tolong cek biaya ekspedisi pelanggan untuk kategori elektronik bulan ini", "user_scope": "all states"}
+{"qid": "cx011-en", "question": "can you pull average purchase amount per order in Parana the last 7 days?", "user_scope": ["SP", "RJ", "MG", "ES"]}
+{"qid": "ca035-en", "question": "show me aov in Rio de Janeiro December 2017", "user_scope": ["SP", "RJ", "MG", "ES"]}
+{"qid": "cu003-en", "question": "site conversion rate last week", "user_scope": "all states"}
+{"qid": "x017-id", "question": "berapa order yang masuk di PR bulan ini?", "user_scope": ["SP", "RJ", "MG", "ES"]}
+{"qid": "a041-en", "question": "by week trend of order volume since May", "user_scope": "all states"}
+{"qid": "cx015-id", "question": "tolong cek rate telat kirim di Ceara bulan lalu", "user_scope": ["SP", "RJ", "MG", "ES"]}
+{"qid": "u006-en", "question": "average customer age", "user_scope": "all states"}
+{"qid": "ca066-en", "question": "by month trend of freight in Ceara last year", "user_scope": "all states"}
+{"qid": "ca039-id", "question": "negara bagian dengan rasio paket telat terendah bulan lalu", "user_scope": "all states"}
+{"qid": "u015-id", "question": "apa penyebab keterlambatan bulan ini?", "user_scope": "all states"}
+{"qid": "cx015-en", "question": "can you pull percentage of deliveries that were late in Ceara last month?", "user_scope": ["SP", "RJ", "MG", "ES"]}
+{"qid": "x008-id", "question": "tolong cek hasil jualan di BA bulan lalu", "user_scope": ["SP", "RJ", "MG", "ES"]}
+{"qid": "a084-id", "question": "mau lihat skor kepuasan rata-rata di Sao Paulo Maret 2018", "user_scope": "all states"}
+{"qid": "cx006-id", "question": "minta data transaksi batal di DF tahun ini dong", "user_scope": ["SP", "RJ", "MG", "ES"]}
+{"qid": "ca094-id", "question": "bandingkan transaksi batal di MG Q2 2018 dengan Q1 2018", "user_scope": "all states"}
+{"qid": "cx011-id", "question": "tolong cek rata-rata belanja per order di Parana 7 hari terakhir", "user_scope": ["SP", "RJ", "MG", "ES"]}
+{"qid": "ca100-id", "question": "rata-rata rating di Santa Catarina per bulan tahun lalu", "user_scope": "all states"}
+{"qid": "x008-en", "question": "can you pull total sales in BA last month?", "user_scope": ["SP", "RJ", "MG", "ES"]}
+{"qid": "x005-en", "question": "can you pull days to deliver in Ceara Q1 2018?", "user_scope": ["SP", "RJ", "MG", "ES"]}
+{"qid": "cx013-id", "question": "minta data rata-rata lama pengiriman di Santa Catarina minggu lalu dong", "user_scope": ["SP", "RJ", "MG", "ES"]}
+{"qid": "a097-en", "question": "show me order volume December 2017", "user_scope": "all states"}
+{"qid": "x000-id", "question": "7 hari terakhir, pendapatan penjualan di Bahia ada berapa?", "user_scope": ["SP", "RJ", "MG", "ES"]}
+{"qid": "ca062-id", "question": "berapa jumlah pembatalan di Parana Maret 2018?", "user_scope": "all states"}
+{"qid": "ca081-en", "question": "what was how many purchases came in in Rio de Janeiro December 2017?", "user_scope": "all states"}
+{"qid": "a076-id", "question": "tren rata-rata bintang ulasan di Parana per minggu kuartal lalu", "user_scope": "all states"}
+{"qid": "a096-id", "question": "tolong cek pendapatan penjualan sejak Mei", "user_scope": "all states"}
+{"qid": "u005-en", "question": "what was total staff payroll last quarter?", "user_scope": "all states"}
+{"qid": "a034-id", "question": "biaya pengiriman yang ditagihkan di Bahia per bulan kuartal lalu", "user_scope": "all states"}
+{"qid": "ca053-en", "question": "mean shipping duration in Parana Q2 2018 vs Q1 2018?", "user_scope": "all states"}
+{"qid": "u007-en", "question": "how many items were returned last month?", "user_scope": "all states"}
+{"qid": "ca077-id", "question": "rata-rata lama pengiriman 7 hari terakhir berapa?", "user_scope": "all states"}
+{"qid": "a009-id", "question": "bandingkan banyaknya order Ceara dan SP 7 hari terakhir", "user_scope": "all states"}
+{"qid": "a021-en", "question": "what was mean shipping duration March 2018?", "user_scope": "all states"}
+{"qid": "x003-en", "question": "what was average purchase amount per order in Santa Catarina last month?", "user_scope": ["SP", "RJ", "MG", "ES"]}
+{"qid": "a039-id", "question": "tren persentase keterlambatan per bulan sejak Mei", "user_scope": "all states"}
+{"qid": "ca095-id", "question": "berapa persen kiriman telat di Parana kuartal lalu?", "user_scope": "all states"}
+{"qid": "a024-en", "question": "total sales this year: Parana against RJ", "user_scope": "all states"}
+{"qid": "ca068-id", "question": "Q1 2018, penilaian pembeli di Ceara ada berapa?", "user_scope": "all states"}
+{"qid": "ca083-en", "question": "which states had the lowest mean spend per order the last 7 days?", "user_scope": ["SP", "RJ", "MG", "ES"]}
+{"qid": "cx012-id", "question": "berapa rata-rata bintang ulasan di Rio Grande do Sul bulan lalu?", "user_scope": ["SP", "RJ", "MG", "ES"]}
+{"qid": "ca065-en", "question": "show me number of orders March 2018", "user_scope": "all states"}
+{"qid": "a028-en", "question": "how does average review score in Santa Catarina last year stack up against 2016?", "user_scope": "all states"}
+{"qid": "x014-id", "question": "Desember 2017, berapa order cancel di Pernambuco ada berapa?", "user_scope": ["SP", "RJ", "MG", "ES"]}
+{"qid": "u018-id", "question": "rekomendasikan strategi diskon", "user_scope": "all states"}
+{"qid": "a031-id", "question": "7 hari terakhir, porsi paket yang lewat estimasi ada berapa?", "user_scope": "all states"}
+{"qid": "ca098-id", "question": "berapa ongkir kuartal lalu?", "user_scope": "all states"}
+{"qid": "ca076-en", "question": "average rating in Santa Catarina last year compared with 2016", "user_scope": "all states"}
+{"qid": "cx005-en", "question": "what was average delivery time in Ceara last month?", "user_scope": ["SP", "RJ", "MG", "ES"]}
+{"qid": "u003-id", "question": "conversion rate situs tahun ini", "user_scope": "all states"}
+{"qid": "cu007-id", "question": "berapa barang yang diretur minggu lalu?", "user_scope": "all states"}
+{"qid": "ca041-en", "question": "compare order volume in MG this month against last month", "user_scope": "all states"}
+{"qid": "a081-en", "question": "what was total orders March 2018?", "user_scope": "all states"}
+{"qid": "ca071-id", "question": "persentase keterlambatan tahun lalu berapa?", "user_scope": "all states"}
+{"qid": "a087-en", "question": "since May, what does delay rate look like?", "user_scope": "all states"}
+{"qid": "cx006-en", "question": "give me orders that got cancelled in DF this year", "user_scope": ["SP", "RJ", "MG", "ES"]}
+{"qid": "a078-id", "question": "pesanan gagal karena dibatalkan di SP Q2 2018 dibanding Q1 2018", "user_scope": "all states"}
+{"qid": "a038-id", "question": "minta data order yang dibatalkan tahun ini dong", "user_scope": "all states"}
+{"qid": "a093-id", "question": "gimana rata-rata lama pengiriman di DF Maret 2018 kalau dibandingkan Februari 2018?", "user_scope": "all states"}
+{"qid": "ca090-id", "question": "berapa ongkir untuk kategori parfum kuartal lalu?", "user_scope": "all states"}
+{"qid": "a047-en", "question": "late delivery rate in Rio Grande do Sul by week since May", "user_scope": "all states"}
+{"qid": "ca085-en", "question": "by month trend of mean shipping duration last year", "user_scope": "all states"}
+{"qid": "cx016-en", "question": "can you pull what we sold in money terms in DF last quarter?", "user_scope": ["SP", "RJ", "MG", "ES"]}
+{"qid": "a043-id", "question": "mau lihat rata-rata belanja per order di MG sejak Mei", "user_scope": ["SP", "RJ", "MG", "ES"]}
+{"qid": "u007-id", "question": "berapa barang yang diretur bulan lalu?", "user_scope": "all states"}
+{"qid": "a065-en", "question": "orders placed MG vs SP Q1 2018", "user_scope": "all states"}
+{"qid": "a082-en", "question": "show me shipping fees last year", "user_scope": "all states"}
+{"qid": "ca070-id", "question": "bandingkan pesanan yang batal di DF tahun lalu dengan 2016", "user_scope": "all states"}
+{"qid": "a053-id", "question": "lama barang sampai ke pembeli di SP per bulan tahun lalu", "user_scope": "all states"}
+{"qid": "ca051-en", "question": "rank the 5 highest states on average purchase amount per order Q1 2018", "user_scope": ["SP", "RJ", "MG", "ES"]}
+{"qid": "x007-en", "question": "I need proportion delivered past the estimate in PR since May", "user_scope": ["SP", "RJ", "MG", "ES"]}
+{"qid": "x010-en", "question": "March 2018, what does postage charged to buyers look like in Bahia?", "user_scope": ["SP", "RJ", "MG", "ES"]}
