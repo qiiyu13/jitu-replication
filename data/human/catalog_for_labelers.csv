@@ -1,0 +1,73 @@
+metric id,label,definition
+revenue,Revenue,"Total price of items sold across all orders, excluding freight"
+orders,Orders,"Number of orders placed, any status"
+freight_total,Freight charged,Total freight charged to customers across all orders
+avg_order_value,Average order value,Item revenue divided by number of orders that contain items
+avg_review_score,Average review score,Mean customer review score from 1 to 5
+avg_delivery_days,Average delivery time,Mean days from purchase to customer delivery
+cancelled_orders,Cancelled orders,Number of orders with status cancelled
+late_delivery_rate,Late delivery rate,Share of delivered orders that arrived after the estimated date
+items_sold,Items sold,Number of item lines sold
+payment_value,Payment value,"Total amount paid by customers, all payment types"
+active_customers,Active customers,Distinct customers who placed at least one order
+active_sellers,Active sellers,Distinct sellers with at least one item sold
+avg_item_price,Average item price,Mean price per item line
+avg_items_per_order,Items per order,Mean number of items in an order
+review_count,Reviews received,Number of orders with a customer review
+five_star_reviews,Five-star reviews,Number of orders reviewed with a score of 5
+one_star_reviews,One-star reviews,Number of orders reviewed with a score of 1
+avg_review_response_hours,Review response time,Mean hours from review request to customer answer
+avg_approval_hours,Payment approval time,Mean hours from purchase to payment approval
+avg_handoff_days,Carrier handoff time,Mean days from approval to handing the parcel to the carrier
+delivered_share,Delivered order share,Share of orders with status delivered
+late_deliveries,Late deliveries,Number of delivered orders that arrived after the estimated date
+avg_estimated_days,Promised delivery time,Mean days from purchase to the estimated delivery date
+avg_early_days,Days ahead of estimate,Mean days the delivery arrived before the estimated date
+credit_card_value,Credit card payments,Total amount paid by credit card
+boleto_value,Boleto payments,Total amount paid by boleto bank slip
+voucher_value,Voucher payments,Total amount paid with vouchers
+debit_card_value,Debit card payments,Total amount paid by debit card
+avg_installments,Average instalments,Mean number of payment instalments per order
+instalment_order_share,Instalment order share,Share of orders paid in more than one instalment
+multi_item_share,Multi-item order share,Share of orders containing more than one item
+multi_seller_orders,Multi-seller orders,Number of orders fulfilled by more than one seller
+total_weight,Shipped weight,Total product weight in grams across orders
+avg_order_weight,Average order weight,Mean product weight in grams per order with items
+avg_package_volume,Average package volume,Mean product volume in cubic centimetres per item
+avg_listing_photos,Listing photos sold,Mean number of listing photos on items sold
+distinct_products,Products sold,Distinct products with at least one sale
+new_customers,New customers,Customers placing their first order
+repeat_orders,Repeat orders,Orders from customers who bought before
+freight_share,Freight share of sales,Freight divided by item revenue
+revenue_per_customer,Revenue per customer,Item revenue divided by distinct customers
+orders_per_customer,Orders per customer,Orders divided by distinct customers
+revenue_per_seller,Revenue per seller,Item revenue divided by distinct sellers
+items_per_seller,Items per seller,Item lines divided by distinct sellers
+unavailable_orders,Unavailable orders,Number of orders with status unavailable
+shipped_in_transit,Orders in transit,Number of orders with status shipped
+commented_reviews,Reviews with comments,Number of orders whose review has a written comment
+positive_review_share,Positive review share,Share of reviewed orders scoring 4 or 5
+revenue_delivered,"Revenue, delivered orders","Total price of items sold in delivered orders only, excluding freight"
+orders_delivered,"Orders, delivered",Number of orders with status delivered
+freight_delivered,"Freight charged, delivered orders",Total freight charged on delivered orders only
+avg_order_value_with_freight,"Average order value, with freight",Item revenue plus freight divided by orders that contain items
+avg_review_score_delivered,"Average review score, delivered orders",Mean review score from 1 to 5 on delivered orders only
+avg_delivery_days_on_time,"Average delivery time, on-time orders","Mean days from purchase to delivery, on-time orders only"
+cancelled_paid_orders,"Cancelled orders, after approval",Number of cancelled orders whose payment had been approved
+late_rate_all_orders,"Late delivery rate, all orders","Late deliveries divided by all orders, delivered or not"
+items_sold_delivered,"Items sold, delivered orders",Number of item lines in delivered orders
+payment_value_delivered,"Payment value, delivered orders",Total amount paid on delivered orders only
+active_customers_delivered,"Active customers, delivered orders",Distinct customers with at least one delivered order
+active_sellers_delivered,"Active sellers, delivered orders",Distinct sellers with at least one delivered item
+avg_item_price_delivered,"Average item price, delivered orders",Mean price per item line in delivered orders
+avg_items_per_order_delivered,"Items per order, delivered orders",Mean number of items in delivered orders
+review_count_commented_low,"Reviews received, score under 3",Number of orders with a review scoring under 3
+five_star_reviews_delivered,"Five-star reviews, delivered orders",Number of delivered orders reviewed with a score of 5
+one_star_reviews_delivered,"One-star reviews, delivered orders",Number of delivered orders reviewed with a score of 1
+avg_review_response_hours_low,"Review response time, low scores","Mean hours from review request to answer, scores under 3"
+avg_approval_hours_boleto,"Payment approval time, boleto","Mean hours from purchase to approval, orders with a boleto payment"
+avg_handoff_days_late,"Carrier handoff time, late orders","Mean days from approval to carrier, late orders only"
+delivered_share_paid,"Delivered order share, approved orders",Share of approved orders with status delivered
+late_deliveries_over_3_days,"Late deliveries, over 3 days",Number of orders delivered more than 3 days after the estimated date
+avg_estimated_days_delivered,"Promised delivery time, delivered orders","Mean days from purchase to estimated date, delivered orders only"
+avg_early_days_on_time,"Days ahead of estimate, on-time orders","Mean days ahead of the estimated date, on-time orders only"

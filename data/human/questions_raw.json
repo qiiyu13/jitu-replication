@@ -1,0 +1,842 @@
+[
+{
+"qid": "h01-1",
+"writer": "w01",
+"slot": 1,
+"prompted_unanswerable": false,
+"freq": "Hampir tidak pernah",
+"q": "Pengen tau produk apa yang paling terjual"
+},
+{
+"qid": "h01-2",
+"writer": "w01",
+"slot": 2,
+"prompted_unanswerable": false,
+"freq": "Hampir tidak pernah",
+"q": "Pengen tau produk apa yang kurang terjual"
+},
+{
+"qid": "h01-3",
+"writer": "w01",
+"slot": 3,
+"prompted_unanswerable": false,
+"freq": "Hampir tidak pernah",
+"q": "Produk apa yang paling sering orang ambil banyak"
+},
+{
+"qid": "h01-4",
+"writer": "w01",
+"slot": 4,
+"prompted_unanswerable": false,
+"freq": "Hampir tidak pernah",
+"q": "Barang yang modal nya paling banyak"
+},
+{
+"qid": "h01-5",
+"writer": "w01",
+"slot": 5,
+"prompted_unanswerable": false,
+"freq": "Hampir tidak pernah",
+"q": "Barang yang modalnya paling sedikit"
+},
+{
+"qid": "h01-6",
+"writer": "w01",
+"slot": 6,
+"prompted_unanswerable": false,
+"freq": "Hampir tidak pernah",
+"q": "Apa yang penjualannya tinggi tapi untungnya dikit"
+},
+{
+"qid": "h01-7",
+"writer": "w01",
+"slot": 7,
+"prompted_unanswerable": true,
+"freq": "Hampir tidak pernah",
+"q": "Harg paling murah di internet"
+},
+{
+"qid": "h02-1",
+"writer": "w02",
+"slot": 1,
+"prompted_unanswerable": false,
+"freq": "Sering / bagian dari pekerjaan",
+"q": "Kategori produk apa yg paling laris tiap tahun 2016–2018, dan omzetnya berapa aja?"
+},
+{
+"qid": "h02-2",
+"writer": "w02",
+"slot": 2,
+"prompted_unanswerable": false,
+"freq": "Sering / bagian dari pekerjaan",
+"q": "Rata² ongkir dibanding harga barang per negara bagian gimana? Ada nggak state yg ongkirnya kemahalan sampai hampir sama dgn harga produknya?"
+},
+{
+"qid": "h02-3",
+"writer": "w02",
+"slot": 3,
+"prompted_unanswerable": false,
+"freq": "Sering / bagian dari pekerjaan",
+"q": "Pelanggan lebih sering bayar pakai apa, kartu kredit, boleto, atau voucher? Terus yg pakai cicilan biasanya ambil berapa kali?"
+},
+{
+"qid": "h02-4",
+"writer": "w02",
+"slot": 4,
+"prompted_unanswerable": false,
+"freq": "Sering / bagian dari pekerjaan",
+"q": "Berapa persen pesanan yg nyampe telat dari estimasi, dan state mana yg paling parah telatnya?"
+},
+{
+"qid": "h02-5",
+"writer": "w02",
+"slot": 5,
+"prompted_unanswerable": false,
+"freq": "Sering / bagian dari pekerjaan",
+"q": "Pesanan yg telat sampai rating ulasannya turun nggak? Coba bandingin rata² bintangnya sama yg on time."
+},
+{
+"qid": "h02-6",
+"writer": "w02",
+"slot": 6,
+"prompted_unanswerable": false,
+"freq": "Sering / bagian dari pekerjaan",
+"q": "Top 10 seller berdasarkan omzet siapa aja, asalnya dari state mana, dan rating mereka oke nggak?"
+},
+{
+"qid": "h02-7",
+"writer": "w02",
+"slot": 7,
+"prompted_unanswerable": true,
+"freq": "Sering / bagian dari pekerjaan",
+"q": "Tren jumlah order per bulan gimana? Ada lonjakan pas Black Friday atau musim tertentu nggak?"
+},
+{
+"qid": "h03-1",
+"writer": "w03",
+"slot": 1,
+"prompted_unanswerable": false,
+"freq": "Sering / bagian dari pekerjaan",
+"q": "Bagaimana cara bikin Hpp yang terintegrasi dgn Pareto dan gaya bmc"
+},
+{
+"qid": "h03-2",
+"writer": "w03",
+"slot": 2,
+"prompted_unanswerable": false,
+"freq": "Sering / bagian dari pekerjaan",
+"q": "Bagaimana cara buat analisa cogs top item danall groceries"
+},
+{
+"qid": "h03-3",
+"writer": "w03",
+"slot": 3,
+"prompted_unanswerable": false,
+"freq": "Sering / bagian dari pekerjaan",
+"q": "Bagaimana bikin BHAG disesuaikan dgn kondisi pasar"
+},
+{
+"qid": "h03-4",
+"writer": "w03",
+"slot": 4,
+"prompted_unanswerable": false,
+"freq": "Sering / bagian dari pekerjaan",
+"q": "Bagaimana cara buat sistem pos kasir dan website"
+},
+{
+"qid": "h03-5",
+"writer": "w03",
+"slot": 5,
+"prompted_unanswerable": false,
+"freq": "Sering / bagian dari pekerjaan",
+"q": "Bagaimana cara bikin TO aset dan penyusutan aset"
+},
+{
+"qid": "h03-6",
+"writer": "w03",
+"slot": 6,
+"prompted_unanswerable": false,
+"freq": "Sering / bagian dari pekerjaan",
+"q": "Bagaimana cara bikin sistem fifo, fefo, dan lifo by sistem"
+},
+{
+"qid": "h03-7",
+"writer": "w03",
+"slot": 7,
+"prompted_unanswerable": true,
+"freq": "Sering / bagian dari pekerjaan",
+"q": "Mengapa data penjualan sering meleset dgn analisa perkembangan bisnis meski sdh di buffer a"
+},
+{
+"qid": "h04-1",
+"writer": "w04",
+"slot": 1,
+"prompted_unanswerable": false,
+"freq": "Kadang-kadang",
+"q": "Kategori produk apa yang paling laku tiap tahunnya, dan mana yang omzetnya paling gede?"
+},
+{
+"qid": "h04-2",
+"writer": "w04",
+"slot": 2,
+"prompted_unanswerable": false,
+"freq": "Kadang-kadang",
+"q": "Rata-rata pesanan sampai ke pelanggan berapa hari, dan negara bagian mana yang paling lama pengirimannya?"
+},
+{
+"qid": "h04-3",
+"writer": "w04",
+"slot": 3,
+"prompted_unanswerable": false,
+"freq": "Kadang-kadang",
+"q": "Berapa persen pesanan yang telat dari estimasi, dan apa pengaruhnya ke rating pelanggan?"
+},
+{
+"qid": "h04-4",
+"writer": "w04",
+"slot": 4,
+"prompted_unanswerable": false,
+"freq": "Kadang-kadang",
+"q": "Pembayaran pakai apa yang paling sering dipilih, kartu, boleto, atau voucher? Terus rata-rata cicilannya berapa kali?"
+},
+{
+"qid": "h04-5",
+"writer": "w04",
+"slot": 5,
+"prompted_unanswerable": false,
+"freq": "Kadang-kadang",
+"q": "Seller mana yang rating rata-ratanya paling bagus tapi penjualannya masih sedikit?"
+},
+{
+"qid": "h04-6",
+"writer": "w04",
+"slot": 6,
+"prompted_unanswerable": false,
+"freq": "Kadang-kadang",
+"q": "Ongkir rata-rata per negara bagian berapa, dan kategori apa yang ongkirnya paling mahal dibanding harga barangnya?"
+},
+{
+"qid": "h04-7",
+"writer": "w04",
+"slot": 7,
+"prompted_unanswerable": true,
+"freq": "Kadang-kadang",
+"q": "Bulan apa penjualan lagi puncak-puncaknya, dan gimana tren pertumbuhan pesanan dari 2016 sampai 2018?"
+},
+{
+"qid": "h05-1",
+"writer": "w05",
+"slot": 1,
+"prompted_unanswerable": false,
+"freq": "Sering / bagian dari pekerjaan",
+"q": "Produk apa yang paling laku?"
+},
+{
+"qid": "h05-2",
+"writer": "w05",
+"slot": 2,
+"prompted_unanswerable": false,
+"freq": "Sering / bagian dari pekerjaan",
+"q": "Dari memesan sampai menerima pesanan berapa lama?"
+},
+{
+"qid": "h05-3",
+"writer": "w05",
+"slot": 3,
+"prompted_unanswerable": false,
+"freq": "Sering / bagian dari pekerjaan",
+"q": "Produk apa saja yang dijual?"
+},
+{
+"qid": "h05-4",
+"writer": "w05",
+"slot": 4,
+"prompted_unanswerable": false,
+"freq": "Sering / bagian dari pekerjaan",
+"q": "Apakah gratis ongkir?"
+},
+{
+"qid": "h05-5",
+"writer": "w05",
+"slot": 5,
+"prompted_unanswerable": false,
+"freq": "Sering / bagian dari pekerjaan",
+"q": "Apa produk dengan ulasan terbaik disini?"
+},
+{
+"qid": "h05-6",
+"writer": "w05",
+"slot": 6,
+"prompted_unanswerable": false,
+"freq": "Sering / bagian dari pekerjaan",
+"q": "Apakah produk ini original?"
+},
+{
+"qid": "h05-7",
+"writer": "w05",
+"slot": 7,
+"prompted_unanswerable": true,
+"freq": "Sering / bagian dari pekerjaan",
+"q": "Berapa banyak binatang di bumi?"
+},
+{
+"qid": "h06-1",
+"writer": "w06",
+"slot": 1,
+"prompted_unanswerable": false,
+"freq": "Kadang-kadang",
+"q": "dari penjualan tahun 2016 - 2018 kategori produk apa yang repeat order dan berapa persen?"
+},
+{
+"qid": "h06-2",
+"writer": "w06",
+"slot": 2,
+"prompted_unanswerable": false,
+"freq": "Kadang-kadang",
+"q": "list top 10 atau top 5 seller dengan penjualan tertinggi"
+},
+{
+"qid": "h06-3",
+"writer": "w06",
+"slot": 3,
+"prompted_unanswerable": false,
+"freq": "Kadang-kadang",
+"q": "estimasi produk sampai yang ada di dashboard apakah akurat atau overestimate atau underestimate"
+},
+{
+"qid": "h06-4",
+"writer": "w06",
+"slot": 4,
+"prompted_unanswerable": false,
+"freq": "Kadang-kadang",
+"q": "bagaimana pola tren penjualan musiman dalam periode liburan atau event tertentu"
+},
+{
+"qid": "h06-5",
+"writer": "w06",
+"slot": 5,
+"prompted_unanswerable": false,
+"freq": "Kadang-kadang",
+"q": "mengecek rata\" yang rating rendah tetapi orderan nya banyak untuk disimpulkan apakah ada yang salah sehingga dapat diperbaikin"
+},
+{
+"qid": "h06-6",
+"writer": "w06",
+"slot": 6,
+"prompted_unanswerable": false,
+"freq": "Kadang-kadang",
+"q": "dari penjualan 2016 - 2018 kategori produk apa yang kira\" akan meningkatkan pesanan nya dan membutuhkan lebih banyak stok"
+},
+{
+"qid": "h06-7",
+"writer": "w06",
+"slot": 7,
+"prompted_unanswerable": true,
+"freq": "Kadang-kadang",
+"q": "dari semua pesanan yg udah nyampe berapa persen yg akhirnya minta refund?"
+},
+{
+"qid": "h07-1",
+"writer": "w07",
+"slot": 1,
+"prompted_unanswerable": false,
+"freq": "Sering / bagian dari pekerjaan",
+"q": "saat kapan mereka kebanyakan Check out nya? (hari/bulan) jadi bisa tau apakah itu karna musiman atau bukan"
+},
+{
+"qid": "h07-2",
+"writer": "w07",
+"slot": 2,
+"prompted_unanswerable": false,
+"freq": "Sering / bagian dari pekerjaan",
+"q": "daerah mana yang paling sering membeli agar mengetahui demografi customer?"
+},
+{
+"qid": "h07-3",
+"writer": "w07",
+"slot": 3,
+"prompted_unanswerable": false,
+"freq": "Sering / bagian dari pekerjaan",
+"q": "kategori produk apa saja yang paling sering mereka beli?"
+},
+{
+"qid": "h07-4",
+"writer": "w07",
+"slot": 4,
+"prompted_unanswerable": false,
+"freq": "Sering / bagian dari pekerjaan",
+"q": "menggunakan servis apa mereka mengirim? next day/regular/eko"
+},
+{
+"qid": "h07-5",
+"writer": "w07",
+"slot": 5,
+"prompted_unanswerable": false,
+"freq": "Sering / bagian dari pekerjaan",
+"q": "metode pembayaran apa yang paling sering mereka gunakan?"
+},
+{
+"qid": "h07-6",
+"writer": "w07",
+"slot": 6,
+"prompted_unanswerable": false,
+"freq": "Sering / bagian dari pekerjaan",
+"q": "kurir apa yang paling tepat waktu mengirim paket?"
+},
+{
+"qid": "h07-7",
+"writer": "w07",
+"slot": 7,
+"prompted_unanswerable": true,
+"freq": "Sering / bagian dari pekerjaan",
+"q": "berapa usia dan penghasilan dari para customer ini?"
+},
+{
+"qid": "h08-1",
+"writer": "w08",
+"slot": 1,
+"prompted_unanswerable": false,
+"freq": "Kadang-kadang",
+"q": "Kira kira kategori produk apa aja sih yang paling laku, paling tanggung (tengah-tengah), dan paling tidak laku?"
+},
+{
+"qid": "h08-2",
+"writer": "w08",
+"slot": 2,
+"prompted_unanswerable": false,
+"freq": "Kadang-kadang",
+"q": "Penjualan produk sampai daerah mana aja (jangkauan penjualan)"
+},
+{
+"qid": "h08-3",
+"writer": "w08",
+"slot": 3,
+"prompted_unanswerable": false,
+"freq": "Kadang-kadang",
+"q": "Berapa persen perbandingan antara pembeli yang bayar pakai boleto dibandingin cicilan kartu kredit atau cash?"
+},
+{
+"qid": "h08-4",
+"writer": "w08",
+"slot": 4,
+"prompted_unanswerable": false,
+"freq": "Kadang-kadang",
+"q": "Produk mana yang ratingnya paling banyak, dan produk mana yang ratingnya paling buruk?"
+},
+{
+"qid": "h08-5",
+"writer": "w08",
+"slot": 5,
+"prompted_unanswerable": false,
+"freq": "Kadang-kadang",
+"q": "Daerah mana yang menyumbang penjualan paling besar?"
+},
+{
+"qid": "h08-6",
+"writer": "w08",
+"slot": 6,
+"prompted_unanswerable": false,
+"freq": "Kadang-kadang",
+"q": "Pada bulan apa penjualan paling tinggi dan kapan paling rendah?"
+},
+{
+"qid": "h08-7",
+"writer": "w08",
+"slot": 7,
+"prompted_unanswerable": true,
+"freq": "Kadang-kadang",
+"q": "Kenapa pelanggan lebih memilih beli dan pindah ke toko kompetitor dibandingkan dengan toko sendiri?"
+},
+{
+"qid": "h09-1",
+"writer": "w09",
+"slot": 1,
+"prompted_unanswerable": false,
+"freq": "Sering / bagian dari pekerjaan",
+"q": "Data penjualan lengkap (Grafik penjualan tiap produk, performa bulanan tiap produk)"
+},
+{
+"qid": "h09-2",
+"writer": "w09",
+"slot": 2,
+"prompted_unanswerable": false,
+"freq": "Sering / bagian dari pekerjaan",
+"q": "Data Customer Lengkap (Segmentasi Customer pembeli perproduk - untuk memahami customer)"
+},
+{
+"qid": "h09-3",
+"writer": "w09",
+"slot": 3,
+"prompted_unanswerable": false,
+"freq": "Sering / bagian dari pekerjaan",
+"q": "Marketing Tools (Data penggunaan diskon, repeat order, dll)"
+},
+{
+"qid": "h09-4",
+"writer": "w09",
+"slot": 4,
+"prompted_unanswerable": false,
+"freq": "Sering / bagian dari pekerjaan",
+"q": "Performa toko (seberapa cepat layanan, packing, pickup, kirim)"
+},
+{
+"qid": "h09-5",
+"writer": "w09",
+"slot": 5,
+"prompted_unanswerable": false,
+"freq": "Sering / bagian dari pekerjaan",
+"q": "Review user (Seberapa bagus penilaian customer terhadap produk)"
+},
+{
+"qid": "h09-6",
+"writer": "w09",
+"slot": 6,
+"prompted_unanswerable": false,
+"freq": "Sering / bagian dari pekerjaan",
+"q": "Stok (Kontroling stok terjual dan penambahan stok)"
+},
+{
+"qid": "h09-7",
+"writer": "w09",
+"slot": 7,
+"prompted_unanswerable": true,
+"freq": "Sering / bagian dari pekerjaan",
+"q": "Bagaimana cara meyakinkan produk yang dibeli secara online ini sesuai dengan ekspektasi"
+},
+{
+"qid": "h10-1",
+"writer": "w10",
+"slot": 1,
+"prompted_unanswerable": false,
+"freq": "Kadang-kadang",
+"q": "Apa sistem yang di pakai ?"
+},
+{
+"qid": "h10-2",
+"writer": "w10",
+"slot": 2,
+"prompted_unanswerable": false,
+"freq": "Kadang-kadang",
+"q": "bagaimana cara sistem berjalan selama ini ?"
+},
+{
+"qid": "h10-3",
+"writer": "w10",
+"slot": 3,
+"prompted_unanswerable": false,
+"freq": "Kadang-kadang",
+"q": "apa perubahan terbesar dari awal di bentuk sampai pada saat ini ?"
+},
+{
+"qid": "h10-4",
+"writer": "w10",
+"slot": 4,
+"prompted_unanswerable": false,
+"freq": "Kadang-kadang",
+"q": "bagaimana struktur manajerial nya ?"
+},
+{
+"qid": "h10-5",
+"writer": "w10",
+"slot": 5,
+"prompted_unanswerable": false,
+"freq": "Kadang-kadang",
+"q": "apakah SOP sudah berjalan dengan baik?"
+},
+{
+"qid": "h10-6",
+"writer": "w10",
+"slot": 6,
+"prompted_unanswerable": false,
+"freq": "Kadang-kadang",
+"q": "apa tantangan terbesar dalam menjalan kan bisnis tersebut ?"
+},
+{
+"qid": "h10-7",
+"writer": "w10",
+"slot": 7,
+"prompted_unanswerable": true,
+"freq": "Kadang-kadang",
+"q": "apa yang membuat customer tetap memilih marketplace tersebut ?"
+},
+{
+"qid": "h11-1",
+"writer": "w11",
+"slot": 1,
+"prompted_unanswerable": false,
+"freq": "Sering / bagian dari pekerjaan",
+"q": "Dari tahun 2016 - 2018, Produk apa yang menjadi best seller atau yang paling banyak di order oleh pelanggan?"
+},
+{
+"qid": "h11-2",
+"writer": "w11",
+"slot": 2,
+"prompted_unanswerable": false,
+"freq": "Sering / bagian dari pekerjaan",
+"q": "Apakah ongkos kirim yang mahal dapat mempengaruhi tingkat penjualan produk?"
+},
+{
+"qid": "h11-3",
+"writer": "w11",
+"slot": 3,
+"prompted_unanswerable": false,
+"freq": "Sering / bagian dari pekerjaan",
+"q": "Produk apa saja yang memberikan kontribusi pendapatan tertinggi di market place?"
+},
+{
+"qid": "h11-4",
+"writer": "w11",
+"slot": 4,
+"prompted_unanswerable": false,
+"freq": "Sering / bagian dari pekerjaan",
+"q": "Berapa Rata2 nilai transaksi pelanggan setiap tahunnya"
+},
+{
+"qid": "h11-5",
+"writer": "w11",
+"slot": 5,
+"prompted_unanswerable": false,
+"freq": "Sering / bagian dari pekerjaan",
+"q": "berapa retention rate pelanggan di periode 2016 - 2018"
+},
+{
+"qid": "h11-6",
+"writer": "w11",
+"slot": 6,
+"prompted_unanswerable": false,
+"freq": "Sering / bagian dari pekerjaan",
+"q": "Seller dari negara mana yang paling mendominasi penjualan di market place ini?"
+},
+{
+"qid": "h11-7",
+"writer": "w11",
+"slot": 7,
+"prompted_unanswerable": true,
+"freq": "Sering / bagian dari pekerjaan",
+"q": "faktor apa yang bisa membuat pelanggan lebih memilih market place lain dibandingkan dengan market place kita?"
+},
+{
+"qid": "h12-1",
+"writer": "w12",
+"slot": 1,
+"prompted_unanswerable": false,
+"freq": "Sering / bagian dari pekerjaan",
+"q": "Apakah dashboard toko ini sudah lengkap dan mudah digunakan"
+},
+{
+"qid": "h12-2",
+"writer": "w12",
+"slot": 2,
+"prompted_unanswerable": false,
+"freq": "Sering / bagian dari pekerjaan",
+"q": "Apakah dashboard toko ini selalu update dan real time"
+},
+{
+"qid": "h12-3",
+"writer": "w12",
+"slot": 3,
+"prompted_unanswerable": false,
+"freq": "Sering / bagian dari pekerjaan",
+"q": "Apakah dashboard toko ini memudahkan saya dalam menjalankan bisnis online ini"
+},
+{
+"qid": "h12-4",
+"writer": "w12",
+"slot": 4,
+"prompted_unanswerable": false,
+"freq": "Sering / bagian dari pekerjaan",
+"q": "Bagaimana dashboard toko ini menampilkan informasi yang begitu banyak tapi mudah dibaca oleh saya sebagai pengguna"
+},
+{
+"qid": "h12-5",
+"writer": "w12",
+"slot": 5,
+"prompted_unanswerable": false,
+"freq": "Sering / bagian dari pekerjaan",
+"q": "apakah dashboard toko ini bisa memberikan saya analisis bisnis atau hanya menampilkan data saja"
+},
+{
+"qid": "h12-6",
+"writer": "w12",
+"slot": 6,
+"prompted_unanswerable": false,
+"freq": "Sering / bagian dari pekerjaan",
+"q": "seberapa efektif pengiriman yang ada di toko saya"
+},
+{
+"qid": "h12-7",
+"writer": "w12",
+"slot": 7,
+"prompted_unanswerable": true,
+"freq": "Sering / bagian dari pekerjaan",
+"q": "apakah data toko ini dapat memberikan analisis bisnis untuk kemajuan toko online saya"
+},
+{
+"qid": "h13-1",
+"writer": "w13",
+"slot": 1,
+"prompted_unanswerable": false,
+"freq": "Kadang-kadang",
+"q": "pembayarannya gk bisa cash ?"
+},
+{
+"qid": "h13-2",
+"writer": "w13",
+"slot": 2,
+"prompted_unanswerable": false,
+"freq": "Kadang-kadang",
+"q": "ongkirnya kena brp ?"
+},
+{
+"qid": "h13-3",
+"writer": "w13",
+"slot": 3,
+"prompted_unanswerable": false,
+"freq": "Kadang-kadang",
+"q": "sistem keuangannya gmn ?"
+},
+{
+"qid": "h13-4",
+"writer": "w13",
+"slot": 4,
+"prompted_unanswerable": false,
+"freq": "Kadang-kadang",
+"q": "sampainya brp lama ?"
+},
+{
+"qid": "h13-5",
+"writer": "w13",
+"slot": 5,
+"prompted_unanswerable": false,
+"freq": "Kadang-kadang",
+"q": "harga paling murah itu produk apa ?"
+},
+{
+"qid": "h13-6",
+"writer": "w13",
+"slot": 6,
+"prompted_unanswerable": false,
+"freq": "Kadang-kadang",
+"q": "produk yg dpt diskon itu apa aja ?"
+},
+{
+"qid": "h13-7",
+"writer": "w13",
+"slot": 7,
+"prompted_unanswerable": true,
+"freq": "Kadang-kadang",
+"q": "kenapa customer ada yg tdk dtg dan membeli lg setelah transaksi pertama?"
+},
+{
+"qid": "h14-1",
+"writer": "w14",
+"slot": 1,
+"prompted_unanswerable": false,
+"freq": "Hampir tidak pernah",
+"q": "produk apa yng paling sering dipesan dalam rentang tahun tersebut?"
+},
+{
+"qid": "h14-2",
+"writer": "w14",
+"slot": 2,
+"prompted_unanswerable": false,
+"freq": "Hampir tidak pernah",
+"q": "dengan harga yang tertera sekarang, apakah target pasar masih sesuai?"
+},
+{
+"qid": "h14-3",
+"writer": "w14",
+"slot": 3,
+"prompted_unanswerable": false,
+"freq": "Hampir tidak pernah",
+"q": "negara bagian mana yang paling sering memesan produk ini?"
+},
+{
+"qid": "h14-4",
+"writer": "w14",
+"slot": 4,
+"prompted_unanswerable": false,
+"freq": "Hampir tidak pernah",
+"q": "berapa rating terendah yang diberikan pelanggan dan apa rata-rata alasannya?"
+},
+{
+"qid": "h14-5",
+"writer": "w14",
+"slot": 5,
+"prompted_unanswerable": false,
+"freq": "Hampir tidak pernah",
+"q": "ada berapa metode pengiriman produk?"
+},
+{
+"qid": "h14-6",
+"writer": "w14",
+"slot": 6,
+"prompted_unanswerable": false,
+"freq": "Hampir tidak pernah",
+"q": "penentuan ongkos kirim berdasarkan apa?"
+},
+{
+"qid": "h14-7",
+"writer": "w14",
+"slot": 7,
+"prompted_unanswerable": true,
+"freq": "Hampir tidak pernah",
+"q": "ketika pelanggan keberatan dengan ongkos kirim, apa solusinya?"
+},
+{
+"qid": "h15-1",
+"writer": "w15",
+"slot": 1,
+"prompted_unanswerable": false,
+"freq": "Kadang-kadang",
+"q": "Revenue bulan ini kira kira berapa?"
+},
+{
+"qid": "h15-2",
+"writer": "w15",
+"slot": 2,
+"prompted_unanswerable": false,
+"freq": "Kadang-kadang",
+"q": "Apa saja barang yang sangat frequent di pesan?"
+},
+{
+"qid": "h15-3",
+"writer": "w15",
+"slot": 3,
+"prompted_unanswerable": false,
+"freq": "Kadang-kadang",
+"q": "Daerah mana yang banyak memesan produk kita?"
+},
+{
+"qid": "h15-4",
+"writer": "w15",
+"slot": 4,
+"prompted_unanswerable": false,
+"freq": "Kadang-kadang",
+"q": "Berapa banyak pelanggan tetap selama 1 tahun ini?"
+},
+{
+"qid": "h15-5",
+"writer": "w15",
+"slot": 5,
+"prompted_unanswerable": false,
+"freq": "Kadang-kadang",
+"q": "Berapa banyak uang hasil penjualan kita terpotong oleh pajak?"
+},
+{
+"qid": "h15-6",
+"writer": "w15",
+"slot": 6,
+"prompted_unanswerable": false,
+"freq": "Kadang-kadang",
+"q": "Customer Complain mana saja yang paling penting untuk kita evaluasi?"
+},
+{
+"qid": "h15-7",
+"writer": "w15",
+"slot": 7,
+"prompted_unanswerable": true,
+"freq": "Kadang-kadang",
+"q": "Bagaimana cara kita meningkatkan penjualan per tahun?"
+}
+]

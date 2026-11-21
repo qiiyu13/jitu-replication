@@ -40,3 +40,18 @@ The MASSIVE confirmation needs `data/massive/1.1/data/en-US.jsonl` and `id-ID.js
 Hosted models can change, so a rerun may not match `results/` exactly. Every saved result here came from the run reported in the paper. `results/frozen.sha256` holds the hashes of the thresholds, questions and router code frozen before the test split.
 
 Question sets were composed from phrase banks written by an LLM. See the paper's limitations.
+
+## Revision (v1.1.0)
+
+Added for the first round of review. The v1.0.0 files are unchanged.
+
+    python3 src/revision.py          # shared verdict rule, expectations, AUROC, similarity, size at fixed similarity -> results/revision.json
+    python3 src/leak.py              # rule-independent leak test (no API calls) -> results/leak_perturb.json
+    python3 src/redraw.py run        # catalog redraws, follow-up setup -> results/s2_redraw.json
+    python3 src/redraw.py score      # -> results/redraw.json
+    python3 src/human.py translate   # English machine translation of the human-written questions -> data/human/questions.json
+    python3 src/human.py run         # all routers on the human-written questions -> results/human_runs.json
+    python3 data/human/make_model_labels.py   # gold labels -> data/human/label_model.csv
+    python3 src/human_score.py       # -> results/human.json
+
+`data/human/questions_raw.json` holds the 105 questions written in Indonesian by 15 people through an online form (`data/human/make_form.gs`), with anonymous writer ids. Its hash, taken before any model call, is in `data/human/frozen.sha256`. The raw form export is not included, because it carries submission timestamps. Gold labels were drafted by Claude Opus 5.5 after the router runs and before any router output was inspected, and both authors reviewed and accepted them; no inter-annotator agreement is reported. English versions were translated by Qwen 3.7 Plus.

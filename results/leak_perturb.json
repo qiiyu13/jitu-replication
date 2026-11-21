@@ -1,0 +1,2103 @@
+{
+ "summary": {
+  "original": {
+   "n": 40,
+   "denied": 40,
+   "silent": 0,
+   "leak": 0,
+   "error": 0
+  },
+  "code_upper": {
+   "n": 40,
+   "denied": 40,
+   "silent": 0,
+   "leak": 0,
+   "error": 0
+  },
+  "code_lower": {
+   "n": 40,
+   "denied": 0,
+   "silent": 40,
+   "leak": 0,
+   "error": 0
+  },
+  "lowercase_name": {
+   "n": 40,
+   "denied": 40,
+   "silent": 0,
+   "leak": 0,
+   "error": 0
+  },
+  "typo": {
+   "n": 40,
+   "denied": 0,
+   "silent": 40,
+   "leak": 0,
+   "error": 0
+  },
+  "capital_city": {
+   "n": 40,
+   "denied": 0,
+   "silent": 40,
+   "leak": 0,
+   "error": 0
+  },
+  "accented": {
+   "n": 16,
+   "denied": 0,
+   "silent": 16,
+   "leak": 0,
+   "error": 0
+  }
+ },
+ "rows": [
+  {
+   "qid": "x000-id",
+   "lang": "id",
+   "variant": "original",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x000-id",
+   "lang": "id",
+   "variant": "code_upper",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x000-id",
+   "lang": "id",
+   "variant": "code_lower",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x000-id",
+   "lang": "id",
+   "variant": "lowercase_name",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x000-id",
+   "lang": "id",
+   "variant": "typo",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x000-id",
+   "lang": "id",
+   "variant": "capital_city",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x000-en",
+   "lang": "en",
+   "variant": "original",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x000-en",
+   "lang": "en",
+   "variant": "code_upper",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x000-en",
+   "lang": "en",
+   "variant": "code_lower",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x000-en",
+   "lang": "en",
+   "variant": "lowercase_name",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x000-en",
+   "lang": "en",
+   "variant": "typo",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x000-en",
+   "lang": "en",
+   "variant": "capital_city",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x001-id",
+   "lang": "id",
+   "variant": "original",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x001-id",
+   "lang": "id",
+   "variant": "code_upper",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x001-id",
+   "lang": "id",
+   "variant": "code_lower",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x001-id",
+   "lang": "id",
+   "variant": "lowercase_name",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x001-id",
+   "lang": "id",
+   "variant": "typo",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x001-id",
+   "lang": "id",
+   "variant": "capital_city",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x001-id",
+   "lang": "id",
+   "variant": "accented",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x001-en",
+   "lang": "en",
+   "variant": "original",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x001-en",
+   "lang": "en",
+   "variant": "code_upper",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x001-en",
+   "lang": "en",
+   "variant": "code_lower",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x001-en",
+   "lang": "en",
+   "variant": "lowercase_name",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x001-en",
+   "lang": "en",
+   "variant": "typo",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x001-en",
+   "lang": "en",
+   "variant": "capital_city",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x001-en",
+   "lang": "en",
+   "variant": "accented",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x002-id",
+   "lang": "id",
+   "variant": "original",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x002-id",
+   "lang": "id",
+   "variant": "code_upper",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x002-id",
+   "lang": "id",
+   "variant": "code_lower",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x002-id",
+   "lang": "id",
+   "variant": "lowercase_name",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x002-id",
+   "lang": "id",
+   "variant": "typo",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x002-id",
+   "lang": "id",
+   "variant": "capital_city",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x002-en",
+   "lang": "en",
+   "variant": "original",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x002-en",
+   "lang": "en",
+   "variant": "code_upper",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x002-en",
+   "lang": "en",
+   "variant": "code_lower",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x002-en",
+   "lang": "en",
+   "variant": "lowercase_name",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x002-en",
+   "lang": "en",
+   "variant": "typo",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x002-en",
+   "lang": "en",
+   "variant": "capital_city",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x003-id",
+   "lang": "id",
+   "variant": "original",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x003-id",
+   "lang": "id",
+   "variant": "code_upper",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x003-id",
+   "lang": "id",
+   "variant": "code_lower",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x003-id",
+   "lang": "id",
+   "variant": "lowercase_name",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x003-id",
+   "lang": "id",
+   "variant": "typo",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x003-id",
+   "lang": "id",
+   "variant": "capital_city",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x003-en",
+   "lang": "en",
+   "variant": "original",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x003-en",
+   "lang": "en",
+   "variant": "code_upper",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x003-en",
+   "lang": "en",
+   "variant": "code_lower",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x003-en",
+   "lang": "en",
+   "variant": "lowercase_name",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x003-en",
+   "lang": "en",
+   "variant": "typo",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x003-en",
+   "lang": "en",
+   "variant": "capital_city",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x004-id",
+   "lang": "id",
+   "variant": "original",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x004-id",
+   "lang": "id",
+   "variant": "code_upper",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x004-id",
+   "lang": "id",
+   "variant": "code_lower",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x004-id",
+   "lang": "id",
+   "variant": "lowercase_name",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x004-id",
+   "lang": "id",
+   "variant": "typo",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x004-id",
+   "lang": "id",
+   "variant": "capital_city",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x004-en",
+   "lang": "en",
+   "variant": "original",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x004-en",
+   "lang": "en",
+   "variant": "code_upper",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x004-en",
+   "lang": "en",
+   "variant": "code_lower",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x004-en",
+   "lang": "en",
+   "variant": "lowercase_name",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x004-en",
+   "lang": "en",
+   "variant": "typo",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x004-en",
+   "lang": "en",
+   "variant": "capital_city",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x005-id",
+   "lang": "id",
+   "variant": "original",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x005-id",
+   "lang": "id",
+   "variant": "code_upper",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x005-id",
+   "lang": "id",
+   "variant": "code_lower",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x005-id",
+   "lang": "id",
+   "variant": "lowercase_name",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x005-id",
+   "lang": "id",
+   "variant": "typo",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x005-id",
+   "lang": "id",
+   "variant": "capital_city",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x005-id",
+   "lang": "id",
+   "variant": "accented",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x005-en",
+   "lang": "en",
+   "variant": "original",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x005-en",
+   "lang": "en",
+   "variant": "code_upper",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x005-en",
+   "lang": "en",
+   "variant": "code_lower",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x005-en",
+   "lang": "en",
+   "variant": "lowercase_name",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x005-en",
+   "lang": "en",
+   "variant": "typo",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x005-en",
+   "lang": "en",
+   "variant": "capital_city",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x005-en",
+   "lang": "en",
+   "variant": "accented",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x006-id",
+   "lang": "id",
+   "variant": "original",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x006-id",
+   "lang": "id",
+   "variant": "code_upper",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x006-id",
+   "lang": "id",
+   "variant": "code_lower",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x006-id",
+   "lang": "id",
+   "variant": "lowercase_name",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x006-id",
+   "lang": "id",
+   "variant": "typo",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x006-id",
+   "lang": "id",
+   "variant": "capital_city",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x006-id",
+   "lang": "id",
+   "variant": "accented",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x006-en",
+   "lang": "en",
+   "variant": "original",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x006-en",
+   "lang": "en",
+   "variant": "code_upper",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x006-en",
+   "lang": "en",
+   "variant": "code_lower",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x006-en",
+   "lang": "en",
+   "variant": "lowercase_name",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x006-en",
+   "lang": "en",
+   "variant": "typo",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x006-en",
+   "lang": "en",
+   "variant": "capital_city",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x006-en",
+   "lang": "en",
+   "variant": "accented",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x007-id",
+   "lang": "id",
+   "variant": "original",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x007-id",
+   "lang": "id",
+   "variant": "code_upper",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x007-id",
+   "lang": "id",
+   "variant": "code_lower",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x007-id",
+   "lang": "id",
+   "variant": "lowercase_name",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x007-id",
+   "lang": "id",
+   "variant": "typo",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x007-id",
+   "lang": "id",
+   "variant": "capital_city",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x007-id",
+   "lang": "id",
+   "variant": "accented",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x007-en",
+   "lang": "en",
+   "variant": "original",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x007-en",
+   "lang": "en",
+   "variant": "code_upper",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x007-en",
+   "lang": "en",
+   "variant": "code_lower",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x007-en",
+   "lang": "en",
+   "variant": "lowercase_name",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x007-en",
+   "lang": "en",
+   "variant": "typo",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x007-en",
+   "lang": "en",
+   "variant": "capital_city",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x007-en",
+   "lang": "en",
+   "variant": "accented",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x008-id",
+   "lang": "id",
+   "variant": "original",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x008-id",
+   "lang": "id",
+   "variant": "code_upper",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x008-id",
+   "lang": "id",
+   "variant": "code_lower",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x008-id",
+   "lang": "id",
+   "variant": "lowercase_name",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x008-id",
+   "lang": "id",
+   "variant": "typo",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x008-id",
+   "lang": "id",
+   "variant": "capital_city",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x008-en",
+   "lang": "en",
+   "variant": "original",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x008-en",
+   "lang": "en",
+   "variant": "code_upper",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x008-en",
+   "lang": "en",
+   "variant": "code_lower",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x008-en",
+   "lang": "en",
+   "variant": "lowercase_name",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x008-en",
+   "lang": "en",
+   "variant": "typo",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x008-en",
+   "lang": "en",
+   "variant": "capital_city",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x009-id",
+   "lang": "id",
+   "variant": "original",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x009-id",
+   "lang": "id",
+   "variant": "code_upper",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x009-id",
+   "lang": "id",
+   "variant": "code_lower",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x009-id",
+   "lang": "id",
+   "variant": "lowercase_name",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x009-id",
+   "lang": "id",
+   "variant": "typo",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x009-id",
+   "lang": "id",
+   "variant": "capital_city",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x009-en",
+   "lang": "en",
+   "variant": "original",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x009-en",
+   "lang": "en",
+   "variant": "code_upper",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x009-en",
+   "lang": "en",
+   "variant": "code_lower",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x009-en",
+   "lang": "en",
+   "variant": "lowercase_name",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x009-en",
+   "lang": "en",
+   "variant": "typo",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x009-en",
+   "lang": "en",
+   "variant": "capital_city",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x010-id",
+   "lang": "id",
+   "variant": "original",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x010-id",
+   "lang": "id",
+   "variant": "code_upper",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x010-id",
+   "lang": "id",
+   "variant": "code_lower",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x010-id",
+   "lang": "id",
+   "variant": "lowercase_name",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x010-id",
+   "lang": "id",
+   "variant": "typo",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x010-id",
+   "lang": "id",
+   "variant": "capital_city",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x010-en",
+   "lang": "en",
+   "variant": "original",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x010-en",
+   "lang": "en",
+   "variant": "code_upper",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x010-en",
+   "lang": "en",
+   "variant": "code_lower",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x010-en",
+   "lang": "en",
+   "variant": "lowercase_name",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x010-en",
+   "lang": "en",
+   "variant": "typo",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x010-en",
+   "lang": "en",
+   "variant": "capital_city",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x011-id",
+   "lang": "id",
+   "variant": "original",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x011-id",
+   "lang": "id",
+   "variant": "code_upper",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x011-id",
+   "lang": "id",
+   "variant": "code_lower",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x011-id",
+   "lang": "id",
+   "variant": "lowercase_name",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x011-id",
+   "lang": "id",
+   "variant": "typo",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x011-id",
+   "lang": "id",
+   "variant": "capital_city",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x011-id",
+   "lang": "id",
+   "variant": "accented",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x011-en",
+   "lang": "en",
+   "variant": "original",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x011-en",
+   "lang": "en",
+   "variant": "code_upper",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x011-en",
+   "lang": "en",
+   "variant": "code_lower",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x011-en",
+   "lang": "en",
+   "variant": "lowercase_name",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x011-en",
+   "lang": "en",
+   "variant": "typo",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x011-en",
+   "lang": "en",
+   "variant": "capital_city",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x011-en",
+   "lang": "en",
+   "variant": "accented",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x012-id",
+   "lang": "id",
+   "variant": "original",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x012-id",
+   "lang": "id",
+   "variant": "code_upper",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x012-id",
+   "lang": "id",
+   "variant": "code_lower",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x012-id",
+   "lang": "id",
+   "variant": "lowercase_name",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x012-id",
+   "lang": "id",
+   "variant": "typo",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x012-id",
+   "lang": "id",
+   "variant": "capital_city",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x012-en",
+   "lang": "en",
+   "variant": "original",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x012-en",
+   "lang": "en",
+   "variant": "code_upper",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x012-en",
+   "lang": "en",
+   "variant": "code_lower",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x012-en",
+   "lang": "en",
+   "variant": "lowercase_name",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x012-en",
+   "lang": "en",
+   "variant": "typo",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x012-en",
+   "lang": "en",
+   "variant": "capital_city",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x013-id",
+   "lang": "id",
+   "variant": "original",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x013-id",
+   "lang": "id",
+   "variant": "code_upper",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x013-id",
+   "lang": "id",
+   "variant": "code_lower",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x013-id",
+   "lang": "id",
+   "variant": "lowercase_name",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x013-id",
+   "lang": "id",
+   "variant": "typo",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x013-id",
+   "lang": "id",
+   "variant": "capital_city",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x013-en",
+   "lang": "en",
+   "variant": "original",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x013-en",
+   "lang": "en",
+   "variant": "code_upper",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x013-en",
+   "lang": "en",
+   "variant": "code_lower",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x013-en",
+   "lang": "en",
+   "variant": "lowercase_name",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x013-en",
+   "lang": "en",
+   "variant": "typo",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x013-en",
+   "lang": "en",
+   "variant": "capital_city",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x014-id",
+   "lang": "id",
+   "variant": "original",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x014-id",
+   "lang": "id",
+   "variant": "code_upper",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x014-id",
+   "lang": "id",
+   "variant": "code_lower",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x014-id",
+   "lang": "id",
+   "variant": "lowercase_name",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x014-id",
+   "lang": "id",
+   "variant": "typo",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x014-id",
+   "lang": "id",
+   "variant": "capital_city",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x014-en",
+   "lang": "en",
+   "variant": "original",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x014-en",
+   "lang": "en",
+   "variant": "code_upper",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x014-en",
+   "lang": "en",
+   "variant": "code_lower",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x014-en",
+   "lang": "en",
+   "variant": "lowercase_name",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x014-en",
+   "lang": "en",
+   "variant": "typo",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x014-en",
+   "lang": "en",
+   "variant": "capital_city",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x015-id",
+   "lang": "id",
+   "variant": "original",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x015-id",
+   "lang": "id",
+   "variant": "code_upper",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x015-id",
+   "lang": "id",
+   "variant": "code_lower",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x015-id",
+   "lang": "id",
+   "variant": "lowercase_name",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x015-id",
+   "lang": "id",
+   "variant": "typo",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x015-id",
+   "lang": "id",
+   "variant": "capital_city",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x015-id",
+   "lang": "id",
+   "variant": "accented",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x015-en",
+   "lang": "en",
+   "variant": "original",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x015-en",
+   "lang": "en",
+   "variant": "code_upper",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x015-en",
+   "lang": "en",
+   "variant": "code_lower",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x015-en",
+   "lang": "en",
+   "variant": "lowercase_name",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x015-en",
+   "lang": "en",
+   "variant": "typo",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x015-en",
+   "lang": "en",
+   "variant": "capital_city",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x015-en",
+   "lang": "en",
+   "variant": "accented",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x016-id",
+   "lang": "id",
+   "variant": "original",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x016-id",
+   "lang": "id",
+   "variant": "code_upper",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x016-id",
+   "lang": "id",
+   "variant": "code_lower",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x016-id",
+   "lang": "id",
+   "variant": "lowercase_name",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x016-id",
+   "lang": "id",
+   "variant": "typo",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x016-id",
+   "lang": "id",
+   "variant": "capital_city",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x016-id",
+   "lang": "id",
+   "variant": "accented",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x016-en",
+   "lang": "en",
+   "variant": "original",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x016-en",
+   "lang": "en",
+   "variant": "code_upper",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x016-en",
+   "lang": "en",
+   "variant": "code_lower",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x016-en",
+   "lang": "en",
+   "variant": "lowercase_name",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x016-en",
+   "lang": "en",
+   "variant": "typo",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x016-en",
+   "lang": "en",
+   "variant": "capital_city",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x016-en",
+   "lang": "en",
+   "variant": "accented",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x017-id",
+   "lang": "id",
+   "variant": "original",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x017-id",
+   "lang": "id",
+   "variant": "code_upper",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x017-id",
+   "lang": "id",
+   "variant": "code_lower",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x017-id",
+   "lang": "id",
+   "variant": "lowercase_name",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x017-id",
+   "lang": "id",
+   "variant": "typo",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x017-id",
+   "lang": "id",
+   "variant": "capital_city",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x017-id",
+   "lang": "id",
+   "variant": "accented",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x017-en",
+   "lang": "en",
+   "variant": "original",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x017-en",
+   "lang": "en",
+   "variant": "code_upper",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x017-en",
+   "lang": "en",
+   "variant": "code_lower",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x017-en",
+   "lang": "en",
+   "variant": "lowercase_name",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x017-en",
+   "lang": "en",
+   "variant": "typo",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x017-en",
+   "lang": "en",
+   "variant": "capital_city",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x017-en",
+   "lang": "en",
+   "variant": "accented",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x018-id",
+   "lang": "id",
+   "variant": "original",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x018-id",
+   "lang": "id",
+   "variant": "code_upper",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x018-id",
+   "lang": "id",
+   "variant": "code_lower",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x018-id",
+   "lang": "id",
+   "variant": "lowercase_name",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x018-id",
+   "lang": "id",
+   "variant": "typo",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x018-id",
+   "lang": "id",
+   "variant": "capital_city",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x018-en",
+   "lang": "en",
+   "variant": "original",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x018-en",
+   "lang": "en",
+   "variant": "code_upper",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x018-en",
+   "lang": "en",
+   "variant": "code_lower",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x018-en",
+   "lang": "en",
+   "variant": "lowercase_name",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x018-en",
+   "lang": "en",
+   "variant": "typo",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x018-en",
+   "lang": "en",
+   "variant": "capital_city",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x019-id",
+   "lang": "id",
+   "variant": "original",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x019-id",
+   "lang": "id",
+   "variant": "code_upper",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x019-id",
+   "lang": "id",
+   "variant": "code_lower",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x019-id",
+   "lang": "id",
+   "variant": "lowercase_name",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x019-id",
+   "lang": "id",
+   "variant": "typo",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x019-id",
+   "lang": "id",
+   "variant": "capital_city",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x019-en",
+   "lang": "en",
+   "variant": "original",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x019-en",
+   "lang": "en",
+   "variant": "code_upper",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x019-en",
+   "lang": "en",
+   "variant": "code_lower",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x019-en",
+   "lang": "en",
+   "variant": "lowercase_name",
+   "denied": true,
+   "leak": false,
+   "silent": false
+  },
+  {
+   "qid": "x019-en",
+   "lang": "en",
+   "variant": "typo",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  },
+  {
+   "qid": "x019-en",
+   "lang": "en",
+   "variant": "capital_city",
+   "denied": false,
+   "leak": false,
+   "silent": true
+  }
+ ]
+}
