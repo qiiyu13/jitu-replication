@@ -2,7 +2,7 @@
 No API calls. Reads the logged runs; writes results/round2.json. Usage: python3 src/round2.py"""
 import collections, csv, json, os, re, sqlite3, statistics as st, sys
 sys.path.insert(0, "src")
-import analyze as A, human_score as H, step2_score as S2
+import analyze as A, human_score as H, step2_score as S2, engine as E, extensions as X
 from catalog import METRICS
 MODELS = ("jev", "clef", "msd", "haiku55", "gpt4omini", "gemini31fl"); CAT = "distinct-48"
 # Colloquial Indonesian markers (particles, clipped forms, chat abbreviations). A lexical proxy for register, nothing more.
@@ -17,6 +17,22 @@ def profile(texts, golds, compound, period):
                 colloquial=sum(bool(COLL & set(words(t))) for t in texts) / n, compound=compound / n, period=period / n,
                 markers=dict(collections.Counter(w for t in texts for w in sorted(COLL & set(words(t)))).most_common()),
                 metrics=len({g[0] for g in golds}), ops={k: v / n for k, v in sorted(collections.Counter(g[1] for g in golds).items())})
+
+def clarify_h(p, q, forms, tau):
+    """extensions.clarify on a human-written question: a slot below tau shows its top options, and the simulated user taps one that fits
+    an accepted reading, else 'none of these' (abstain). No model call. Returns (asked, answered, correct)."""
+    s = json.loads(json.dumps(p["slots"])); live = list(forms); asked = 0
+    low = lambda k: s[k]["choice"] in (None, X.NONE) or s[k]["conf"] < tau
+    for k, i in [(k, "metric op".split().index(k)) for k in sorted(["metric", "op"], key=lambda k: s[k]["conf"])] + [("dim", 2)]:
+        if k == "dim" and s["op"]["choice"] != "rank": continue
+        if not low(k): continue
+        ch = X.chips(s[k], (X.NONE, "none")); asked += 1
+        pick = next((c for c in ch if any(f[i] == c for f in live)), None)
+        if asked > X.ROUNDS or pick is None: return asked if asked <= X.ROUNDS else X.ROUNDS, False, False
+        s[k]["choice"] = pick; live = [f for f in live if f[i] == pick]
+    m, op, dim = (s[k]["choice"] for k in ("metric", "op", "dim"))
+    cand = m not in (None, X.NONE) and op not in (None, X.NONE) and (op != "rank" or dim in ("state", "category")) and E.supported(dict(metric=m, op=op, dim=dim if op == "rank" else None, entities=E.entities(q)))
+    return asked, bool(cand), bool(cand and any(m == a and op == b and (c is None or dim == c) for a, b, c in forms))
 
 def main():
     out = {}
@@ -66,15 +82,30 @@ def main():
     # Translation calls are logged only in the call cache, which is not in the replication package (importing orclient creates an empty one).
     n, c, lat = sqlite3.connect("results/cache.sqlite").execute("select count(*), sum(json_extract(v,'$.resp.usage.cost')), avg(json_extract(v,'$.latency')) from c where json_extract(v,'$.resp.model') like '%qwen%'").fetchone()
     out["cost"] = dict(translate_1k=1000 * c / n, translate_lat=lat, translate_calls=n, sys={}) if n else dict(json.load(open("results/round2.json"))["cost"], sys={})
-    clar = json.load(open("results/confirm.json"))
     RUNS = json.load(open("results/human_runs.json"))
     for s in MODELS:
         P = [p for p in RUNS if p["system"] == s and p["cat"] == CAT and p["qid"].endswith("-id") and "slots" in p]
         route = 1000 * st.mean(sum(v["cost"] for v in p["slots"].values()) for p in P); lat = st.median(max(v["lat"] for v in p["slots"].values()) for p in P)
         d = dict(route_1k=route, agree_1k=2 * route + out["cost"]["translate_1k"], route_lat=lat, agree_lat=lat + out["cost"]["translate_lat"])
-        if s in clar and "clarify" in clar[s]: d["clarify_asked"] = clar[s]["clarify"]["asked"]
         out["cost"]["sys"][s] = d
+    # ---- clarification, simulated as in extensions.py, on the human-written questions (decision models return option probabilities)
+    TAU = json.load(open("results/step2.json"))["gate"]; HQ2 = {q["qid"]: q for q in json.load(open("data/human/questions.json"))}; EXT = json.load(open("results/extensions.json"))["clarify"]
+    out["clarify"] = {}
+    for s in ("jev", "clef", "msd"):
+        t = TAU[s]["first"]["tau"]; Y = []
+        for p in RUNS:
+            if p["system"] != s or p["cat"] != CAT: continue
+            q = HQ2[p["qid"]]; forms = [f for f in G[q["intent"]]["forms"] if f[0] in CATS[CAT]]
+            Y.append((bool(forms),) + clarify_h(p, q["q"], forms, t))
+        ans = [y for y in Y if y[2]]; A_ = [y for y in Y if y[0]]; ask = [y for y in Y if y[1]]
+        gated = [r for r in H.rows() if r["system"] == s and r["cat"] == CAT]
+        rate = len(ask) / len(Y)
+        out["clarify"][s] = dict(tau=t, asked=rate, rounds=sum(y[1] for y in ask) / len(ask), acc=sum(y[3] for y in A_) / len(A_), acc_gate=H.acc(gated, t),
+                                 cw=sum(not y[3] for y in ans) / len(ans), cw_gate=H.cw(gated, t), cov=len(ans) / len(Y), cov_gate=len(H.ans(gated, t)) / len(gated), n=len(Y),
+                                 composed_asked=EXT[f"{s}|err0"]["clarify_rate"], composed_rounds=EXT[f"{s}|err0"]["rounds"],
+                                 reroute_1k=rate * out["cost"]["sys"][s]["route_1k"])   # if every clarification triggered one more routing pass
     json.dump(out, open("results/round2.json", "w"), indent=1)
+    for s, d in out["clarify"].items(): print("clarify", s, {k: round(v, 3) for k, v in d.items()})
     f = lambda v: f"{v * 100:5.1f}"
     for k in ("composed", "human"): print(k, json.dumps(out[k]))
     print(f"{'router':11s} comp exec form metric | std-op std-metric | human strict metric | matched (n) | alias / no alias")
@@ -85,6 +116,11 @@ def main():
 def demo():
     assert words("Rata² ongkir, gimana?") == ["rata²", "ongkir", "gimana"] and COLL & set(words("yg mana?"))
     p = profile(["berapa omzet bulan lalu", "omzet yg mana"], [("revenue", "value", None), ("revenue", "rank", "state")], 1, 1)
+    slot = lambda c, cf, pr: dict(choice=c, conf=cf, probs=pr)
+    P1 = dict(slots=dict(metric=slot("orders", .2, {"orders": .5, "revenue": .4, "none_of_these": .1}), op=slot("value", .9, {}), dim=slot("none", .9, {})))
+    assert clarify_h(P1, "berapa omzet?", [("revenue", "value", None)], .5) == (1, True, True)        # user corrects the metric
+    assert clarify_h(P1, "berapa omzet?", [], .5) == (1, False, False)                               # unanswerable: user taps none of these
+    assert clarify_h(P1, "berapa omzet?", [("revenue", "value", None)], .1) == (0, True, False)       # confident and wrong: never asked
     assert p["n"] == 2 and p["colloquial"] == .5 and p["ops"] == {"rank": .5, "value": .5} and p["compound"] == .5
     print("ok")
 
