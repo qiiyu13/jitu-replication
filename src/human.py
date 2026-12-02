@@ -6,8 +6,9 @@ Plan, fixed before any router call on these data:
              this set goes id -> en (machine), so the two directions bracket the translation effect.
   Routers    jev, clef, msd, haiku55, gpt4omini, gemini31fl, emb with the arm B setup of step2.py (no shortlist, qualifier rule),
              on the four 2x2 catalogs, both languages. No scope restriction: this set tests routing and abstention, not the gate.
-  Gold       planned as two independent author labels; done instead as labels drafted by Claude Opus 5.5 after the runs,
-             before any router output was inspected (data/human/make_model_labels.py), reviewed and accepted by both authors.
+  Gold       data/human/label_gold.csv: the first author labeled all 105 questions in two blinded passes and reconciled
+             them; an independent data analyst labeled the same questions without seeing them. Sheets: recheck_A.csv /
+             recheck_B.csv (intra-rater) and annotator_C/sheet_C.csv (inter-annotator), κ in §2.8.
   Thresholds the arm B stable thresholds fitted on the Olist calibration split, applied unchanged. No refit on this set."""
 import hashlib, json, sys
 sys.path.insert(0, "src")

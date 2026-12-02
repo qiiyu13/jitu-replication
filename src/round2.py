@@ -45,7 +45,7 @@ def main():
     out["composed"]["all"] = len(allc); out["composed"]["answerable_share"] = len(cq) / len(allc)
     # ---- human
     G = H.gold(); HQ = {q["qid"]: q for q in json.load(open("data/human/questions_raw.json"))}
-    LAB = next(f for f in ("data/human/label_authors.csv", "data/human/label_model.csv") if os.path.exists(f))   # same file under two names
+    LAB = "data/human/label_gold.csv"
     per = {r[0]: bool(r[6].strip()) for r in list(csv.reader(open(LAB, encoding="utf-8")))[1:]}
     from step2 import CATS
     ha = sorted(k for k, g in G.items() if any(f[0] in CATS[CAT] for f in g["forms"]))

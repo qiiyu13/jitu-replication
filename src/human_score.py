@@ -1,5 +1,5 @@
-"""Score router runs on the human-written questions. Gold = data/human/label_model.csv (drafted by Claude Opus 5.5 before any router
-output was inspected; reviewed and accepted unchanged by both authors). No API calls. Writes results/human.json.
+"""Score router runs on the human-written questions. Gold = data/human/label_gold.csv (the first author's two blinded
+passes, reconciled with an independent data analyst's labels). No API calls. Writes results/human.json.
 A question is answerable on a catalog when its labelled metric (or an accepted alternative) is listed there; otherwise the
 correct response is none_of_these. An answer is correct when metric, operation and, for rank, the dimension match.
 Compound questions: matching the labelled part or an accepted alternative is correct. Thresholds: arm B taus from step2.json."""
@@ -20,7 +20,7 @@ ALT = {"h02-1": [("revenue", "rank", "category")], "h04-1": [("revenue", "rank",
 
 def gold():
     G = {}
-    for r in csv.DictReader(open("data/human/label_model.csv", encoding="utf-8")):
+    for r in csv.DictReader(open("data/human/label_gold.csv", encoding="utf-8")):
         v = list(r.values()); y = v[2] == "Y"
         forms = [(v[3], v[4], v[5] if v[5] in ("state", "category") else None)] + ALT.get(v[0], []) if y else []
         G[v[0]] = dict(answerable=y, forms=forms, compound=v[7] == "Y", reason=v[8])
@@ -57,7 +57,7 @@ def boot(X, fn, B=2000, seed=21):
     return (v[int(.025 * len(v))], v[int(.975 * len(v)) - 1]) if v else (None, None)
 
 def main():
-    R = rows(); TAU = json.load(open("results/step2.json"))["gate"]; out = dict(note="gold drafted by Claude Opus 5.5, reviewed and accepted by both authors", sys={})
+    R = rows(); TAU = json.load(open("results/step2.json"))["gate"]; out = dict(note="gold labeled by the first author and an independent data analyst, reconciled", sys={})
     out["n"] = dict(questions=len({r["intent"] for r in R}), labelled_answerable=len({r["intent"] for r in R if r["labelled_answerable"]}),
                     answerable_by_cat={c: len({r["intent"] for r in R if r["cat"] == c and r["answerable"]}) for c in CATS})
     for s in SYS:
