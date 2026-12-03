@@ -1,6 +1,6 @@
 # Replication package
 
-Code, question sets and raw router outputs for "Decision Models versus Large Language Models for Catalog Routing with Abstention on Indonesian–English Text".
+Code, question sets and raw router outputs for "Do Catalog-Routing Evaluations Transfer? Decision Models and Large Language Models on Composed and Human-Written Indonesian–English Questions".
 
 ## Data
 
